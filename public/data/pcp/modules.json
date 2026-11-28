@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sistema-empresario",
+    "title": "Sistema empresario, planeamiento y MRP",
+    "unidad": "1er parcial",
+    "description": "Tipos de SEM, recursos, aspectos financieros, DIF, tipos de vinculación, de planeamiento a control, modelos proyectivo y prospectivo, MRP/MRP II, políticas de fabricación y casos de PCP."
+  },
+  {
+    "id": "capacidad-rendimiento",
+    "title": "Capacidad de planta y rendimiento",
+    "unidad": "1er parcial",
+    "description": "Indicador de rendimiento η (bien y mal calculado), rendimientos productivo y total, capacidad en trabajo individual y múltiple, sistemas móviles, con el ejercicio de rendimiento de un sector de un final resuelto."
+  },
+  {
+    "id": "programacion",
+    "title": "Programación en manufactura discreta y Gantt",
+    "unidad": "1er parcial",
+    "description": "Unidad de transformación (desalistar, preparar, operar), tiempo total de operación, pérdidas por causa, Gantt de máquinas y de conjuntos, actividades múltiples (hombre-máquina) y asignación de operarios con horarios resueltos."
+  },
+  {
+    "id": "proyectos",
+    "title": "Camino crítico y PERT",
+    "unidad": "2do parcial",
+    "description": "Red de actividades, fechas tempranas y tardías, margen de flotamiento, camino crítico, aceleración y PERT con probabilidad de cumplir un plazo, con un ejemplo resuelto."
+  },
+  {
+    "id": "logistica",
+    "title": "Logística, compras, calidad y mantenimiento",
+    "unidad": "2do parcial",
+    "description": "SLA/SLI/SLD/SLR, tiempos de gestión y GTA, sistema de adquisiciones, órdenes de compra, formas logísticas, circuito de recepción (IRE, ICCR), control de calidad, mantenimiento y órdenes de producción."
+  },
+  {
+    "id": "stock",
+    "title": "Stock y lote económico",
+    "unidad": "2do parcial",
+    "description": "Stock y existencia, causas previstas e imprevistas, costos de almacenamiento y adquisición, lote económico, evolución del stock, reposición por punto de pedido y por período constante y stock de seguridad, con el cuadro de un final resuelto."
+  },
+  {
+    "id": "lean-kanban-toc",
+    "title": "Toyota, Kanban, Andon y TOC",
+    "unidad": "2do parcial",
+    "description": "Sistema Toyota, tipos de Kanban y reglas de oro, Andon, el Kanban de la ventana V11-9 paso a paso y teoría de las restricciones."
+  },
+  {
+    "id": "final",
+    "title": "El final: formato, V/F y choice resueltos",
+    "unidad": "Final",
+    "description": "Cómo es el examen (punto 1 práctico excluyente más teoría), los verdadero o falso que se repiten y las preguntas de opción múltiple con su justificación."
+  }
+]

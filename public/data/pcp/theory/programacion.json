@@ -1,0 +1,170 @@
+{
+  "thesis": "Programar en manufactura discreta es asignar a cada unidad de transformación (UT) qué hacer, cuándo y con qué, sabiendo que cada UT siempre desalista, prepara y opera, y que las paradas por causa y el mantenimiento alargan el tiempo real.",
+  "examTip": "El punto 1 del final (excluyente, 45 minutos) suele ser práctico de esta unidad: diagrama hombre-máquina, Gantt de máquinas por turnos o asignación de operarios con horarios. Respetá proporción y prolijidad en los diagramas.",
+  "concepts": [
+    "UT: desalistar, preparar, operar",
+    "Ttop = Ttpr + Tta + Ttdl",
+    "Demoras técnicas",
+    "Pérdidas por causa",
+    "Gantt de máquinas",
+    "Interferencias",
+    "Actividades múltiples",
+    "Asignación de operarios"
+  ],
+  "sections": [
+    {
+      "h": "Unidad de transformación y tiempo total de operación",
+      "p": "Cada UT desalista (lo deja la UT anterior; su tiempo se imputa a la UT precedente), prepara y opera. Desalistamiento: Tdl = didl + tdl (demoras al inicio + tiempo efectivo). Preparación: Ttpr = dipr + tpr + dt (demoras al inicio + preparación real + demora técnica: temperatura, viscosidad, calentar una matriz). Operación: Tta = ta·Q / η. Tiempo total: Ttop = Ttpr + Tta + Ttdl. La programación interviene en desalistamiento, preparación y operación. Orden lógico: el desalistamiento de la UT (N−1) es anterior a la preparación de la UT (N), y la operación de la UT (N) es posterior a su preparación.",
+      "easy": "Desarmar lo anterior, preparar, producir: siempre en ese orden."
+    },
+    {
+      "h": "Pérdidas por causa y mantenimiento",
+      "p": "Causas: ausencias (gremiales, personales), falta de energía, falta de insumos, accidentes, fallas de programación o de dirección. Rendimiento por causa: ηpc = (Ttop − Ttpc) / Ttop (ejemplo de clase: (100.000 − 6.464) / 100.000 = 0,935). Incidencia de una causa: Ipc = C1 / Ttpc (llegadas tarde 1.861 / 6.464 = 0,288). Las horas de reparación no son pérdida por causa: mientras dura el mantenimiento el equipo no produce. Break, almuerzo, corte de energía, ir al baño y una reunión sindical son paradas por causa; el engrase programado es mantenimiento.",
+      "easy": "Lo que frena la máquina sin que se rompa es «por causa»; si la están reparando, es mantenimiento."
+    },
+    {
+      "h": "Gantt de máquinas",
+      "p": "Se representan las máquinas en filas y el tiempo en columnas (por turnos y días), con cuatro estados posibles: operación, parada por causa, mantenimiento y fuera de servicio. Consigna típica de final: 4 máquinas en 3 turnos por 3 días (0–8, 8–16 y 16–24 h), pasando a barras los intervalos dados (por ejemplo 0:04 d1 a 3:16 d2 operación; 3:17 d2 a 14:31 d2 parada por causa; etc.).",
+      "easy": "Una fila por máquina, una escala de horas y cada intervalo pintado según su estado."
+    },
+    {
+      "h": "Gantt de conjuntos con y sin interferencia",
+      "p": "1) Árbol del producto respetando precedencias. 2) Para cada ítem y puesto, días = Ta·Q / (η · 60 · Qm · horas por día), redondeando hacia arriba (Qm = máquinas del puesto). 3) Se programa hacia atrás: desde la última operación del ítem que se termina último hasta la primera, sumando el GTA del insumo. 4) «Con interferencia» quedan superposiciones de un mismo puesto; se sombrean y se corren los ítems para resolverlas, obteniendo el Gantt sin interferencia (más largo).",
+      "easy": "Programás de atrás para adelante; si dos ítems usan el mismo puesto a la vez, corrés uno.",
+      "steps": [
+        "T01 en P1: Ta 12,3 min, Q 120, η 0,82, 2 máquinas, 5 h/día → 12,3 × 120 / 0,82 / 60 / 2 / 5 = 3,00 → 3 días.",
+        "A01 en P2: 1,2 × 240 / 0,98 / 60 / 1 / 5 = 0,98 → 1 día.",
+        "A03 en P4: 5,9 × 360 / 1,19 / 60 / 3 / 5 = 1,98 → 2 días.",
+        "En el ejercicio completo de la guía de finales el proyecto da 29 días; en otro, 20 días con interferencias y 21 sin."
+      ]
+    },
+    {
+      "h": "Actividades múltiples (diagrama hombre-máquina)",
+      "p": "Se dibuja una columna por operario y por máquina, minuto a minuto. El operario prepara (PC), carga (C), descarga (D), se va fuera del puesto o queda inactivo (I); la máquina se prepara, se carga, opera (OP) y se descarga. Interferencia de la máquina: tiempo que espera terminada sin que nadie la atienda. Interferencia del operario: tiempo que no puede hacer nada porque todas sus máquinas están operando o paradas. Tiempo restante de máquina: desde que termina la descarga de su última pieza hasta el cierre de la actividad (por ejemplo, el minuto 60). Si una máquina entra en parada por causa antes de terminar una pieza, esa pieza se pierde; si la pieza ya estaba terminada, vale y se descarga después.",
+      "easy": "Es una planilla minuto a minuto: cada vez que una máquina espera a un operario, eso es interferencia de máquina.",
+      "steps": [
+        "Consigna típica (final): 2 operarios, 5 máquinas, misma pieza; operación 8 min, carga 5 min, descarga 3 min, 10 piezas (2 por máquina), sin preparación.",
+        "Cada operario carga sus máquinas en secuencia; mientras una opera, va a cargar o descargar otra.",
+        "Al final se suman, por columna, los minutos de espera (interferencia) y los minutos desde la última descarga hasta el 60 (tiempo restante)."
+      ]
+    },
+    {
+      "h": "Asignación de operarios y horario (finales 2019)",
+      "p": "Operaciones con Ta 18, 12, 11 y 6 min; operarios con η: A 0,75; B 1,2; C 1; D 1. Óptimo: el mejor rendimiento en la operación más larga. Viable: el mismo criterio pero respetando quién es apto para cada operación. Tr = Ta / η. Se fabrican 5 piezas desde las 9:00. Regla de encadenamiento: si la operación siguiente es más rápida, su última pieza empieza cuando termina la última de la anterior (no queda esperando); si es más lenta, su primera pieza empieza cuando termina la primera de la anterior. Si el horario pasara de las 12, se corre después del almuerzo.",
+      "easy": "Pegás las filas por el final si la que sigue es más rápida y por el principio si es más lenta.",
+      "steps": [
+        "Caso 1: B 18/1,2 = 15; C 12; D 11; A 6/0,75 = 8 → total 46 min por pieza.",
+        "Caso 2 (otra aptitud): D 18; B 12/1,2 = 10; C 11; A 8 → total 47 min. Como B es más rápida que D, se alinea por la pieza 5; C es más lenta que B, se alinea por la pieza 1."
+      ],
+      "tables": [
+        {
+          "title": "Caso 1 · 5 piezas desde las 9:00",
+          "head": [
+            "Operación",
+            "Tr",
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5"
+          ],
+          "rows": [
+            [
+              "Op 10 · B (η 1,2)",
+              "15 min",
+              "09:00–09:15",
+              "09:15–09:30",
+              "09:30–09:45",
+              "09:45–10:00",
+              "10:00–10:15"
+            ],
+            [
+              "Op 15 · C (η 1)",
+              "12 min",
+              "09:27–09:39",
+              "09:39–09:51",
+              "09:51–10:03",
+              "10:03–10:15",
+              "10:15–10:27"
+            ],
+            [
+              "Op 20 · D (η 1)",
+              "11 min",
+              "09:43–09:54",
+              "09:54–10:05",
+              "10:05–10:16",
+              "10:16–10:27",
+              "10:27–10:38"
+            ],
+            [
+              "Op 25 · A (η 0,75)",
+              "8 min",
+              "10:06–10:14",
+              "10:14–10:22",
+              "10:22–10:30",
+              "10:30–10:38",
+              "10:38–10:46"
+            ]
+          ],
+          "note": "Termina a las 10:46. En la guía de finales la primera pieza de A figura a las 10:14, pero arrancando a las 10:06 su quinta pieza empieza justo a las 10:38, cuando D termina."
+        },
+        {
+          "title": "Caso 2 · 5 piezas desde las 9:00",
+          "head": [
+            "Operación",
+            "Tr",
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5"
+          ],
+          "rows": [
+            [
+              "Op 10 · D (η 1)",
+              "18 min",
+              "09:00–09:18",
+              "09:18–09:36",
+              "09:36–09:54",
+              "09:54–10:12",
+              "10:12–10:30"
+            ],
+            [
+              "Op 15 · B (η 1,2)",
+              "10 min",
+              "09:50–10:00",
+              "10:00–10:10",
+              "10:10–10:20",
+              "10:20–10:30",
+              "10:30–10:40"
+            ],
+            [
+              "Op 20 · C (η 1)",
+              "11 min",
+              "10:00–10:11",
+              "10:11–10:22",
+              "10:22–10:33",
+              "10:33–10:44",
+              "10:44–10:55"
+            ],
+            [
+              "Op 25 · A (η 0,75)",
+              "8 min",
+              "10:23–10:31",
+              "10:31–10:39",
+              "10:39–10:47",
+              "10:47–10:55",
+              "10:55–11:03"
+            ]
+          ],
+          "note": "Termina a las 11:03. En la guía de finales la fila de A figura arrancando a las 10:13, pero con la regla da 10:23 (10:23 + 5 × 8 = 11:03)."
+        }
+      ]
+    },
+    {
+      "h": "Política de fabricación: qué tercerizar",
+      "p": "Se arma una matriz conjuntos y subconjuntos × puestos con las horas necesarias (Tr = Ta·η o Ta/η según cómo esté dado el rendimiento), se suman filas y columnas, y se compara con la capacidad (horas de turno + horas extra). La diferencia es lo que hay que tercerizar: se eligen los subconjuntos cuya suma cubra justo el faltante. Ojo: hay que verificar la capacidad de cada puesto, no solo el total. Costo = horas de turno × tarifa + horas extra × tarifa + horas tercerizadas × tarifa.",
+      "easy": "Si no te alcanza la planta, mandás afuera los subconjuntos que tapan justo el agujero, y chequeás puesto por puesto."
+    }
+  ]
+}

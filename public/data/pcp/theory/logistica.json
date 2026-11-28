@@ -1,0 +1,52 @@
+{
+  "thesis": "La logística de aprovisionamiento tiene que poner cada insumo disponible en cantidad, calidad y oportunidad: ni antes ni después. Se organiza en cuatro partes (adquirir, recibir, custodiar y distribuir) y su tiempo total es el giro total de adquisición (GTA).",
+  "examTip": "En los choice se confunden los sectores: compras compra; portería cuenta y emite el IRE; CCR controla y emite el ICCR; depósito custodia; administración paga. Y las OC abiertas sí permiten saber monto y tiempo gracias al programa de producción.",
+  "concepts": [
+    "SLA, SLI, SLD, SLR",
+    "Adquirir, recibir, custodiar, distribuir",
+    "GTA y tiempos de gestión",
+    "Sistema de adquisiciones",
+    "OC cerrada y abierta",
+    "Centralizado y descentralizado",
+    "IRE, PMR, PAR, ICCR",
+    "Mantenimiento correctivo, preventivo, predictivo",
+    "OPG, OPPT, OPCL, OPOP"
+  ],
+  "sections": [
+    {
+      "h": "Tipos de logística",
+      "p": "SLA (aprovisionamiento): provisión de insumos productivos y no productivos (físicos, tecnológicos y servicios) desde los proveedores. SLI (interna): movimiento de partes para la producción. SLD (distribución): entrega de productos al cliente; vincula ventas (recibe el pedido), almacén de PT (verifica existencia), producción (si no hay), despacho y administración (documentación, remitos, registro). SLR (retorno): recuperación de productos del cliente por destrucción, reparación, reciclado, vencimiento o entrega errónea.",
+      "easy": "Entra (SLA), se mueve adentro (SLI), sale al cliente (SLD) y a veces vuelve (SLR)."
+    },
+    {
+      "h": "Circuito de compra y tiempos de gestión (GTA)",
+      "p": "El usuario hace el requerimiento → pedido de compra → orden de compra al proveedor (con copia a administración para preparar el pago) → el proveedor entrega → portería recibe, cuenta bultos y emite el informe de recepción (IRE) → CCR mide y aprueba → depósito almacena y distribuye. Tiempos: gestión de aprovisionamiento = OC generada − pedido recibido; gestión del proveedor = parte recibida − OC generada (variable, no depende de la planta); recepción I = IRE − parte recibida; control de calidad de recepción = informe de CC − IRE; recepción II = parte disponible − informe de CC. Su suma es el tiempo total de aprovisionamiento (GTA). El ítem está disponible recién después de la aprobación de CCR y el almacenaje, no cuando portería emite el IRE. Cada operación de un ítem puede tener su propio GTA.",
+      "easy": "El GTA es el reloj desde que alguien pide algo hasta que lo tiene en el depósito, listo para usar."
+    },
+    {
+      "h": "Sistema de adquisiciones",
+      "p": "Partes: investigación de fuentes (ingeniería de producto, desarrollo y administración evalúan al proveedor en lo técnico, comercial y económico; precede al alta), registro de proveedores (base con datos de la sociedad, rubro, insumos o servicios que ofrece, categoría de calidad estándar o certificada; se priorizan con Pareto/ABC y ranking), sistema de cotizaciones (listas y precios históricos, pedido de cotización, concurso de precios), ingeniería de compras (analiza si el precio es razonable) y administración de compras (emite la documentación de compra). Órdenes de compra: cerradas (todo definido: cantidad, fecha, precio) y abiertas en cantidad o en fecha (se ajustan al programa de producción).",
+      "easy": "Primero buscás y calificás proveedores, después cotizás y recién ahí administración de compras emite la OC."
+    },
+    {
+      "h": "Formas logísticas en abastecimiento",
+      "p": "Centralizado (una planta; con integración y entregas JIT hay vinculación electrónica con el proveedor). Descentralizado parcial: un único organismo abastecedor para varias plantas (compra central y distribuye). Descentralizado total: varias plantas, cada una con su organismo abastecedor.",
+      "easy": "Centralizado = un comprador; descentralizado total = cada planta compra lo suyo."
+    },
+    {
+      "h": "Control de calidad",
+      "p": "Hoja analítica de calidad (HAC) de recepción, de proceso y final: define las acciones de control sobre variables y atributos. Recepción: IRE → PMR (parte de muestra de recepción) → PAR (parte de análisis) → ICCR (informe de CC de recepción). Proceso: inspeccionar al inicio del lote o turno para verificar el set-up, herramientas, orden y limpieza, materiales y aspecto. Final: PMF (parte de muestra final) → ICCF (informe de control final).",
+      "easy": "Cada etapa tiene su papel: muestra, análisis e informe."
+    },
+    {
+      "h": "Mantenimiento",
+      "p": "Correctivo (MAC): repara cuando hay falla. Preventivo (MPR): se anticipa con registros de cuándo cambiar, reparar o lubricar. Predictivo (MPD): mide variables programadas (sobre todo las sometidas a cargas dinámicas) con buen soporte informático. Funcionamiento: el usuario emite la SOM (número, fecha, solicitante, elemento, falla, carácter crítico, urgente o normal) → orden de reparación (avance, tiempos, materiales, RH; sirve para costear y para el historial, que se registra en una base de datos). Los repuestos se piden al almacén de repuestos.",
+      "easy": "Correctivo arregla, preventivo se adelanta por calendario, predictivo mide y avisa."
+    },
+    {
+      "h": "Órdenes de producción y estructura de PCP",
+      "p": "OPG (global): acompaña al producto todo el ciclo, para construcciones unitarias. OPPT (producto terminado): cubre el montaje. OPCL (cliente): se emite contra el pedido del cliente desde donde el producto se puede individualizar. OPOP (por operación): soporte del Kanban y del costeo ABC. Estructura de PCP: ventas le indica los pedidos; ingeniería de producto aporta la documentación del producto; ingeniería de manufactura, la del proceso; calidad, los planes de control; y producción recibe los programas.",
+      "easy": "Hay órdenes para todo el producto, para el montaje, para cada cliente o para cada operación."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "thesis": "El sistema Toyota busca reducir costos produciendo solo lo necesario, en la cantidad y el momento justos. Su herramienta de información es el Kanban, que arrastra la producción desde el despacho hacia atrás. La teoría de las restricciones agrega una idea: el sistema va a la velocidad de su cuello de botella.",
+  "examTip": "Regla para el choice: el puesto posterior retira con el KT; las piezas en el almacén tienen el KP; el kanbanero acumula KP; y se fabrica en el orden en que se despegaron los Kanban, nunca por mayor cantidad.",
+  "concepts": [
+    "Sistema Toyota",
+    "JIT",
+    "KP, KT, KV, triangular",
+    "Kanbanero",
+    "Reglas de oro",
+    "Andon",
+    "Pokayoke",
+    "TOC",
+    "Cuello de botella",
+    "Throughput"
+  ],
+  "sections": [
+    {
+      "h": "Sistema Toyota",
+      "p": "Nació para reducir costos: eliminar lo innecesario, producir las cantidades requeridas, sin stocks. Pilares: control cuantitativo (se adapta a la variación de la demanda), aseguramiento de la calidad (solo pasan piezas OK), flexibilidad laboral (trabajadores polifuncionales), respeto humano (al puesto no le debe faltar ningún recurso) y pensamiento creativo (ideas de mejora de los trabajadores). Se aplica sobre todo en ensamble.",
+      "easy": "Hacer solo lo que se pide, bien y con la gente aportando ideas."
+    },
+    {
+      "h": "Kanban",
+      "p": "Tarjeta que acompaña al ítem con su información (código, nombre, cantidad o lote, almacén y estante, proveedor, origen y destino). Kanban de producción (KP): indica qué y cuánto fabricar; se junta en el buzón o kanbanero. Kanban de transporte (KT): indica cuánto retirar del puesto precedente. Kanban de proveedor (KV): para reponer desde un proveedor como si fuera parte de la planta. Triangular: por punto de pedido, para lotes grandes con tiempos bajos. Otros: urgente, de emergencia. Funcionamiento: las piezas se depositan en el almacén con su KP; el puesto posterior va con el KT, despega el KP (lo deja en el kanbanero para que se reponga), pega el KT y se lleva las piezas. Es un sistema de arrastre que controla la información de cada proceso, logra JIT, ayuda a nivelar la producción y coordina a los proveedores.",
+      "easy": "El que necesita va a buscar con su tarjeta; la tarjeta que queda avisa qué hay que reponer."
+    },
+    {
+      "h": "Reglas de oro",
+      "p": "1) El proceso posterior retira del anterior lo necesario, en la cantidad y el momento justos: no se retira sin Kanban, ni en cantidad distinta, y el Kanban va adherido al ítem. 2) El proceso anterior fabrica solo lo retirado, en el orden en que se entregaron los Kanban. 3) Los defectuosos nunca pasan al proceso siguiente. 4) El número de Kanban debe minimizarse. 5) El Kanban sirve para adaptarse a las fluctuaciones de la demanda (cambiando gradualmente la frecuencia de los lotes), no para nivelar la demanda.",
+      "easy": "Retirar con tarjeta, reponer lo retirado, nunca pasar fallas, pocas tarjetas y adaptarse a la demanda."
+    },
+    {
+      "h": "Andon",
+      "p": "Tablero de luces a la vista de todos. Luz amarilla: un puesto pide ayuda (problema en el puesto, la línea sigue). Luz roja: se para la línea hasta resolver la falla y se frenan los Kanban internos. Es control visual de problemas, no un sistema para seguir la demanda. Se complementa con el autocontrol y el pokayoke (paradas automáticas ante fallas).",
+      "easy": "Amarillo: «ayúdenme»; rojo: «se para todo»."
+    },
+    {
+      "h": "Final · Kanban de la ventana V11-9",
+      "p": "Planta de aberturas de aluminio con almacenes 0 a 3, puestos 1 a 3, kanbaneros 1 a 3 y proveedores A a E. Recorrer desde el pedido en despacho hasta el almacén 0.",
+      "easy": "Se recorre de adelante hacia atrás: cada puesto deja los KP para que el anterior reponga.",
+      "steps": [
+        "Despacho va con el KT V11-9 al almacén 3, despega el KP V11-9 de la ventana, lo deja en el kanbanero 3, pega el KT y se lleva la ventana.",
+        "El puesto 3 toma el KP V11-9 del kanbanero 3 y va al almacén 2 con KT marco, hoja, cerrojo, rodamiento y tornillería A; deja los KP de marco y hoja en el kanbanero 2 y los KV de cerrojo, rodamiento y tornillería A para los proveedores (D y C).",
+        "El puesto 2 toma los KP de marco y hoja y va al almacén 1 con KT de perfiles (P1M, P2M, P1H, P2H), burletes (B1H, B2H), vidrio y tornillería B; deja los KP de perfiles y burletes en el kanbanero 1 y los KV de vidrio y tornillería B para sus proveedores.",
+        "El puesto 1 toma esos KP y va al almacén 0 con KT de perfil marco, perfil hoja y rollo de burlete; deja los KV para que los proveedores A y B repongan el almacén 0."
+      ]
+    },
+    {
+      "h": "Teoría de las restricciones (TOC)",
+      "p": "La meta es ganar dinero; sin restricciones la utilidad sería infinita. Restricción: limitación por encima de la cual no se puede avanzar; el proceso va a la velocidad de su actividad más lenta (cuello de botella = recurso con capacidad menor a la demandada). Tipos: externas (mercado: la demanda limita) e internas: lógica (flujo de información), física (falta de espacio, faltante), de capacidad, logística, de material (mala programación de necesidades), política (reglas que frenan) y personal o de comportamiento. Objetivos: maximizar el throughput (dinero que entra), optimizar inventarios y minimizar gastos de operación. Cinco pasos de mejora continua: identificar la restricción, explotarla, subordinar todo a ella, elevarla y volver a empezar (el cuello se mueve a otro lugar).",
+      "easy": "La cadena es tan fuerte como su eslabón más débil: mejorás ese y aparece otro."
+    }
+  ]
+}

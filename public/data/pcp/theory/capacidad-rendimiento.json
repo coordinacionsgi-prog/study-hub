@@ -1,0 +1,55 @@
+{
+  "thesis": "La capacidad se mide con un indicador de rendimiento η = Σ(Ta·Q) / ΣTr: cuánto tiempo «vale» lo que se produjo contra el tiempo que realmente se usó. En manufactura discreta la limitan el recurso humano y la máquina; en proceso continuo, solo la tecnología.",
+  "examTip": "El error clásico: promediar los rendimientos de cada operación. Siempre se suman numerador y denominador por separado y recién ahí se divide.",
+  "concepts": [
+    "η = ΣTa·Q / ΣTr",
+    "Ta (asignado) y Tn (normalizado)",
+    "ηp, ηt, IT",
+    "Capacidad RH, RH + MQ, MQ",
+    "Trabajo múltiple",
+    "Sistemas móviles"
+  ],
+  "sections": [
+    {
+      "h": "Indicador de rendimiento",
+      "p": "Se arma una matriz con los registros del sistema de programación y control (productos, procesos, RH, tiempos asignados, órdenes emitidas y cumplidas). Para cada operación: Tr (tiempo real insumido) y Ta·Q (tiempo asignado por cantidad fabricada). η = Σ(Ta·Q) / ΣTr. Ejemplo de la cátedra: ΣTa·Q = 480,5 y ΣTr = 510 → η = 0,942 (94,2 %). No se cuentan refrigerios, almuerzos ni paradas de máquina en Tr. Forma errónea: promediar los cocientes de cada operación.",
+      "easy": "Si producís en 510 minutos lo que «debería» llevar 480,5, rendiste 94,2 %."
+    },
+    {
+      "h": "Ta y Tn",
+      "p": "Tn (tiempo normalizado o básico): deriva de la medición del tiempo observado, ajustado por la actuación. Ta (tiempo asignado): se obtiene a partir del Tn sumando suplementos; por eso Ta ≠ Tn y el Tn permite obtener el Ta (el Ta no se mide directamente).",
+      "easy": "Medís, normalizás (Tn) y le sumás tolerancias: eso es el Ta."
+    },
+    {
+      "h": "Rendimiento productivo, total e índice total",
+      "p": "Rendimiento productivo: ηp = Q·Ta / Tr. Rendimiento total: ηt = (Q·Ta + Tprep asignado) / (Tr + Tprep real + Tparada por causa del operario). Índice total: IT = (Q·Ta + Tprep asignado) / (Tr + Tprep real + Tparada por causa del operario + Tparada por causa de la empresa). El IT castiga también las paradas que no son culpa del operario. Para valores globales se suman las columnas y se divide al final.",
+      "easy": "ηp mira solo la producción; ηt suma la preparación y las paradas del operario; el IT suma además las paradas de la empresa."
+    },
+    {
+      "h": "Final 30/07/2019 · Rendimiento de un sector",
+      "p": "Un sector hace 620 piezas que pasan por tres operaciones con varios operarios. Datos: cilindrado Ta = 2,2 min (operarios con Tr 462, 440 y 440); perforado Ta = 1,5 (Tr 525 y 425); ranurado Ta = 2 (Tr 390, 392 y 480). Tr de cada operario = 9 h × 60 + 10 min − las paradas que figuren.",
+      "easy": "Sumás todo el tiempo «que vale» lo producido y lo dividís por todo el tiempo real.",
+      "steps": [
+        "Numerador: Σ Q·Ta = 620 × (2,2 + 1,5 + 2) = 3.534 min.",
+        "Denominador: Σ Tr = 462 + 440 + 440 + 525 + 425 + 390 + 392 + 480 = 3.554 min.",
+        "η sector = 3.534 / 3.554 = 0,994 (99,4 %).",
+        "Si promediaras los rendimientos de cada operación (1,016; 0,979; 0,983) te daría 0,993: ese es el error que la cátedra marca."
+      ]
+    },
+    {
+      "h": "Capacidad en trabajo individual en un puesto",
+      "p": "1) Depende del RH (armado, bobinado manual, control de facturas): Hac/día = (Hpr − Hpc)·η, con Hpr = horas de presencia (Hsa − Hen) y Hpc = horas perdidas por causa. 2) Compartida RH + máquina (torno convencional, agujereado manual): Hac/día = [(Hpr − Hpc)·η] − Hpm (horas perdidas por desperfecto de la máquina). 3) Definida por la máquina (CNC automático): Cmaq = Htu − Hpe − Hpm (horas del turno menos pérdidas por causa y por desperfecto). Ejemplo de choice: cortadora manual → centro de mecanizado → rebabado con lija = RH y MQ – MQ – RH.",
+      "easy": "Si trabaja la persona sola, manda el rendimiento humano; si la máquina es automática, mandan las horas de máquina."
+    },
+    {
+      "h": "Trabajo múltiple",
+      "p": "En un puesto: grupo de operarios para una máquina grande (laminación, prensa hidráulica): Cmaq = Htu − Hpe − HpRH − Hpm. En varias máquinas: un operario (o varios) atiende varias máquinas (tornos CNC, telares); se analiza con el diagrama de actividades múltiples (ver Programación). Trabajo múltiple compuesto: un operario atiende varias máquinas en el mismo puesto.",
+      "easy": "Varios para una máquina, o uno para varias."
+    },
+    {
+      "h": "Capacidad en sistemas móviles",
+      "p": "Se desplazan juntos el RH y la TE respecto del objeto a elaborar. Con desplazamiento: construcción de un camino, ruta, gasoducto, puente carretero. Sin desplazamiento: edificio, buque, instalación de una planta o de una antena. Se programan por camino crítico: más que la capacidad individual de cada equipo importa que el proyecto avance en plazo.",
+      "easy": "En una ruta el equipo avanza con la obra; en un edificio el equipo se queda y la obra crece."
+    }
+  ]
+}

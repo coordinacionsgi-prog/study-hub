@@ -48,5 +48,10 @@
     "id": "investigacion-operativa",
     "title": "Investigación Operativa",
     "description": "Final: Markov, colas, CPM/PERT, programación lineal (simplex y dualidad), transporte, asignación e inventarios, con los ejercicios de la cátedra resueltos y la teoría que toman."
+  },
+  {
+    "id": "pcp",
+    "title": "Planificación y Control de la Producción",
+    "description": "Final: sistema empresario y MRP, capacidad y rendimiento, programación (Gantt, hombre-máquina, asignación de operarios), camino crítico y PERT, logística y compras, stock y lote económico, Kanban, Andon y TOC, con ejercicios de finales resueltos y los V/F y choice justificados."
   }
 ]

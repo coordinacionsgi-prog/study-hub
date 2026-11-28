@@ -1,0 +1,126 @@
+{
+  "thesis": "Por tener stock perdés (capital inmovilizado, almacén, seguros) y por no tenerlo también (paradas, ventas perdidas). El lote económico es la cantidad que hace mínimo el costo total: donde el costo de almacenamiento iguala al de adquisición.",
+  "examTip": "En el final dan el cuadro con un par de datos y hay que completarlo. La clave: en el punto de equilibrio Calm = Cadq = Cts/2. Con eso sacás K, n y el Qe.",
+  "concepts": [
+    "Stock vs existencia",
+    "Estático y dinámico",
+    "Causas previstas e imprevistas",
+    "Calm = ½·q·b·P",
+    "Cadq = K·n",
+    "Qe = √(2KD/bP)",
+    "Punto de pedido",
+    "Período constante",
+    "Stock de seguridad (Munier)"
+  ],
+  "sections": [
+    {
+      "h": "Conceptos",
+      "p": "Stock: unidades de propiedad de la empresa en espacios propios o de terceros (insumo físico). Existencia: lo que registra el sistema (soporte informático); deberían coincidir. Estático: en lugares fijos; dinámico: viajando en un transporte. Almacén: espacio y recursos para custodiar (MP, partes, repuestos, PT). Efectos económicos de tener stock: personal del almacén, equipos de movimiento, espacio físico, seguros y capital inmovilizado; de no tenerlo: pérdida de venta y paradas.",
+      "easy": "El stock es lo que hay en la estantería; la existencia, lo que dice la computadora."
+    },
+    {
+      "h": "Causas generadoras de stock",
+      "p": "Previstas: producción mayor a las ventas, compras mínimas impuestas por el proveedor, fijación de stock de protección y criticidad o dificultad de adquisición. Imprevistas: caída de ventas, consumos inferiores a los previstos, interrupción del proceso productivo, rotura de máquinas (y, según la resolución de un choice, una oferta del proveedor que aparece en el momento). Menor consumo que el previsto puede dar sobrestock; mayor consumo, carencia (el tiempo de reposición no cambia con el consumo).",
+      "easy": "Previsto es lo que decidiste vos; imprevisto, lo que te pasó."
+    },
+    {
+      "h": "Costos del stock y lote económico",
+      "p": "Costo de almacenamiento: Calm = ½·q·b·P (b = tasa anual, P = precio; incluye almacén, personal, equipos de movimiento, seguros del almacén). Costo de adquisición: Cadq = K·n (K = costo de cada orden, n = D/q pedidos; incluye gastos operativos de compra, personal del área, seguros de movilidad). Cts = Calm + Cadq. A mayor q, sube Calm y baja Cadq; el mínimo está donde se igualan: Qe = √(2·K·D / (b·P)). El costo total NO es mínimo cuando Calm y Cadq son mínimos a la vez (no se puede), sino en el equilibrio. A menor período, mayor costo de adquisición.",
+      "easy": "Pedir mucho de una vez cuesta en depósito; pedir seguido cuesta en órdenes. El lote económico es el punto justo."
+    },
+    {
+      "h": "Final 15/02/2017 · Cuadro de lote económico",
+      "p": "Datos: D = 1.200 unidades por año, b·P = 20 por unidad y por año y, en el punto de equilibrio, n = 8. Completar el cuadro para distintos períodos de reposición.",
+      "easy": "Si Calm = Cadq en el equilibrio, con n = 8 sacás K, y con K completás todo.",
+      "steps": [
+        "En el equilibrio q = 1.200 / 8 = 150 → Calm = ½ × 150 × 20 = 1.500 = Cadq → K = 1.500 / 8 = 187,5.",
+        "Comprobación: Qe = √(2 × 187,5 × 1.200 / 20) = 150 unidades (un pedido cada 45 días)."
+      ],
+      "tables": [
+        {
+          "title": "Cuadro completo",
+          "head": [
+            "Período (días)",
+            "q",
+            "n",
+            "Calm",
+            "Cadq",
+            "Cts"
+          ],
+          "rows": [
+            [
+              "360",
+              "1.200",
+              "1",
+              "$12.000",
+              "$187,5",
+              "$12.187,5"
+            ],
+            [
+              "180",
+              "600",
+              "2",
+              "$6.000",
+              "$375,0",
+              "$6.375,0"
+            ],
+            [
+              "90",
+              "300",
+              "4",
+              "$3.000",
+              "$750,0",
+              "$3.750,0"
+            ],
+            [
+              "60",
+              "200",
+              "6",
+              "$2.000",
+              "$1.125,0",
+              "$3.125,0"
+            ],
+            [
+              "45",
+              "150",
+              "8",
+              "$1.500",
+              "$1.500,0",
+              "$3.000,0"
+            ],
+            [
+              "30",
+              "100",
+              "12",
+              "$1.000",
+              "$2.250,0",
+              "$3.250,0"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "El mínimo (Cts = $3.000) está en 45 días, donde Calm = Cadq."
+        }
+      ]
+    },
+    {
+      "h": "Evolución del stock y tipos de reposición",
+      "p": "Stock promedio = q·T / 2 para un solo pedido en el período; con n pedidos, q·Tn / 2n: comprar para la mitad del período deja la mitad del stock. Elementos: lote (Qe), cantidad de reposición (Qr), stock de seguridad (Qs), punto de pedido (Pp), período (P) y tiempo de reposición tr = GTA. Reposición por punto de pedido: se pide siempre al llegar al mismo nivel; si cambia la demanda cambia el período. Reposición por período constante: se pide cada cierto tiempo sin importar el consumo; cambia la cantidad a pedir (Qped = Qmáx − Qdisponible). En ambos el tiempo de reposición es fijo: depende del proveedor (GTA), no de la demanda. El consumo total incluye el consumo útil.",
+      "easy": "Punto de pedido: misma cantidad, fechas variables. Período constante: mismas fechas, cantidades variables."
+    },
+    {
+      "h": "Stock de seguridad (Munier)",
+      "p": "Se fija por aceleraciones de consumo y retrasos de proveedores, según el riesgo que se quiera asumir. Fórmula de Munier: Sp = H·√(c·tr), con c = consumo diario promedio, tr = tiempo de reposición y H = factor de riesgo (costo de paralizar la producción, eficiencia de la inspección, calidad final del producto, comportamiento del proveedor). Aumenta con el tiempo de reposición y con el factor de riesgo.",
+      "easy": "Más riesgo o más demora del proveedor → más colchón.",
+      "steps": [
+        "Ejemplo propio: H = 1,5; c = 40 u/día; tr = 9 días → Sp = 1,5 × √(40 × 9) = 1,5 × 18,97 ≈ 28,5 unidades."
+      ]
+    },
+    {
+      "h": "Carencia por aceleración del consumo (final)",
+      "p": "Se había planificado pedir el día 45 (consumo de 90 unidades en 45 días), pero el consumo se aceleró: se llegó al punto de pedido de 30 unidades el día 27. Con el ritmo nuevo (90 en 27 días, 3,33 por día) el stock se agota el día 36, y como la demora es de 15 días el pedido llega el día 42: hay 6 días de carencia.",
+      "easy": "Si consumís más rápido pero el proveedor tarda lo mismo, te quedás sin stock unos días."
+    }
+  ]
+}

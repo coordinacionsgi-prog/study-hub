@@ -1,0 +1,92 @@
+{
+  "thesis": "El final de PCP tiene un punto 1 práctico excluyente (unos 45 minutos: tiene que estar bien de valor y procedimiento) y tres puntos teóricos con diagramas y conceptos; en total 1,5 horas. En las tomas más recientes también hay preguntas de opción múltiple sobre todo el programa.",
+  "examTip": "Lo práctico que más se repite: diagrama hombre-máquina, Gantt de máquinas por turnos, cuadro de lote económico, rendimiento de un sector y asignación de operarios con horario. Lo teórico: Kanban de la ventana, sistema de administración de compras, reposición de stock, trabajo múltiple, logística de distribución y vinculaciones.",
+  "concepts": [
+    "Punto 1 excluyente",
+    "Teóricos con diagrama",
+    "V/F",
+    "Opción múltiple"
+  ],
+  "sections": [
+    {
+      "h": "Formato y corrección",
+      "p": "Consigna: punto 1 excluyente (OK = 18 puntos con valor y procedimiento correctos; OK(−) = 15 si hay un pequeño desvío; regular = 12), más puntos 2, 3 y 4 (9 puntos si están 100 % conformes en lo gráfico y lo escrito, 6 si al 70 %, 3 si al 35 %). Se aprueba con 42 puntos o más. Error grave anula el punto, solo vale lo escrito y hay que respetar la consigna.",
+      "easy": "Sin el punto 1 bien hecho no aprobás; la teoría suma con diagramas prolijos."
+    },
+    {
+      "h": "Temas teóricos que se repiten",
+      "p": "Trabajo múltiple (definir tiempo de producción e interferencia de operario y de máquina); stock (diagramas Q = f(t) de reposición por punto de pedido y por período constante, con al menos tres períodos); Kanban (interacción KT-KP y Andon); sistema de administración de compras (diagrama, conceptos, tipos de OC); logística de distribución externa (ventas, almacén PT, producción, despacho, administración, cliente); actividades de una UT; vinculación lógica y física; capacidad en sistemas móviles; fabricación mixta y tecnología instalada; relación existencia de partes y programación; sistemas empresarios; modelo proyectivo; tiempo total de una operación con ejemplo numérico.",
+      "easy": "Practicá los diagramas: casi todos los teóricos piden dibujar y explicar."
+    },
+    {
+      "h": "V/F · MRP",
+      "p": "Planifica las partes a partir del producto final: V. Conforma una base de datos para todas las áreas: F. Tiene mayor aplicación en manufactura discreta: V. Programa la línea de producción: F (genera el plan y a partir de él se programa). Mayor aplicación en proceso continuo: F (una resolución lo marcó V por ser «push», pero su aplicación clave es la manufactura discreta).",
+      "easy": "MRP = manufactura discreta y planificación, no programación de la línea."
+    },
+    {
+      "h": "V/F · Reposición de stock",
+      "p": "El tiempo de reposición se incrementa o disminuye con la demanda: F (depende del GTA del proveedor). El punto de pedido varía con la demanda en el sistema de punto de pedido: según la resolución, V (se recalcula para no consumir el stock de seguridad). El punto de pedido es constante en el sistema de período constante si varía la demanda: F. El tiempo de reposición permanece constante si varía la demanda: V. Con punto de pedido constante, el período permanece constante: F (cambia el período). El punto de pedido y el período se mantienen ambos constantes: F.",
+      "easy": "Lo único que no se mueve con la demanda es el tiempo de reposición."
+    },
+    {
+      "h": "V/F · Costo del stock",
+      "p": "El costo total es mínimo si son mínimos Calm y Cadq: F (es mínimo en el equilibrio entre ambos). El costo total es mínimo cuando el período es mínimo: F (a menor período, más costo de adquisición). El lote económico es mínimo cuando es mínimo el costo total: V. El costo del lote económico es menor cuando son mínimos ambos costos: F.",
+      "easy": "Mínimo costo = equilibrio, no los dos mínimos a la vez."
+    },
+    {
+      "h": "V/F · Kanban",
+      "p": "Permite alcanzar el autocontrol: F (eso es el Andon y el pokayoke). Es un sistema para lograr la calidad óptima: F. Permite alcanzar el JIT: V. No permite producir piezas defectuosas: F (no deja que pasen al proceso siguiente). Se aplica para nivelar la demanda: F (se adapta a sus variaciones). Permite motivar al personal e integrar mandos medios: V. Permite entregar solo productos buenos: V. Es de arrastre para sincronizar la producción: V. Coordina entregas de proveedores: V.",
+      "easy": "Kanban = información y arrastre (JIT); no es control de calidad."
+    },
+    {
+      "h": "V/F · Andon",
+      "p": "Luz amarilla para el puesto de trabajo: V. Luz roja para el puesto: según la resolución, V (se para por completo ese puesto), aunque en el choice se aclara que la roja detiene la línea. Luz amarilla para la línea: F. Luz roja para la línea: V. La luz roja impide el movimiento de Kanban externo: F (frena los internos).",
+      "easy": "Amarillo = puesto con problema; rojo = línea parada."
+    },
+    {
+      "h": "V/F · Logística de aprovisionamiento",
+      "p": "El sistema de adquisiciones compra, recibe, custodia y distribuye: F (solo compra; las cuatro partes son del SLA). En el descentralizado parcial cualquier planta compra para otras: F (compra un organismo central y distribuye). En el centralizado el proveedor debe entregar JIT en línea: F (puede, si hay integración). En una OC abierta no se puede saber de antemano monto y tiempo: F (sí, por el programa de producción).",
+      "easy": "Adquisiciones solo compra; las OC abiertas se ajustan al programa."
+    },
+    {
+      "h": "Choice · Distribución interna de una OC",
+      "p": "Correctas: CCR prepara el plan de control y genera el ICC; administración prepara la erogación y registra; portería verifica cantidades y genera el IRE. Dudosas en la resolución: que producción verifique lo solicitado y que el depósito prepare el almacenaje.",
+      "easy": "Portería cuenta, CCR controla, administración paga."
+    },
+    {
+      "h": "Choice · Camino crítico",
+      "p": "Opera mediante una red; cada actividad va de un nodo inicial a uno final; vincula tareas secuenciales y simultáneas; el Gantt en camino crítico visualiza la vinculación de actividades; el diagrama financiero representa el avance económico. Falsas: la tarea crítica no queda definida solo por Ftaef − Fteei (falta restar T); la red no tiene siempre uno solo (ni siempre más de un) camino crítico; no siempre es posible acelerar una crítica.",
+      "easy": "Margen = Ftaef − Fteei − T; puede haber más de un camino crítico."
+    },
+    {
+      "h": "Choice · PERT",
+      "p": "El pesimista resulta de una condición desfavorable; una igualdad de fechas en los dos nodos es condición necesaria pero no suficiente para que sea crítica; el tiempo de una actividad queda definido por su tiempo esperado. Falsas: la varianza depende del tiempo normal (depende de tp y to); el optimista resulta de una condición prevista (es favorable); el desvío es el cuadrado de la varianza (es la raíz); el tiempo puede quedar definido por datos registrados (eso es CPM).",
+      "easy": "PERT trabaja con estimaciones; CPM con registros."
+    },
+    {
+      "h": "Choice · Costos de adquisición y de almacenamiento",
+      "p": "Adquisición: gastos operativos de compra, seguros de movilidad de la compra, personal y equipamiento del área de compras. Almacenamiento: el almacén de planta, la cantidad de partes almacenadas, los equipos de movimiento del almacén y los seguros del stock. Efectos de tener stock: personal del almacén, equipos, seguros, capital inmovilizado (la pérdida de venta es por NO tener).",
+      "easy": "Lo que pasa al comprar es adquisición; lo que pasa mientras está guardado, almacenamiento."
+    },
+    {
+      "h": "Choice · Stock de seguridad y evolución",
+      "p": "Según Munier, el stock de seguridad aumenta con el tiempo de reposición y con el factor de riesgo. Comprar para todo el período implica el máximo stock; para la mitad del período, la mitad del stock. El consumo total incluye al consumo útil (y al stock de seguridad).",
+      "easy": "Más demora o más riesgo, más colchón; pedidos más chicos, menos stock."
+    },
+    {
+      "h": "Choice · Kanban (relación KT-KP e información)",
+      "p": "El puesto precedente fabrica adhiriendo el KP; en el almacén las piezas están con el KP; el kanbanero acumula KP; el puesto posterior se lleva las piezas con el KT. Información posible: cantidad o lote, proveedor, almacén y estante, código y nombre de la parte.",
+      "easy": "KP en el almacén y en el kanbanero; KT viaja con el que retira."
+    },
+    {
+      "h": "Choice · Sistema de adquisiciones y proveedores",
+      "p": "La investigación de fuentes precede al alta de proveedores. La documentación de compra la emite administración de compras (no cotizaciones). Los usuarios entregan la solicitud de adquisición (no van a investigación de fuentes). El registro guarda datos de la sociedad, rubro, categoría (estándar o certificada) e insumos que ofrece; un proveedor con entrega certificada forma parte del registro.",
+      "easy": "Buscar → calificar → registrar → cotizar → comprar."
+    },
+    {
+      "h": "Choice · Primer parcial (SEM, DIF, programación)",
+      "p": "El SEI convierte las partes en producto; el SIP comanda al STF y el STF convierte las partes. Ingresos genuinos: del mercado adquirente hacia el SEI. Dominantes = alto conocimiento; la información confiable ayuda. Portería emite el IR; CCF valida el producto final; administración transfiere VM al proveedor; los productos para el cliente van al almacén de PT. Máquina = bien de uso; producto = bien de cambio. En el tiempo de operación de una UT inciden las paradas por causa; en la preparación, las demoras técnicas.",
+      "easy": "Repasá las parejas: quién hace qué y qué es cada cosa."
+    }
+  ]
+}

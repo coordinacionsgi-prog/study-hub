@@ -1,0 +1,131 @@
+{
+  "intro": "PCP recorre la empresa industrial de punta a punta. El 1er parcial arma el marco (sistema empresario, planeamiento, MRP), mide la capacidad (rendimiento) y programa la manufactura discreta (UT, Gantt, actividades múltiples). El 2do parcial programa proyectos (camino crítico y PERT), abastece la planta (logística, compras, calidad, mantenimiento), administra el stock (lote económico, reposición) y cierra con el sistema Toyota (Kanban, Andon) y la teoría de las restricciones.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Sistema empresario",
+      "subtitle": "SEI, planeamiento, MRP",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 300,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Capacidad",
+      "subtitle": "Rendimiento η",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 560,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Programación",
+      "subtitle": "UT, Gantt, hombre-máquina",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 40,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Proyectos",
+      "subtitle": "Camino crítico, PERT",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 300,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Logística y compras",
+      "subtitle": "GTA, OC, calidad",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n6",
+      "x": 560,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Stock",
+      "subtitle": "Lote económico, reposición",
+      "color": "#4bb3c7"
+    },
+    {
+      "id": "n7",
+      "x": 300,
+      "y": 460,
+      "w": 210,
+      "h": 90,
+      "title": "Toyota y TOC",
+      "subtitle": "Kanban, Andon, restricciones",
+      "color": "#8a9a5b"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n1",
+      "n5"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n6",
+      "n7"
+    ],
+    [
+      "n3",
+      "n7"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Vinculación física vs lógica",
+      "Proceso continuo con ductos fijos (tiempo de vinculación ≈ 0) contra manufactura discreta con todos los grados de libertad para programar."
+    ],
+    [
+      "Planeamiento vs programación",
+      "La idea con gran margen de error contra la asignación exacta de qué, cuánto, cuándo y con qué, sin margen; solo se controla la programación."
+    ],
+    [
+      "ηp vs ηt vs IT",
+      "Solo producción; producción con preparación y paradas del operario; y además las paradas de la empresa."
+    ],
+    [
+      "Punto de pedido vs período constante",
+      "Misma cantidad en fechas variables contra mismas fechas con cantidades variables; el tiempo de reposición no cambia en ninguno."
+    ],
+    [
+      "KP vs KT",
+      "El KP queda con la pieza en el almacén y vuelve al kanbanero para reponer; el KT viaja con quien retira."
+    ],
+    [
+      "CPM vs PERT",
+      "Tiempos registrados (determinísticos) contra tres estimaciones con probabilidad de cumplir el plazo."
+    ]
+  ]
+}

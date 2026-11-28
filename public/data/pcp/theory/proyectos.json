@@ -1,0 +1,109 @@
+{
+  "thesis": "Los grandes proyectos (gasoducto, buque, planta) se programan con una red de actividades. Por camino crítico (tiempos determinísticos) se buscan las tareas sin margen; con PERT (tres estimaciones) se calcula además la probabilidad de terminar en un plazo.",
+  "examTip": "Tarea crítica: margen de flotamiento 0. Que en sus dos nodos coincidan la fecha temprana y la tardía es condición necesaria pero no suficiente; también tiene que cumplirse Ftaef − Fteei − T = 0.",
+  "concepts": [
+    "Red de actividades",
+    "Fecha temprana (Fte)",
+    "Fecha tardía (Fta)",
+    "Margen de flotamiento",
+    "Camino crítico",
+    "Aceleración",
+    "te = (to + 4tn + tp)/6",
+    "σ² = ((tp − to)/6)²",
+    "z = (T − Te)/σ"
+  ],
+  "sections": [
+    {
+      "h": "Red, fechas y margen",
+      "p": "Cada actividad va de un nodo inicial a uno final; la red vincula tareas secuenciales y simultáneas. Fecha temprana de un nodo: la más cercana al origen en que pueden empezar las tareas que salen de él (se toma el MAYOR camino que llega). Fecha tardía: la más lejana en que pueden terminar las que llegan sin atrasar a las siguientes (se toma el MENOR al ir hacia atrás). Margen de flotamiento total = Ftaef − Fteei − T. Tarea crítica: margen 0. Camino crítico: sucesión de tareas críticas que define la duración; puede haber más de uno. Técnicas: CPM (camino crítico), PERT (evaluación y revisión) y RAMPS (recursos y programación).",
+      "easy": "Hacia adelante te quedás con el mayor; hacia atrás, con el menor. Lo que no tiene margen es crítico."
+    },
+    {
+      "h": "Aceleración de proyectos",
+      "p": "Solo se aceleran tareas críticas que sean técnicamente acelerables, en el orden más conveniente (menor costo por unidad de tiempo). Se calcula el costo de acelerar las críticas y se vigila que las no críticas no se vuelvan críticas; después se corrige el Gantt. No siempre es posible acelerar una tarea crítica.",
+      "easy": "Pagás para acortar lo crítico más barato, sin generar caminos críticos nuevos."
+    },
+    {
+      "h": "PERT",
+      "p": "Tiempos estimados: optimista (to, condiciones favorables), normal o más probable (tn, condiciones previstas) y pesimista (tp, condiciones adversas, puede abortar el proyecto). Se asemeja a una distribución beta: te = (to + 4·tn + tp) / 6 y σ² = ((tp − to) / 6)². La varianza depende de tp y to (no del normal). Tiempo medio del proyecto = suma de te del camino crítico; su varianza = suma de las varianzas críticas; desvío = raíz de la varianza. z = (Tobjetivo − Tmedio) / σ y se busca en la tabla normal; para un nivel de confianza dado se hace al revés.",
+      "easy": "Con tres estimaciones sacás un promedio ponderado y, con la campana, la probabilidad de llegar a tiempo."
+    },
+    {
+      "h": "Ejemplo resuelto (propio)",
+      "p": "Actividades con to / tn / tp en semanas: A (2/4/6); B después de A (3/5/13); C después de A (1/2/3); D después de C (2/3/4); E después de B y D (4/6/8). ¿Probabilidad de terminar en 18 semanas?",
+      "easy": "El camino A-B-E es el más largo; con su desvío sacás z.",
+      "tables": [
+        {
+          "title": "Tiempos esperados, varianzas y márgenes",
+          "head": [
+            "Act.",
+            "Precede",
+            "to / tn / tp",
+            "te",
+            "σ²",
+            "Inicio temprano",
+            "Inicio tardío",
+            "Margen"
+          ],
+          "rows": [
+            [
+              "A",
+              "—",
+              "2 / 4 / 6",
+              "4,00",
+              "0,444",
+              "0,00",
+              "0,00",
+              "0,00"
+            ],
+            [
+              "B",
+              "A",
+              "3 / 5 / 13",
+              "6,00",
+              "2,778",
+              "4,00",
+              "4,00",
+              "0,00"
+            ],
+            [
+              "C",
+              "A",
+              "1 / 2 / 3",
+              "2,00",
+              "0,111",
+              "4,00",
+              "5,00",
+              "1,00"
+            ],
+            [
+              "D",
+              "C",
+              "2 / 3 / 4",
+              "3,00",
+              "0,111",
+              "6,00",
+              "7,00",
+              "1,00"
+            ],
+            [
+              "E",
+              "B, D",
+              "4 / 6 / 8",
+              "6,00",
+              "0,444",
+              "10,00",
+              "10,00",
+              "0,00"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        "Duración esperada: 16,00 semanas; camino crítico A-B-E.",
+        "σ² del camino = 0,444 + 2,778 + 0,444 = 3,667 → σ = 1,915.",
+        "z = (18 − 16,00) / 1,915 = 1,04 → P ≈ 85,2 %."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "thesis": "PCP mira a la empresa como un sistema que recibe recursos y entrega bienes. En la industria (SEI) hay transformación física, y por eso hay que planificar, programar y controlar: del planeamiento (idea, mucho margen de error) a la programación (qué, cuánto, cuándo y con qué, sin margen de error), que es lo único que se controla.",
+  "examTip": "Las preguntas de esta parte son casi siempre de opción múltiple o V/F. Memorizá las parejas: vinculación física = proceso continuo; lógica = manufactura discreta; dominantes = alto conocimiento; demanda independiente = producto final.",
+  "concepts": [
+    "SEC, SEF, SES, SEI",
+    "Ingreso genuino y no genuino",
+    "DIF",
+    "Vinculación física, lógica y mixta",
+    "Variables dominantes",
+    "Planeamiento, planificación, programación, control",
+    "Proyectivo y prospectivo",
+    "MRP y MRP II",
+    "Demanda dependiente e independiente",
+    "Políticas de fabricación",
+    "Casos de PCP"
+  ],
+  "sections": [
+    {
+      "h": "Sistema empresario (SEM) y sus tipos",
+      "p": "El SEM recibe recursos y emite bienes o servicios. Tipos: comercial (SEC), financiero (SEF) y de servicios (SES), que no transforman el producto, e industrial (SEI), que tiene una unidad de transformación y convierte las partes en el producto (es el más complejo). Recursos: recurso humano (RH, pieza clave), tecnología (TE), herramental (HE), materiales (MA), edificios e instalaciones (EI), información (IN), valores monetarios (MC) y servicios (SE). Dentro del SEI: el sistema de transformaciones físicas (STF) convierte las partes en producto; el sistema de información de producción (SIP) comanda al STF; y el sistema informativo de gestión (SIG) se realimenta con la información.",
+      "easy": "Solo la industria transforma físicamente; comercio, finanzas y servicios no. Dentro de la fábrica, el STF hace y el SIP manda."
+    },
+    {
+      "h": "Aspectos financieros: ingresos genuinos y no genuinos",
+      "p": "Ingreso genuino (IG): viene del mercado adquirente (las ventas). Egreso genuino (EG): pagos al mercado proveedor. Si IG > EG hay utilidad; si IG = EG, utilidad nula; si EG > IG hace falta un ingreso no genuino (ING, del mercado financiero), que a su vez genera un egreso no genuino (ENG): EG + ENG = IG + ING. Cualquier ingreso no genuino debe evaluarse porque puede tener efectos no deseados.",
+      "easy": "La plata «buena» entra por ventas; el préstamo es ingreso no genuino y después hay que devolverlo."
+    },
+    {
+      "h": "Diagrama de interacción funcional (DIF) y bienes",
+      "p": "El DIF vincula los sectores: línea gruesa = vínculo físico; línea fina = información. Comercial recibe los pedidos de los clientes; Compras/abastecimiento genera la OC al proveedor; Portería recibe la parte y emite el Informe de Recepción (IR/IRE); Control de calidad de recepción (CCR) hace el control técnico; Control de calidad final (CCF) valida el funcionamiento del producto final; Administración transfiere los valores monetarios (VM) al proveedor; los productos para el cliente se depositan en el almacén de PT. Bienes: de uso (máquina, mesa de trabajo, herramental de la máquina) y de cambio (partes del producto, producto final).",
+      "easy": "Cada sector tiene su papel: portería cuenta, CCR mide, administración paga."
+    },
+    {
+      "h": "Tipos de vinculación",
+      "p": "Física: proceso continuo (químicas, lácteas: leche, yogur). Las uniones son ductos definidos al proyectar la planta e inamovibles; el tiempo de vinculación tiende a 0 y PCP tiene poco para hacer. Lógica: manufactura discreta (automotrices, electrónicas, metalúrgicas, transformadores, muebles); no hay elementos físicos que unan los puestos, hay todos los grados de libertad para programar y no se sabe cuánto tarda el vínculo. Mixta: combinación de ambas. En proceso continuo la capacidad la limita solo la TE; en manufactura discreta, RH y TE.",
+      "easy": "Si hay caños entre las máquinas es física; si las piezas van en carritos y vos decidís el orden, es lógica."
+    },
+    {
+      "h": "Variables, planeamiento, planificación, programación y control",
+      "p": "Variables dominantes: bajo nuestro control, alto conocimiento de la actividad. No dominantes: dependen de hechos externos, bajo conocimiento; la información confiable ayuda a conocerlas. Planeamiento: fija en el presente objetivos macroscópicos con repercusión futura, sin metas intermedias: es la idea y tiene gran margen de error. Planificación: variables conocidas, qué productos, servicios, medios y métodos; poco margen de error. Programación: asigna a cada actividad cantidades, momento y recursos; no tiene margen de error (todo error cuesta). Control: verifica lo esperado (cantidades, tiempos, métodos) contra límites y corrige desvíos significativos. Se controla la programación, no el planeamiento ni la planificación. Orden: planeamiento → planificación → programación → control.",
+      "easy": "Primero la idea, después el plan, después el programa al detalle. Lo que se controla es el programa."
+    },
+    {
+      "h": "Modelos proyectivo y prospectivo",
+      "p": "Proyectivo: proyecta el futuro a partir del pasado con herramientas matemáticas y datos estadísticos (diagrama de tendencias, cuadrados mínimos); necesita historia. Prospectivo: parte del objetivo a alcanzar (futuro posible y futuro deseable) y requiere un objetivo a cumplir; aplica en cualquier actividad.",
+      "easy": "Proyectivo mira para atrás para proyectar; prospectivo mira la meta y ve cómo llegar."
+    },
+    {
+      "h": "MRP y MRP II",
+      "p": "MRP (planificación de requerimientos de materiales): a partir del producto final (única demanda que se estima, demanda independiente) planifica todas sus partes (demanda dependiente = estructura del producto). Es clave en manufactura discreta. Necesita: plan maestro de producción (programa de producción), estado del inventario (stock inicial de componentes) y lista de componentes. Un buen orden de materiales optimiza capacidad de planta, uso del RH, costos y plazos. Stock = físico; existencia = lo registrado; deberían coincidir. El MRP no tiene en cuenta las restricciones productivas; el MRP II las agrega (simulación, adaptación) y mira al cliente y al proveedor. El MRP no programa la línea.",
+      "easy": "Con el plan del producto final y la lista de piezas, el MRP te dice qué pedir y cuándo; el MRP II además mira si te da la capacidad."
+    },
+    {
+      "h": "Políticas de fabricación y casos de PCP",
+      "p": "Políticas: fabricación interna completa (todos los procesos en planta con personal propio, desde MP o semielaborados); fabricación mixta (procesos en planta con proveedores y personal propio: se inicia en terceros o internamente); comprados terminados. Casos: producción sobre pedido (llega la OC del cliente: astilleros, aeronáutica, plantas); producción para stock (efectos económicos del stock, obsolescencia); en base a capacidad instalada, continua (destilería, leche, alto horno) o intermitente (acería, laminación, pinturas); en base a tecnología instalada (tratamientos térmicos y superficiales, tintorerías: el cliente trae un servicio que no puede hacer en su planta).",
+      "easy": "Ejemplo de final: comprar paragolpes terminados, limpiarlos y mandarlos a cromar a terceros es comprado terminado más tecnología instalada de terceros, vendiendo contra stock."
+    },
+    {
+      "h": "Vinculaciones comerciales y administrativas",
+      "p": "Mirada al cliente (existencia de producto y pedido): la existencia del producto puede cubrir el pedido, cubrirlo parcialmente o no alcanzar. Mirada al proveedor (existencia de partes y programación): las partes pueden cubrir el programa, cubrirlo parcialmente o faltar; si faltan, se emite la orden de adquisición. Incidencia de la preparación de máquina: se reduce cuando aumenta la cantidad a producir (la preparación se reparte entre más piezas).",
+      "easy": "Antes de prometer, mirás si hay producto; antes de programar, si hay partes."
+    }
+  ]
+}
