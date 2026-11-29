@@ -1,0 +1,127 @@
+{
+  "intro": "La materia va de la idea de calidad a cómo asegurarla con números. Primero el marco (gurús, SGC, ISO 9001, auditorías) y las herramientas para encontrar y prevenir problemas (Pareto, Ishikawa, AMFE, plan de control). Después el control con estadística: en la entrada, el muestreo de aceptación de los suministros (IRAM 15-1); durante la producción, el CEP y la capacidad; y en todo momento, mediciones confiables (metrología). Se cierra con los sistemas ambiental y de seguridad y la responsabilidad por los productos.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Calidad y SGC",
+      "subtitle": "Gurús, ISO 9001, auditorías",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 300,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Herramientas",
+      "subtitle": "Pareto, Ishikawa, AMFE",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 560,
+      "y": 40,
+      "w": 210,
+      "h": 90,
+      "title": "Planificación",
+      "subtitle": "QFD, APQP, plan de control",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 40,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Muestreo",
+      "subtitle": "IRAM 15-1, AQL, curva CO",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 300,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "CEP",
+      "subtitle": "Cartas, Cp, Cpk",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n6",
+      "x": 560,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Metrología",
+      "subtitle": "Trazabilidad, R&R",
+      "color": "#4bb3c7"
+    },
+    {
+      "id": "n7",
+      "x": 300,
+      "y": 460,
+      "w": 210,
+      "h": 90,
+      "title": "Ambiente y legal",
+      "subtitle": "14001, EIA, ley 24.240",
+      "color": "#8a9a5b"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n1",
+      "n7"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Muestreo vs CEP",
+      "El muestreo juzga lotes ya fabricados; el CEP vigila el proceso mientras produce."
+    ],
+    [
+      "Límites de control vs de especificación",
+      "Los primeros los da el proceso (± 3σ); los segundos, el cliente."
+    ],
+    [
+      "Cp vs Cpk",
+      "Capacidad potencial sin mirar el centrado contra capacidad real que sí lo considera."
+    ],
+    [
+      "Riesgo α vs β",
+      "Rechazar un lote bueno (productor) contra aceptar uno malo (consumidor)."
+    ],
+    [
+      "Acreditación vs certificación",
+      "Reconocer la competencia del organismo evaluador contra atestiguar que un producto o sistema cumple la norma."
+    ],
+    [
+      "Repetibilidad vs reproducibilidad",
+      "Variación del instrumento con el mismo operador contra variación entre operadores."
+    ]
+  ]
+}

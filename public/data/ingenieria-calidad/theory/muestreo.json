@@ -1,0 +1,117 @@
+{
+  "thesis": "La calidad de los suministros se asegura trabajando con los proveedores y controlando la recepción. Cuando no conviene inspeccionar todo, el muestreo de aceptación (IRAM 15-1, equivalente a ISO 2859-1) decide aceptar o rechazar un lote mirando una muestra, con riesgos conocidos para el productor (α) y para el consumidor (β).",
+  "examTip": "Recorrido para el práctico: tamaño de lote + nivel de inspección (II por defecto) → Tabla 1 → letra código → Tablas 2-A/2-B/2-C (normal, estricta, simplificada) con el AQL → n, Ac y Re. Si aparece una flecha, se usa el primer plan bajo o sobre la flecha.",
+  "concepts": [
+    "Inspección por variables y atributos",
+    "AQL",
+    "LTPD",
+    "Niveles I, II, III y S-1 a S-4",
+    "Letra código",
+    "Ac y Re",
+    "Normal, estricta y simplificada",
+    "Riesgo del productor α",
+    "Riesgo del consumidor β",
+    "Curva CO",
+    "Reglas de cambio",
+    "Defectos críticos, mayores y menores"
+  ],
+  "sections": [
+    {
+      "h": "Proveedores e inspección",
+      "p": "Principios comprador-proveedor: ambos son responsables del control de calidad, independientes, el comprador es claro con lo que quiere, contrato racional (calidad, cantidad, precio, entrega, pago), el proveedor garantiza calidad y entrega datos, método de evaluación acordado, mecanismos para resolver diferencias, intercambio de información y atención al cliente final. Evaluación con CEP, muestreo, diseño de experimentos, ISO 9001, QFD, AMFE y HACCP. Inspección: por variables (se mide) o por atributos (pasa o no pasa); al 100 % (cara y no agrega valor), por muestreo, por CEP o por auditoría. Calidad certificada por el proveedor: el proveedor garantiza el cumplimiento y la recepción se aliviana.",
+      "easy": "Si confiás en el proveedor, inspeccionás menos."
+    },
+    {
+      "h": "Conceptos de la IRAM 15-1",
+      "p": "AQL (nivel de calidad aceptable, q0): peor calidad promedio del proceso que se considera satisfactoria; hay 26 valores preferidos (de 0,010 a 1.000, razón ≈ 1,585). Hasta 10 se puede usar como % defectuoso o defectos cada 100; por encima, solo defectos cada 100. Elegirlo según el uso y las consecuencias de la falla. LTPD o LQ (q1): calidad que el consumidor querría rechazar siempre. Niveles de inspección: generales I (menos discriminación), II (el usual) y III (más), y especiales S-1 a S-4 (muestras chicas, ensayos destructivos o caros). Defectos: críticos (peligrosos; AQL 0 e inspección total), mayores (vuelven inútil el artículo) y menores. Requisitos: lote homogéneo, extracción al azar y flujo continuo.",
+      "easy": "El AQL es lo «suficientemente bueno»; el LTPD, lo que nunca querés recibir."
+    },
+    {
+      "h": "Riesgos y curva CO",
+      "p": "Error tipo I (riesgo del productor, α): rechazar un lote que es igual o mejor que el AQL. Error tipo II (riesgo del consumidor, β): aceptar un lote peor que el LTPD. Curva característica de operación: probabilidad de aceptar el lote en función de su fracción defectuosa real; la ideal (N = n) es un escalón en el AQL. Para graficarla se usan las tablas 10 (por letra): se marcan α, β, AQL y LTPD; la de inspección simplificada se obtiene buscando la normal o estricta equivalente. Tabla 5: máximo riesgo del productor; tablas 6 y 7: calidad con 10 % y 5 % de probabilidad de aceptación; tabla 8: límite de la calidad media de salida (AOQL). Probabilidad de rechazo = 1 − Pa.",
+      "easy": "La curva CO te dice qué tan probable es que te acepten un lote según qué tan malo sea."
+    },
+    {
+      "h": "Planes simple, doble y reglas de cambio",
+      "p": "Simple: se toma n; si los defectuosos son ≤ Ac se acepta, si son ≥ Re se rechaza. Doble: una primera muestra más chica; si es muy buena se acepta, si es muy mala se rechaza, y solo en el caso intermedio se toma la segunda y se compara el acumulado. Múltiple y secuencial siguen la misma idea. Reglas de cambio: de normal a estricta cuando 2 de 5 lotes consecutivos (o menos) se rechazan; de estricta a normal con 5 lotes consecutivos aceptados; de normal a simplificada con producción estable, puntaje de cambio suficiente y aprobación de la autoridad; de simplificada a normal ante un rechazo o producción irregular; se suspende la inspección si se acumulan 5 rechazos en estricta.",
+      "easy": "Si te rechazan seguido, te ajustan; si cumplís siempre, te aflojan."
+    },
+    {
+      "h": "Parcial 2021 · Fichas de 30.000 unidades con AQL 0,65 %",
+      "p": "Lotes continuos y homogéneos de 30.000 fichas, nivel II, AQL 0,65; en recepción se usó muestreo doble y la secuencia de resultados fue: aceptado, rechazado, aceptado, aceptado, aceptado, rechazado, aceptado, aceptado, rechazado.",
+      "easy": "Primero letra código y plan; después aplicás las reglas de cambio a la secuencia.",
+      "steps": [
+        "Tabla 1: 10.001 a 35.000 con nivel II → letra M (muestra simple n = 315).",
+        "Tabla 2-A (normal), AQL 0,65 → Ac 5 / Re 6. Tabla 2-B (estricta) → Ac 3 / Re 4 con n = 315. Tabla 2-C (simplificada) → muestra de 125 (leer Ac/Re en la tabla).",
+        "Reglas de cambio: el segundo rechazo (lote 35473) ocurre dentro de 5 lotes consecutivos con el anterior (35469) → desde el lote 35474 se pasa a inspección estricta; el lote 35476 se rechaza estando en estricta, así que se sigue en estricta (hacen falta 5 aceptados seguidos para volver a normal)."
+      ],
+      "tables": [
+        {
+          "title": "Tipo de inspección vigente en cada lote",
+          "head": [
+            "Lote",
+            "Inspección",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "35468",
+              "normal",
+              "Aceptado"
+            ],
+            [
+              "35469",
+              "normal",
+              "Rechazado"
+            ],
+            [
+              "35470",
+              "normal",
+              "Aceptado"
+            ],
+            [
+              "35471",
+              "normal",
+              "Aceptado"
+            ],
+            [
+              "35472",
+              "normal",
+              "Aceptado"
+            ],
+            [
+              "35473",
+              "normal",
+              "Rechazado"
+            ],
+            [
+              "35474",
+              "estricta",
+              "Aceptado"
+            ],
+            [
+              "35475",
+              "estricta",
+              "Aceptado"
+            ],
+            [
+              "35476",
+              "estricta",
+              "Rechazado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Simulacro · Cajas de 200.000 unidades con AQL 1,5",
+      "p": "Provisión semanal de 200.000 cajas de cartón, AQL 1,5 defectos cada 100, IRAM 15-1.",
+      "easy": "Lote grande, letra alta, muestra grande.",
+      "steps": [
+        "Si n = N (inspección 100 %), se aceptan hasta AQL × N: 1,5 % de 200.000 = 3.000 defectos.",
+        "Tabla 1: 150.001 a 500.000 con nivel II → letra P (n = 800). Normal: Ac 21 / Re 22; estricta: Ac 18 / Re 19; simplificada: muestra de 315 (tabla 2-C).",
+        "Riesgo máximo del productor: tabla 5; proporción con menos de 10 % de aceptación: tablas 6/7 y 10-P; AOQL: tabla 8. El informe de 100 % del primer lote es un Pareto: espesor y resistencia a la compresión concentran la mayoría de los defectos, y se compara su proporción total con el AQL acordado."
+      ]
+    }
+  ]
+}

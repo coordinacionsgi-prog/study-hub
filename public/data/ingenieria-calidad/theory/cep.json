@@ -1,0 +1,65 @@
+{
+  "thesis": "El control estadístico de procesos separa la variación normal de un proceso (causas comunes) de la que tiene una causa identificable (causas asignables). Una carta de control dice si el proceso es estable; la capacidad (Cp, Cpk) dice si, además, cumple con la especificación.",
+  "examTip": "Orden de trabajo en el práctico: primero la carta R (o S); si está en control, recién ahí la carta X. Si un punto se sale por una causa asignable, se lo saca y se recalculan los límites. Después σ = R̄ / d2 y la capacidad.",
+  "concepts": [
+    "Causas comunes y asignables",
+    "LCS, LCC, LCI",
+    "Carta X-R",
+    "Carta X-S",
+    "Carta I-MR",
+    "Cartas p, np, c, u",
+    "Indicios de inestabilidad",
+    "Cp y Cpk",
+    "PNC y ppm",
+    "Límites de control vs de especificación"
+  ],
+  "sections": [
+    {
+      "h": "Causas comunes y asignables",
+      "p": "Comunes (aleatorias): siempre presentes, inherentes al sistema (materia prima, método, organización); se reducen con cambios del sistema y son responsabilidad de la dirección. Asignables (especiales): esporádicas, por variaciones anormales de las 6M (una pieza rota, un lote distinto de MP, un operario sin capacitar); se eliminan en la línea con el CEP. Proceso en control estadístico (estable): solo causas comunes; su calidad, cantidad y costo son predecibles. Límites de control: los da el proceso (± 3σ); límites de especificación: los da el cliente. CEP vs muestreo: el CEP vigila el proceso mientras produce; el muestreo juzga lotes ya hechos.",
+      "easy": "Si el ruido es el de siempre, no toques nada; si aparece algo raro, buscá la causa."
+    },
+    {
+      "h": "Cartas por variables",
+      "p": "X-R (n < 10): LCC = X̿; LCS/LCI = X̿ ± A2·R̄; carta R: LCS = D4·R̄, LCI = D3·R̄. X-S (n ≥ 10): X̿ ± A3·S̄; LCS = B4·S̄, LCI = B3·S̄. Valores individuales y rango móvil (I-MR, cuando hay una medición por vez): X̄ ± 2,66·MR̄; LCS del MR = 3,267·MR̄. Para n = 5: A2 = 0,577; D3 = 0; D4 = 2,115; d2 = 2,326. La carta X es un test de hipótesis sobre la media (H0: μ = X̿) con los límites como valores críticos. Indicios de inestabilidad: puntos fuera de límites, rachas de un lado de la media, tendencias, ciclos o cambios bruscos de nivel. Acciones: verificar el instrumento y los cálculos, revisar variables del proceso, evaluar lo producido desde el último control, buscar la causa y registrarla.",
+      "easy": "Primero verificás que la dispersión sea estable (R) y después la media (X)."
+    },
+    {
+      "h": "Cartas por atributos",
+      "p": "p (proporción defectuosa, n puede variar): p̄ ± 3·√(p̄(1 − p̄)/n). np (cantidad de defectuosos, n fijo): np̄ ± 3·√(np̄(1 − p̄)). c (defectos por unidad de inspección, tamaño fijo): c̄ ± 3·√c̄. u (defectos por unidad con tamaño variable): ū ± 3·√(ū/n). Si el límite inferior da negativo, se toma 0. Los atributos dan menos información que las variables, pero son más simples.",
+      "easy": "p y np cuentan piezas malas; c y u cuentan defectos.",
+      "steps": [
+        "Ejemplo propio (p): p̄ = 4 % con muestras de 200 → LCS = 0,04 + 3·√(0,04·0,96/200) = 8,16 %; LCI = 0.",
+        "Ejemplo propio (c): c̄ = 4 defectos por unidad → LCS = 4 + 3·√4 = 10; LCI = 0."
+      ]
+    },
+    {
+      "h": "Capacidad de proceso",
+      "p": "Requiere proceso estable, datos normales y error de medición chico. σ = R̄ / d2 (o S̄ / c4). Cp = (LES − LEI) / 6σ: capacidad potencial, no mira dónde está la media. Cpk = mín(LES − μ; μ − LEI) / 3σ: capacidad real, considera el centrado. Criterios de la cátedra: Cp > 1 potencialmente capaz, = 1 apenas, < 1 no capaz; Cpk ≥ 1,33 capaz, entre 1 y 1,33 marginal, < 1 no capaz. Variabilidad natural: el intervalo μ ± 3σ que contiene el 99,73 %. Proporción no conforme PNC = P(z > zLES) + P(z < zLEI), y en ppm × 10⁶: a mayor Cpk, menos ppm.",
+      "easy": "Cp: ¿entra el ancho de la campana en la tolerancia? Cpk: ¿entra, considerando que puede estar corrida?"
+    },
+    {
+      "h": "Caso de la cátedra · Fundición 100 ± 0,5 mm (X-R, n = 5)",
+      "p": "20 subgrupos horarios de 5 piezas; en la hora 16 se cambió el lote de materia prima.",
+      "easy": "La hora 16 se sale de la carta R por una causa asignable: se saca y se recalcula.",
+      "steps": [
+        "Carta R inicial: R̄ = 0,62; LCS = 2,115 × 0,62 = 1,31; la hora 16 (R = 1,50) queda fuera → causa asignable (cambio de MP).",
+        "Sin la hora 16: R̄ = 0,57; LCS R = 1,21; X̿ = 100,02; límites de X: 99,69 a 100,35 → todos los puntos adentro: proceso en control.",
+        "σ = R̄ / d2 = 0,574 / 2,326 = 0,247 mm (la resolución de la cátedra redondea R̄ a 0,57 y obtiene 0,244). Cp = 1 / (6 × 0,247) = 0,68; Cpk = mín(100,5 − 100,02; 100,02 − 99,5) / (3σ) = 0,65 → no capaz: no se puede cumplir un Cpk > 1.",
+        "PNC = P(z > 1,95) + P(z < -2,11) ≈ 4,33 % (≈ 43.319 ppm); con el σ redondeado de la cátedra da 4,16 % (41.579 ppm).",
+        "ARL (subgrupos esperados hasta detectar un corrimiento) = 1 / (1 − β); la probabilidad de detectarlo recién en el control k es β^(k−1)·(1 − β)."
+      ]
+    },
+    {
+      "h": "Parcial 2021 · Longitud de cables 205 ± 10 mm",
+      "p": "100 mediciones de mazos de cables; especificación 195 a 215 mm. Hay que emitir un certificado de conformidad con análisis de forma, centrado, dispersión y propuesta de mejora.",
+      "easy": "El proceso está centrado, pero es demasiado disperso para la tolerancia.",
+      "steps": [
+        "Media = 205,07 mm; mediana = 205,50; moda = 209,92: las tres casi coinciden → distribución aproximadamente simétrica y centrada en el nominal.",
+        "Desvío s = 5,62 mm; rango 190,24 a 216,48; 5 de 100 piezas fuera de especificación.",
+        "Cp = 20 / (6 × 5,62) = 0,59; Cpk = 0,59 → no capaz (< 1); PNC estimada ≈ 7,5 %.",
+        "Conclusión: no se puede certificar el lote como conforme sin una inspección 100 % de la longitud; mejora: reducir la variabilidad (corte con tope fijo, calibración de la cortadora, control de la herramienta del terminal) antes que mover la media."
+      ]
+    }
+  ]
+}

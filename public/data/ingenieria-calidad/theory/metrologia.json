@@ -1,0 +1,37 @@
+{
+  "thesis": "Para controlar calidad hay que medir bien. La metrología asegura mediciones confiables: instrumentos calibrados con trazabilidad a patrones nacionales e internacionales y un sistema de medición cuya variación sea chica frente a la del proceso y a la tolerancia.",
+  "examTip": "Regla práctica: la incertidumbre del instrumento debería ser como máximo un décimo de la tolerancia del mensurando; y en un estudio del sistema de medición, menos del 10 % es bueno y hasta 30 % aceptable.",
+  "concepts": [
+    "Medición, mensurando, magnitud",
+    "Medición directa e indirecta",
+    "Trazabilidad metrológica y de producto",
+    "Patrones (INTI)",
+    "Calibración",
+    "Exactitud y precisión",
+    "Sesgo, linealidad, estabilidad",
+    "Repetibilidad y reproducibilidad",
+    "Incertidumbre"
+  ],
+  "sections": [
+    {
+      "h": "Conceptos básicos",
+      "p": "Metrología: ciencia de la medición; metrología de la calidad: la aplicada al control de MP, materiales, aparatos e inspecciones. Medición: asignar un valor a una magnitud. Magnitud: atributo de un fenómeno o cuerpo que se distingue cualitativamente y se determina cuantitativamente. Mensurando: lo que se quiere medir. Medición directa (se lee en la escala del instrumento) e indirecta (se compara con un patrón y se lee la diferencia).",
+      "easy": "Medir es poner un número a algo con un instrumento confiable."
+    },
+    {
+      "h": "Trazabilidad y calibración",
+      "p": "Trazabilidad de producto: reconstruir la historia (origen de materiales, procesos aplicados, distribución). Trazabilidad metrológica: relacionar un instrumento con patrones nacionales o internacionales mediante una cadena ininterrumpida de calibraciones: patrón nacional (INTI) → patrones de referencia en laboratorios acreditados → patrones de trabajo de fábrica → instrumentos. Calibración: comparar el instrumento con un patrón para conocer y corregir su error. Patrones: internacionales, nacionales o primarios, secundarios o de referencia, y de trabajo.",
+      "easy": "Tu calibre vale si se puede rastrear su comparación hasta el patrón del INTI."
+    },
+    {
+      "h": "Errores de medición",
+      "p": "Del ambiente (temperatura, iluminación, radiación), por dilatación térmica, del instrumento (presión de contacto, imperfecciones de fabricación, desgaste) y del operador (paralaje, posición incorrecta, mal apoyo de los contactos, mala elección del aparato). Sistemático: desviación constante (se corrige); aleatorio: variable (se reduce promediando).",
+      "easy": "Si siempre mide de más, es sistemático; si salta para cualquier lado, aleatorio."
+    },
+    {
+      "h": "Características del sistema de medición",
+      "p": "Exactitud (cercanía al valor verdadero) y sus componentes: sesgo (diferencia entre el promedio observado y el valor de referencia), linealidad (cómo cambia el sesgo a lo largo de la escala) y estabilidad (variación en el tiempo). Precisión (cercanía entre mediciones repetidas): repetibilidad (mismo operador, misma pieza, mismo instrumento: variación del equipo) y reproducibilidad (distintos operadores: variación del método o la persona). Un sistema de medición sirve si es estable, sin sesgo relevante y con variación pequeña frente al proceso y la tolerancia: estudio R&R menor al 10 % bueno, 10–30 % aceptable según el uso, más de 30 % no aceptable. Incertidumbre: rango dentro del cual está el valor verdadero con cierta confianza.",
+      "easy": "Exacto es «acierta al blanco»; preciso es «tira siempre al mismo lugar»."
+    }
+  ]
+}

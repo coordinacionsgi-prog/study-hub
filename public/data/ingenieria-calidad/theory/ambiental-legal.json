@@ -1,0 +1,33 @@
+{
+  "thesis": "La calidad se integra con otros sistemas de gestión: el ambiental (ISO 14001) y el de seguridad y salud en el trabajo (ISO 45001), que comparten la estructura de alto nivel. Para habilitar una actividad, el primer trámite es la evaluación de impacto ambiental. Y el fabricante responde civilmente por los productos que pone en el mercado.",
+  "examTip": "Sin el Certificado de Aptitud Ambiental (CAA) no se puede pedir el permiso de obra ni la habilitación: la EIA es el primer hito de cualquier actividad.",
+  "concepts": [
+    "ISO 14001",
+    "ISO 45001",
+    "Impacto ambiental",
+    "EIA",
+    "Categorización",
+    "DIA y CAA",
+    "Responsabilidad civil",
+    "Defecto y falla",
+    "Garantías",
+    "Ley 24.240"
+  ],
+  "sections": [
+    {
+      "h": "Sistemas de gestión integrados",
+      "p": "ISO 14001 (gestión ambiental): aspectos e impactos ambientales, requisitos legales, objetivos, control operacional, preparación ante emergencias y mejora continua. ISO 45001 (seguridad y salud en el trabajo): identificación de peligros y evaluación de riesgos, participación de los trabajadores. Ambas usan la estructura de alto nivel (10 capítulos) y el PDCA, por eso se integran con la 9001 y se pueden auditar en forma combinada.",
+      "easy": "Misma estructura, distinto objeto: producto, ambiente o personas."
+    },
+    {
+      "h": "Evaluación de impacto ambiental",
+      "p": "Impacto ambiental: cambio neto, positivo o negativo, sobre el ambiente por acciones humanas. La EIA es una herramienta de gestión estatal para identificar, prevenir o recomponer efectos de una obra (construcción, modificación) o un uso (producción, servicios). Etapas según la ley 123 de CABA: inicio del trámite, categorización, manifiesto de impacto ambiental, estudio de impacto ambiental, dictamen técnico, audiencia pública, declaración de impacto ambiental (DIA) y certificado de aptitud ambiental (CAA). Categorización por zonificación, tipo de actividad y superficie, más riesgo, residuos, sustancias peligrosas e infraestructura: en CABA sin relevante efecto, con condiciones, con DDJJ, sujetos a categorización o con relevante efecto; en PBA 1ª, 2ª y 3ª categoría. Autoridad: APrA en CABA; Ministerio de Ambiente y municipios en PBA. A veces antes hace falta el certificado de uso conforme.",
+      "easy": "Para abrir un quiosco o hacer un puente, lo primero es el permiso ambiental; cambia lo difícil que es conseguirlo."
+    },
+    {
+      "h": "Responsabilidad civil por los productos",
+      "p": "El fabricante (y el comerciante) responde por lo que pone en el mercado. Campos: defectos de diseño, de fabricación y de información (etiquetado, manuales). Defecto: no cumple con especificaciones o con la seguridad esperable; falla: mal funcionamiento; puede haber causas concurrentes (defecto + mal uso). Tipos de responsabilidad: contractual (entre vendedor y comprador) y extracontractual (daño a terceros). Indemnización por daños; vías judiciales y extrajudiciales (mediación, arbitraje). Defensas del fabricante: probar el cumplimiento de normas, el mal uso o la información adecuada. Garantía: legal (obligatoria) y comercial o extendida. Ley 24.240 de defensa del consumidor: entre proveedores y consumidores finales, con responsabilidad solidaria de la cadena.",
+      "easy": "Si tu producto lastima a alguien, respondés vos, salvo que demuestres que lo usaron mal o que cumpliste todo."
+    }
+  ]
+}

@@ -58,5 +58,10 @@
     "id": "evaluacion-proyectos",
     "title": "Evaluación de Proyectos",
     "description": "Final: dimensionamientos comercial, técnico (balance de línea), organizacional, económico (inversiones, BN, VAN, TIR), financiero (fuentes y usos, BN del inversor, TOR, WACC, CAPM) y de riesgo, con finales resueltos y la mesa especial 2021."
+  },
+  {
+    "id": "ingenieria-calidad",
+    "title": "Ingeniería en Calidad",
+    "description": "Final: calidad y SGC (ISO 9001, auditorías), herramientas y planificación (Pareto, AMFE, plan de control), muestreo IRAM 15-1, CEP y capacidad, metrología, gestión ambiental y responsabilidad por productos, con ejercicios de parciales resueltos."
   }
 ]

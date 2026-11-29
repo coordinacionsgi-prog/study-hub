@@ -1,0 +1,101 @@
+{
+  "thesis": "Las herramientas de la calidad convierten datos en decisiones: las 7 básicas sirven para encontrar y priorizar problemas, y las de planificación (QFD, APQP, AMFE, plan de control) para que el producto nazca bien hecho en vez de corregirlo después.",
+  "examTip": "En el AMFE: IPR = severidad × ocurrencia × detección, cada uno de 1 a 10 (10 = lo peor: más grave, más frecuente, más difícil de detectar). Ante empate de IPR se prioriza por severidad, después detección y después ocurrencia.",
+  "concepts": [
+    "Hoja de verificación",
+    "Pareto",
+    "Ishikawa (6M)",
+    "Estratificación",
+    "Dispersión",
+    "Histograma",
+    "Carta de control",
+    "Poka-yoke",
+    "QFD",
+    "APQP",
+    "Plan de control",
+    "AMFE e IPR"
+  ],
+  "sections": [
+    {
+      "h": "Las 7 herramientas básicas",
+      "p": "Hoja de verificación (registrar y organizar datos; base de las otras). Pareto (ordena causas por frecuencia: separa las pocas vitales de las muchas triviales, regla 80/20). Diagrama causa-efecto o Ishikawa (causas agrupadas en mano de obra, máquina, método, material, medición y medio ambiente). Estratificación (clasificar datos afines para encontrar causas). Diagrama de dispersión (relación entre dos variables). Histograma (frecuencia de las mediciones: tendencia central, dispersión y forma). Gráfico o carta de control (evolución de una característica en el tiempo).",
+      "easy": "Pareto te dice dónde atacar; Ishikawa, por qué pasa."
+    },
+    {
+      "h": "Histograma: cómo se arma",
+      "p": "Rango R = máximo − mínimo; cantidad de clases K ≈ √N (o la regla de Sturges); amplitud h = R / K redondeada; fronteras de clase y marca de clase X = (Fs + Fi) / 2; frecuencias. Se analiza la forma (normal, asimétrica, bimodal, truncada, meseta), la posición respecto de la especificación y la dispersión; se justifica con moda, media y mediana.",
+      "easy": "Contás cuántos datos caen en cada intervalo y mirás la forma.",
+      "steps": [
+        "Simulacro (radar de ruta 7, límite 80 km/h, multa $5.600): R = 120 − 40 = 80; N = 72; K ≈ √72 ≈ 8; h = 80 / 8 = 10 km/h.",
+        "Frecuencias por clase de 40 a 120: 2, 0, 4, 20, 22, 10, 8, 6. Superaron el límite 46 vehículos → recaudación 46 × $5.600 = $257.600.",
+        "Velocidad media con las marcas de clase: (45·2 + 55·0 + 65·4 + 75·20 + 85·22 + 95·10 + 105·8 + 115·6) / 72 = 86,1 km/h; la clase modal es 80–90."
+      ]
+    },
+    {
+      "h": "Poka-yoke",
+      "p": "Mecanismo a prueba de errores para llegar a cero defectos y eliminar inspecciones: inspección en la fuente, inspección 100 % con un sensor barato y acción inmediata (parar). Funciones: parada, control y aviso; predicción (antes de que ocurra) o detección (cuando ocurrió). Evita olvidos, errores por desconocimiento, mala identificación, inexperiencia, errores voluntarios e inadvertencias. Ejemplo: un conector USB que entra en una sola posición.",
+      "easy": "Diseñás para que equivocarse sea imposible."
+    },
+    {
+      "h": "Planificación: QFD, APQP y diseño",
+      "p": "Pasos: identificar clientes, listar sus necesidades en su lenguaje, traducirlas, medirlas, definir características, diseñar, optimizar (AMFE de diseño), validar (prototipos), diseñar el proceso (AMFE de proceso, make or buy), definir su control y validarlo (CEP). QFD (despliegue de la función de calidad): matriz que vincula lo que pide el cliente (componente horizontal) con las características técnicas (vertical); reduce cambios de ingeniería. APQP (planeamiento avanzado de la calidad del producto, automotriz), fases: 1 planeamiento y definición del programa, 2 diseño y desarrollo del producto, 3 diseño y desarrollo del proceso, 4 validación del producto y del proceso (corrida piloto), y luego retroalimentación y acción correctiva.",
+      "easy": "Escuchás al cliente, lo traducís a especificaciones y recién ahí diseñás y fabricás."
+    },
+    {
+      "h": "Plan de calidad y plan de control",
+      "p": "Plan de calidad: documento que especifica procesos, procedimientos y recursos que se aplicarán, quién y cuándo, para un proyecto, producto o proceso (pautas: necesidad, entradas, alcance, preparación). Plan de control: para cada operación indica la característica a controlar, especificación, método o instrumento, tamaño y frecuencia de la muestra, registro y plan de reacción ante un desvío.",
+      "easy": "El plan de control es la tabla de qué se mide, con qué, cada cuánto y qué hacer si da mal."
+    },
+    {
+      "h": "AMFE",
+      "p": "Análisis de modos de falla y sus efectos (desde 1960, aeronáutica): técnica preventiva para identificar fallas potenciales, sus causas y efectos, y documentar acciones. Tipos: de diseño, de proceso y de sistema o concepto. Índices de 1 a 10: ocurrencia (frecuencia), severidad (gravedad para el cliente) y detección (10 = muy difícil de detectar). IPR = S × O × D; se atacan primero los de mayor IPR (y los de severidad muy alta aunque el IPR sea bajo). Beneficios: ayuda a definir el control del proceso, elegir el mejor diseño, mejorar la satisfacción y la imagen.",
+      "easy": "Multiplicás qué tan grave, qué tan seguido y qué tan escondida está la falla.",
+      "tables": [
+        {
+          "title": "Ejemplo propio · AMFE de proceso de inyección",
+          "head": [
+            "Modo de falla",
+            "S",
+            "O",
+            "D",
+            "IPR"
+          ],
+          "rows": [
+            [
+              "Material húmedo",
+              "7",
+              "3",
+              "6",
+              "126"
+            ],
+            [
+              "Temperatura de molde fuera de rango",
+              "6",
+              "5",
+              "4",
+              "120"
+            ],
+            [
+              "Presión de inyección insuficiente",
+              "8",
+              "4",
+              "3",
+              "96"
+            ],
+            [
+              "Desgaste del molde",
+              "5",
+              "2",
+              "7",
+              "70"
+            ]
+          ],
+          "strong": [
+            0
+          ],
+          "note": "Prioridad: la presión insuficiente (126), aunque la temperatura (120) está cerca; el desgaste del molde tiene el IPR más bajo."
+        }
+      ]
+    }
+  ]
+}

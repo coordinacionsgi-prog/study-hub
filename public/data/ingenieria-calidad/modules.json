@@ -1,0 +1,38 @@
+[
+  {
+    "id": "calidad-sgc",
+    "title": "Calidad, SGC, ISO 9001 y auditorías",
+    "unidad": "1er parcial",
+    "description": "Definiciones y gurús, Kano, dimensiones de producto y servicio, Deming, principios de gestión, gestión por procesos, ISO 9001:2015, auditorías y el sistema nacional de normas, calidad y certificación."
+  },
+  {
+    "id": "herramientas-planificacion",
+    "title": "Herramientas y planificación de la calidad",
+    "unidad": "1er parcial",
+    "description": "Las 7 herramientas básicas con el histograma del simulacro resuelto, poka-yoke, QFD, APQP, plan de calidad y de control, no conformidades y AMFE con un ejemplo de IPR."
+  },
+  {
+    "id": "muestreo",
+    "title": "Control de suministros y muestreo (IRAM 15-1)",
+    "unidad": "2do parcial",
+    "description": "Inspección, AQL y LTPD, niveles e inspección normal, estricta y simplificada, letra código y planes con las tablas de la norma, riesgos α y β, curva CO y reglas de cambio, aplicados a los ejercicios de parcial."
+  },
+  {
+    "id": "cep",
+    "title": "Control estadístico de procesos y capacidad",
+    "unidad": "2do parcial",
+    "description": "Causas comunes y asignables, cartas X-R, X-S, I-MR y por atributos (p, np, c, u), indicios de inestabilidad, Cp, Cpk y ppm, con el caso Xm-R de la cátedra y el ejercicio de los cables resueltos."
+  },
+  {
+    "id": "metrologia",
+    "title": "Metrología y sistemas de medición",
+    "unidad": "2do parcial",
+    "description": "Medición, mensurando y magnitud, trazabilidad y patrones (INTI), errores, exactitud y precisión, sesgo, linealidad, estabilidad, repetibilidad y reproducibilidad."
+  },
+  {
+    "id": "ambiental-legal",
+    "title": "Gestión ambiental y responsabilidad por productos",
+    "unidad": "Final",
+    "description": "ISO 14001 y 45001, evaluación de impacto ambiental (etapas, categorización, DIA y CAA), responsabilidad civil por productos, garantías y ley 24.240."
+  }
+]

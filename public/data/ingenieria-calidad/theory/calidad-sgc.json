@@ -1,0 +1,53 @@
+{
+  "thesis": "Calidad es el conjunto de características de un producto o servicio que le permiten satisfacer las necesidades del usuario. Para lograrla de forma sistemática, la organización se dirige y controla con un sistema de gestión de la calidad (SGC), basado en procesos, en el ciclo PDCA y, desde la ISO 9001:2015, en el pensamiento basado en riesgos.",
+  "examTip": "Cada gurú tiene su frase: Deming = satisfacer y exceder al cliente (PDCA, 14 puntos); Juran = adecuación al uso (trilogía); Crosby = conformidad con especificaciones (cero defectos); Ishikawa = lo que percibe el cliente (7 herramientas, círculos de calidad).",
+  "concepts": [
+    "Deming, Juran, Crosby, Ishikawa",
+    "PDCA",
+    "Kano",
+    "Dimensiones de producto y servicio",
+    "Calidad total",
+    "Principios de gestión",
+    "Gestión por procesos",
+    "ISO 9001:2015",
+    "Auditorías (ISO 19011)",
+    "Normalización, acreditación, certificación"
+  ],
+  "sections": [
+    {
+      "h": "Qué es calidad y los gurús",
+      "p": "Calidad: propiedades de algo que permiten apreciarlo como igual, mejor o peor que los de su especie (apreciación subjetiva); o características orientadas a satisfacer las necesidades del usuario. ISO 9000: grado en que un conjunto de características inherentes cumple con los requisitos. Deming (enfoque en el cliente): atender y exceder expectativas, ciclo PDCA y 14 puntos. Ishikawa (cliente): valor percibido; simplificó la estadística en 7 herramientas e introdujo los círculos de control de calidad. Juran (producto): adecuación al uso; trilogía planificación, control y mejora. Crosby (producto): conformidad con las especificaciones. Evolución: inspección → control estadístico → aseguramiento → gestión de la calidad → calidad total (satisfacer al máximo al consumidor con un SGC implementado).",
+      "easy": "Los de «cliente» miran lo que la gente percibe; los de «producto», que la cosa cumpla."
+    },
+    {
+      "h": "Ciclo de Deming y 14 puntos",
+      "p": "Planificar (objetivos y procesos según requisitos y políticas), Hacer (implementar), Verificar (seguir y medir contra políticas y objetivos), Actuar (mejorar el desempeño). Algunos de los 14 puntos: constancia en el propósito de mejorar; adoptar la nueva filosofía; dejar de depender de la inspección masiva; no decidir compras solo por precio; mejorar constantemente; capacitar en el trabajo; liderazgo con métodos estadísticos; eliminar el miedo; romper barreras entre áreas; eliminar slogans y metas sin método; eliminar estándares de cantidad; quitar barreras al orgullo del trabajo; educación vigorosa; estructura de dirección que impulse todo lo anterior.",
+      "easy": "Planificá, hacelo, medilo y corregí; y no esperes calidad inspeccionando al final."
+    },
+    {
+      "h": "Cliente: Kano y dimensiones",
+      "p": "Modelo de Kano: requisitos básicos (se dan por descontados; si faltan, insatisfacen), de desempeño (explícitos; más es mejor) y de deleite (sorprenden). Valor percibido: de compra, de uso y final. Servicio: se produce cuando se ofrece, el cliente participa, depende de su experiencia y no se puede repetir; dimensiones: tangibilidad, fiabilidad, capacidad de respuesta, seguridad y empatía. Producto (Garvin): rendimiento, peculiaridades, fiabilidad, conformidad, durabilidad, servicio, estética y calidad percibida.",
+      "easy": "Lo básico no te hace ganar, pero si falta perdés; lo que deleita te diferencia."
+    },
+    {
+      "h": "Principios y gestión por procesos",
+      "p": "Principios de gestión de la calidad (8 en la ISO 9000:2005; la versión 2015 los reduce a 7, fusionando enfoque de sistema dentro de procesos): enfoque al cliente, liderazgo, participación del personal, enfoque basado en procesos, enfoque de sistema, mejora continua, decisiones basadas en hechos y relaciones beneficiosas con los proveedores. Gestión por procesos: se gestiona cada proceso con un dueño, indicadores, capacidad y mejora; se mira el resultado, no la tarea. Frente a la gestión por funciones: procesos de complejos a simples, actividades de simples a complejas, personal de controlado a facultado y directivo de controlador a líder. Mapa de procesos: estratégicos, operativos (clave) y de apoyo.",
+      "easy": "Cada proceso tiene un dueño que responde por su resultado."
+    },
+    {
+      "h": "ISO 9001:2015",
+      "p": "Serie ISO 9000: 9000 (fundamentos y vocabulario), 9001 (requisitos, la única certificable), 9004 (éxito sostenido), 19011 (auditorías). Estructura de alto nivel en 10 capítulos: 1 objeto, 2 referencias, 3 términos, 4 contexto de la organización (cuestiones internas y externas, partes interesadas, alcance, procesos), 5 liderazgo, 6 planificación (riesgos y oportunidades, objetivos), 7 apoyo (recursos, competencia, información documentada), 8 operación, 9 evaluación del desempeño (seguimiento, auditoría interna, revisión por la dirección), 10 mejora (no conformidad y acción correctiva). Riesgos de implementarla mal: querer escribirlo todo, burocracia, trabajar para el auditor. No conformidad: mayor (impacta en el producto o el sistema), menor (leve o parcial) y crítica (lleva al descarte). Acción correctiva elimina la causa de una no conformidad existente; la preventiva, la de una potencial.",
+      "easy": "La 9001 te dice QUÉ tenés que cumplir; cómo lo hacés lo decidís vos."
+    },
+    {
+      "h": "Auditorías (ISO 19011)",
+      "p": "Auditoría: proceso sistemático, independiente y documentado para obtener evidencias y evaluarlas objetivamente contra los criterios (políticas, procedimientos, requisitos). Por alcance: de sistema, de proceso, de producto. Por quién la hace: interna o de 1ª parte; externa de 2ª parte (el cliente) o de 3ª parte (un organismo independiente, la de certificación). Combinada (varios sistemas a la vez) y conjunta (varias organizaciones auditan juntas). Términos: alcance, programa (auditorías planificadas en un período), plan (actividades in situ), evidencias, hallazgos (conformidades, no conformidades, observaciones) y conclusiones. Principios del auditor: conducta ética, presentación imparcial y debido cuidado profesional.",
+      "easy": "Primera parte, te auditás vos; segunda, tu cliente; tercera, el certificador."
+    },
+    {
+      "h": "Sistema nacional de normas, calidad y certificación",
+      "p": "Normalización: establecer disposiciones para usos comunes y repetidos (IRAM en Argentina). Acreditación: reconocimiento formal por una tercera parte de que un organismo es competente para evaluar la conformidad (OAA, Organismo Argentino de Acreditación). Certificación: un organismo acreditado atestigua que un producto, servicio o sistema cumple una norma. INTI: metrología, patrones nacionales, asistencia técnica y certificación. Etapas para certificar ISO 9001: diagnóstico, documentación, implementación, auditoría interna y revisión por la dirección, preauditoría opcional y auditoría de certificación (luego de seguimiento y recertificación).",
+      "easy": "La acreditación certifica al certificador."
+    }
+  ]
+}
