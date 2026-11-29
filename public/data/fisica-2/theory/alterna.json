@@ -22,7 +22,7 @@
     },
     {
       "h": "Potencias",
-      "p": "Valores eficaces: Ief = Imáx/√2, Vef = Vmáx/√2 (son los que leen el amperímetro y el voltímetro).",
+      "p": "La activa P es la que se transforma en calor en la resistencia; la reactiva Q va y viene entre el generador y la bobina o el capacitor sin consumirse; la aparente S es la total que transportan los conductores. Valores eficaces: Ief = Imáx/√2, Vef = Vmáx/√2 (son los que leen el amperímetro y el voltímetro).",
       "easy": "S es la hipotenusa: S² = P² + Q².",
       "tables": [
         {
@@ -38,19 +38,19 @@
               "Activa P",
               "Vef·Ief·cos φ = Ief²·R",
               "W",
-              "Se transforma en calor en la resistencia"
+              "Calor en R"
             ],
             [
               "Reactiva Q",
               "Vef·Ief·sen φ = Ief²·(XL − XC)",
               "VAr",
-              "Va y viene entre el generador y la bobina o el capacitor"
+              "Va y vuelve (L, C)"
             ],
             [
               "Aparente S",
               "Vef·Ief = Ief²·Z",
               "VA",
-              "La total que llevan los conductores"
+              "Total del cable"
             ]
           ],
           "strong": [
