@@ -1,0 +1,122 @@
+{
+  "thesis": "El final de Física II son 7 u 8 ejercicios cortos, uno por tema, y se aprueba con 5 ítems bien resueltos. El orden casi no cambia: transmisión del calor, gases y primer principio, máquina térmica, electrostática (Gauss, potencial), capacitores o circuitos de continua, campo magnético (Biot-Savart o Ampère), inducción (Faraday, inductancia mutua) y alterna (RLC). Acá están los finales de 2022 con la resolución oficial, explicados.",
+  "examTip": "Como piden 5 de 8, asegurá primero los que son casi siempre iguales: el de calor (Fourier en serie), el de gases (ΔU = n·cv·ΔT, que se saca con P·V sin conocer n), el de máquinas (Carnot) y el de RLC (tg φ = X/R). Con esos cuatro ya tenés media nota.",
+  "concepts": [
+    "5 de 8 para aprobar",
+    "ΔU = cv/R·Δ(P·V)",
+    "Fourier en serie",
+    "Carnot y máquina imposible",
+    "Gauss y potencial de hilo",
+    "Dieléctricos: D continuo",
+    "RL y RC: exponencial",
+    "Biot-Savart y Ampère",
+    "Inducción mutua de hilo y espira",
+    "RLC: tg φ = X/R"
+  ],
+  "sections": [
+    {
+      "h": "Final 16/02/2022 · ejercicios 1 a 4",
+      "p": "1) Cilindro de 120 cm² y 75 cm (λ = 4 W/mK) entre 250 °C y hielo a 0 °C: ¿cuánto hielo se derrite en 3 h? (Lf = 334 kJ/kg). 2) Gas con cP = 5R/2: A (218 kPa, 42 ℓ) y B (mitad de presión, triple de volumen): ¿UB − UA? 3) Hilo con λ = 50 nC/m; una partícula de 8,4·10⁻⁸ kg y q = −3 µC parte del reposo a 2 m y llega a 0,75 m: ¿velocidad? 4) Capacitor plano de 1 mm con un dieléctrico k = 3,5 en la mitad del espesor, a 4 V: ¿E en cada medio?",
+      "easy": "1: todo el calor que pasa por el cilindro derrite hielo. 2: para ΔU no hace falta n, porque n·R·T = P·V. 3: la energía potencial que pierde la carga se vuelve cinética. 4: el D (desplazamiento) es el mismo en los dos medios; el E se reparte al revés de k.",
+      "steps": [
+        "1) Q = λ·S·ΔT·t/L = 4 × 0,012 × 250 × 10.800 / 0,75 = 172.800 J → m = Q/Lf = 0,517 kg.",
+        "2) cv = 3R/2 → ΔU = 3/2·(PB·VB − PA·VA) = 1,5 × (109 × 126 − 218 × 42) J = 6.867 J.",
+        "3) Por Gauss E = 2Kλ/r → VB − VA = −2Kλ·ln(rB/rA) = -882,75 V. q·(VB − VA) = ½·m·v² → v = 251,1 m/s.",
+        "4) E₀·d/2 + E₁·d/2 = V con E₁ = E₀/k → E₀ = 2V/[d·(1 + 1/k)] = 6,22 kV/m en el vacío y E₁ = 1,78 kV/m en el dieléctrico."
+      ]
+    },
+    {
+      "h": "Final 16/02/2022 · ejercicios 5 a 8",
+      "p": "5) Tramo de circuito con una fuente de 12 V, R1 = R2 = R3 = 1 Ω, R4 = 2 Ω, y corrientes de 2 A y 1 A que entran por los nodos: potencia en R2 y potencial de P. 6) RL (R = 90 Ω, L = 135 mH, 12 V): energía del inductor a 1,8 ms. 7) Espira de 10 × 15 cm en el plano YZ con B(t) = (−4t² + 2t + 6) î T: fem y sentido en t = 2 s. 8) RLC con i(t) = 2 A·sen(100π t), P = 80 W, tensión adelanta π/6 y C = 750 µF: R, L y la L' para corriente máxima.",
+      "easy": "6: la corriente de una bobina sube como 1 − e^(−t·R/L), nunca de golpe. 7: la fem es la derivada del flujo; mirá si B crece o decrece para el sentido. 8: corriente máxima = resonancia, XL = XC.",
+      "steps": [
+        "5) Kirchhoff: I₁ + I₂ + I₃ = 12 con I₂ = I₁ + 2 e I₃ = I₁ + 1 → I₁ = 3 A, I₂ = 5 A, I₃ = 4 A, I₄ = 1 A. P₂ = 5² × 1 = 25 W; VP = 12 − 1·4 + 2·1 = 10 V.",
+        "6) i(t) = (ε/R)·(1 − e^(−R·t/L)) → i(1,8 ms) = 0,0932 A; U = ½·L·i² = 5,86 × 10⁻⁴ J.",
+        "7) dB/dt = −8t + 2 = −14 T/s en t = 2 s → fem = 14 × 0,015 = 0,21 V. En t = 2 s, B = −6 T î (apunta a −X) y su módulo crece; la corriente inducida crea un campo hacia +X, que mirando desde +X es sentido antihorario.",
+        "8) R = 2P/I₀² = 40 Ω; X = R·tg 30° = 23,09 Ω; XC = 1/(ωC) = 4,24 Ω → XL = 27,34 Ω → L = 87 mH. Resonancia: L' = 1/(ω²C) = 13,51 mH."
+      ]
+    },
+    {
+      "h": "Final 20/07/2022",
+      "p": "1) Cuerpo de 20 g (c = 391 J/kgK, S = 2 cm², h = 20 W/m²K) que se enfría de 200 °C a 100 °C en un ambiente a 20 °C. 2) Un mol a 500 K: isoterma hasta duplicar V y luego isocora hasta la presión inicial; trabajo total. 4) C1 = 4 µF y C2 = 6 µF en paralelo a 10 V; se mete un dieléctrico εr = 2 en C1 sin desconectar. 6) Conductor hueco (R1 0,2 m, R2 0,9 m) y macizo (R3 0,3 m) con J = 5 A/m², ejes a 1,6 m: B en el centro del macizo. 7) Hilo con I = 20·e^(−3t) A y espira de 0,4 × 0,2 m a 0,3 m: fem y M. 8) RLC con Ief = 2 A, corriente adelanta π/3, f = 150 Hz, XC = 800 Ω, L = 0,6 H: R y Vef.",
+      "easy": "1: enfriamiento de Newton, la temperatura baja exponencial hacia la del ambiente. 4: si la batería queda conectada, la tensión no cambia y la carga se multiplica por εr. 6: en el centro del macizo su propio campo es cero; solo cuenta el hueco, que afuera actúa como un hilo.",
+      "steps": [
+        "1) T − Tamb = (T₀ − Tamb)·e^(−hS·t/(mc)) → t = (mc/hS)·ln(180/80) = 26,42 min.",
+        "2) W₁₂ = nRT·ln 2 = 2.881 J; en la isocora W = 0 → W₁₂₃ = 2.881 J.",
+        "4) Antes: Q₁ = 40 µC, Q₂ = 60 µC. Con el dieléctrico: C₁ = 8 µF → Q₁ = 80 µC y Q₂ = 60 µC (no cambia).",
+        "6) B = µ₀·J·(R2² − R1²)/(2D) = 1,51 µT en +ĵ.",
+        "7) M = µ₀b/(2π)·ln((a + h)/a) = 40,87 nH; fem = M·k·I₀·e^(−3t) = 2,45·e^(−3t) µV (la hoja oficial pone V, pero son microvolts).",
+        "8) ω = 300π → XL = 565,49 Ω; X = XL − XC = -234,51 Ω; R = X/tg(−60°) = 135,40 Ω; Z = 270,79 Ω → Vef = 541,59 V.",
+        "Los ejercicios 3 (potencial de dos varillas) y 5 (circuito con tres fuentes) dependen de la figura, que no está en el material."
+      ]
+    },
+    {
+      "h": "Final 06/09/2022 (resolución oficial)",
+      "p": "1) Dos moles de gas diatómico: A (900 kPa, 0,01 m³) se expande isotérmicamente haciendo 4.000 J, se comprime adiabáticamente hasta el volumen de A y vuelve isocóricamente: Q de C a A. 2) Máquina entre 1.000 K y 400 K que rinde el 90 % de la reversible y entrega 4 kJ: calor a la fuente fría. 3) Carga de 8,85 nC en una gaussiana cilíndrica; por una parte A pasan 100 N·m²/C: flujo por el resto. 4) Dos cargas iguales en (0;0) y (4;0) m dan 900 V en (0;3): valor de las cargas y dónde E = 0. 5) Solenoide con 2 mT a 1 A: espiras por metro. 6) Circunferencia de radio variable en B = 1/π T entrante con fem de 2 V antihoraria y R₀ = 0,5 m: R(t). 7) Corriente en L = 2 H según un gráfico: fem. 8) Igual al 8 del 20/07.",
+      "easy": "Gauss: el flujo total solo depende de la carga encerrada; si por una parte pasa una cantidad, por el resto pasa lo que falta. En la bobina, la fem es −L por la pendiente de la corriente: tramos planos dan cero.",
+      "steps": [
+        "1) VB = VA·e^(W/(PA·VA)) = 0,0156 m³. La adiabática lleva T a TC = TA·(VB/VA)^0,4 → QCA = 5/2·PA·VA·(1 − (VB/VA)^0,4) = -4.377,6 J (cede calor).",
+        "2) η = 0,9 × (1 − 400/1000) = 0,54 → Q₁ = 4.000/0,54 → |Q₂| = 3.407 J.",
+        "3) Flujo total = q/ε₀ = 1.000 N·m²/C → por el resto 900 N·m²/C.",
+        "4) V = Kq·(1/3 + 1/5) = 900 V → q = 1,88 × 10⁻⁷ C. E = 0 en el punto medio (2; 0) m, donde los campos de dos cargas iguales se anulan.",
+        "5) Ampère: B = µ₀·n·I → n = 1.592 espiras/m.",
+        "6) φ = B·π·R² → fem = B·π·2R·dR/dt = 2R·dR/dt = 2 V → d(R²)/dt = 2 → R(t) = √(0,25 + 2t) [m; s]. La hoja oficial tacha el 2 de la derivada y llega a √(4t + 0,25); derivando bien R² da 2t.",
+        "7) fem = −L·dI/dt: de 0 a 2 s la corriente sube de 1 a 4 A → −3 V; de 2 a 4 s es constante → 0; de 4 a 5 s baja de 4 a 0 → +8 V."
+      ]
+    },
+    {
+      "h": "Final 06/12/2022",
+      "p": "1) Pared de dos capas (20 cm con k₁ = 24 y 15 cm con k₂ = 12 W/mK); T₁ = 23 °C y la unión a 15 °C: T₂. 3) Esfera conductora de 20 cm con 250 nC recubierta por un dieléctrico εr = 1,8 hasta 25 cm: potencial y cargas de polarización. 5) Hilo por +Z que en el origen se divide: 2/3 por +Y y 1/3 por −X (12 A), más un hilo infinito paralelo a Y a 2 m con 5 A: B en (0,8; 0; 0). 6) Solenoide de 150 espiras/cm y bobina interior de 30 espiras de 4 cm con i = 12·sen(20t): M y fem. 7) RLC con i = 2·sen(300t), P = 112 W, tensión atrasa π/6, L = 185 mH: R, C y Z. (El 2 es el mismo del 16/02.)",
+      "easy": "En serie, el flujo de calor por m² es el mismo en las dos capas: lo sacás de la capa que conocés y lo usás en la otra. En hilos semi-infinitos que terminan frente al punto, cada uno aporta la mitad que uno infinito.",
+      "steps": [
+        "1) q = k₁·(T₁ − Tu)/e₁ = 960 W/m² → T₂ = 15 − 960 × 0,15/12 = 3 °C.",
+        "3) V = KQ·[(1/εr)·(1/R1 − 1/R2) + 1/R2] = 10,25 kV. σp interior = -2,21 × 10⁻⁷ C/m²; exterior = 1,41 × 10⁻⁷ C/m².",
+        "5) El hilo por Z (semi-infinito) da µ₀I/(4πd) = 1,50 µT en −Y; el de +Y da 1,00 µT y el infinito 0,833 µT en sentidos opuestos sobre Z; el de −X pasa por el punto y no aporta → B = (0; −1,5; 0,167) µT.",
+        "6) M = N₂·µ₀·n₁·π·r₂² = 2,84 mH; fem = −M·di/dt = −682 mV·cos(20t).",
+        "7) R = 2P/I₀² = 56 Ω; XL = 55,5 Ω; XC = XL + R·tg 30° = 87,8 Ω → C = 38 µF; Z = 64,7 Ω."
+      ]
+    },
+    {
+      "h": "Final 13/12/2022",
+      "p": "1) Barra de 2 m: 1,5 m con λ₁ = 900 desde 600 K y 0,5 m con λ₂ = 300 W/mK hasta 400 K: T de la unión. 2) Máquina entre 1.000 K y 600 K que hace 600 kJ y entrega 400 kJ: ¿real, reversible o imposible? 3) Hilo con λ = 2 nC/m rodeado por un dieléctrico εr = 2 entre 2 y 4 cm: VA − VB (rA 1 cm, rB 3 cm) y cargas de polarización. 6) Hilo y espira de 0,4 × 0,2 m a 0,3 m (R₂ = 1 Ω): M y carga que circula si la espira gira 90° con I₁ = 2 A. 7) RLC con i = 4·sen(200t), Q = 150 VAr, tensión atrasa π/6, L = 200 mH: R, C y frecuencia de resonancia.",
+      "easy": "Máquina: calculá su rendimiento y comparalo con el de Carnot; si da más, es imposible. Espira que gira 90°: el flujo pasa a cero y la carga que circula es ΔΦ/R.",
+      "steps": [
+        "1) λ₁(T₁ − Tu)/L₁ = λ₂(Tu − T₂)/L₂ → Tu = 500 K.",
+        "2) Q₁ = W + |Q₂| = 1.000 kJ → η = 0,6, pero Carnot da 1 − 600/1000 = 0,4. Rinde más que la reversible: es imposible.",
+        "3) VA − VB = λ/(2πε₀)·[ln(R1/rA) + (1/εr)·ln(rB/R1)] = 32,22 V. σp(R1) = -7,96 nC/m²; σp(R2) = 3,98 nC/m².",
+        "6) M = 40,87 nH; Q = M·I₁/R₂ = 8,17 × 10⁻⁸ C.",
+        "7) Ief = 2,83 A; Vef = Q/(Ief·sen 30°) = 106,07 V; Z = 37,5 Ω; R = Z·cos 30° = 32,48 Ω; X = −18,75 Ω → XC = 58,75 Ω → C = 8,51 × 10⁻⁵ F. f = 200/2π = 31,83 Hz < f₀ = 38,58 Hz: circuito capacitivo.",
+        "Los ejercicios 4 (circuito con capacitores) y 5 (cuartos de circunferencia) dependen de la figura; en el 5, cada cuarto de circunferencia aporta µ₀I/(8R) en el centro."
+      ]
+    },
+    {
+      "h": "Final 20/12/2022",
+      "p": "1) Barra de 2,5 m (λ = 90 W/mK) entre 197 °C y 177 °C, con el extremo frío (e = 0,7) frente a una cavidad negra: temperatura de la cavidad. 2) Motor reversible de η = 0,6 con TC = 400 K y otro irreversible que entrega 14 kJ; ambos absorben 52 kJ: calor a la fuente fría. 3) Capacitor con dos dieléctricos en serie (εr 4,2 y 2,8; 0,4 y 0,1 mm) a 12 V: E en cada uno. 4) Dipolo de 1 nC sobre Z con d = 2 cm: V en (1; 0; 0) cm y E en el origen. 5) Toroide rectangular (b = 0,5 m, h = 0,4 m, R1 = 0,8 m) atravesado por un hilo; Φ = 2 µWb: I y fem media de 1.000 vueltas si la corriente se anula en 0,2 s. 6) Hilo con i₁ = 4·e^(−0,1t) y espira (L₂ = 2 H) con i₂ = 2·sen(200t): B en el centro y fem. 7) RLC a v = 100·sen(500t) en fase, L = 200 mH, R = 400 Ω: C y potencia.",
+      "easy": "Lo que llega por conducción al extremo se va por radiación a la cavidad. Dieléctricos en serie: el D es el mismo y la tensión se reparte. Si tensión y corriente están en fase, es resonancia.",
+      "steps": [
+        "1) λ(T₁ − T₂)/L = e·σ·(T₂⁴ − TC⁴) → TC = 389 K.",
+        "2) TF = 0,4 × 400 = 160 K. Reversible: |QF| = 52 × 0,4 = 20,8 kJ. Irreversible: 52 − 14 = 38 kJ.",
+        "3) D = 12·ε₀/(d₁/εr1 + d₂/εr2) = 8,11 × 10⁻⁷ C/m² → E₁ = 21,8 kV/m y E₂ = 32,7 kV/m.",
+        "4) P equidista de +q y −q → V = 0. En el origen los dos campos apuntan igual: E = 2Kq/(d/2)² = 180 kV/m en −k̂.",
+        "5) Φ = µ₀·I·h/(2π)·ln(1 + b/R1) → I = 51,49 A; fem media = N·ΔΦ/Δt = 0,01 V.",
+        "6) a) B = µ₀·i₁/(2π·(a + h/2)) = 2·e^(−0,1t) µT. b) Flujo en la espira = L₂·i₂ + M·i₁ = 4·sen(200t) + 1,63 × 10⁻⁷·e^(−0,1t) Wb → fem = −800·cos(200t) + 1,63 × 10⁻⁸·e^(−0,1t) V. La hoja oficial intercambia las corrientes y llega a 0,8·e^(−0,1t) − 1,63·10⁻⁵·cos(200t).",
+        "7) En fase → resonancia: C = 1/(ω²L) = 20 µF; Ief = 100/(√2 × 400) = 0,177 A → P = 12,5 W."
+      ]
+    },
+    {
+      "h": "Final virtual 12/2020 (resolución de un alumno)",
+      "p": "Este viene solo con la resolución, sin enunciado; los datos salen de lo resuelto. 1) Dos dieléctricos (k 5,83 y 7,52) con el campo paralelo a la interfaz y |D₁| = 5,9 nC/m². 2) C₁ = 22 nF con 14 nC y C₂ = 8 nF con 4 nC que se conectan con polaridad opuesta. 4) Flujo de B = 2,1 T por la superficie lateral de un cono de R = 0,7 m. 6) Espira de 28 cm que se aleja a 26 m/s de un hilo con 3 A, a 20 cm (ancho 36 cm). 7) RC que en 9 s descarga a Q₀/3. 8) RLC con ω = 71,5 s⁻¹, R = 52,04 Ω, cos φ = 0,677 sin C y en resonancia con C. 9) Pared de 21 cm (λ = 1) que se aísla (λ = 0,05) para dejar pasar el 39 % del calor. 10) Carnot con η = 0,2 desde 240 °C y Q₂ = 39 kJ.",
+      "easy": "Varios son «trampa» conceptual: el flujo por el cono es el mismo que por su base (B no tiene fuentes), y al unir capacitores con polaridad opuesta las cargas se restan.",
+      "steps": [
+        "1) E (igual en los dos) = D₁/(k₁·ε₀) = 114,4 V/m; P₁ = D₁ − ε₀E = 4,89 nC/m²; D₂ = 7,61 nC/m²; P₂ = 6,60 nC/m².",
+        "2) Carga total 14 − 4 = 10 nC repartida a igual tensión: Q₁ = 7,33 nC, Q₂ = 2,67 nC.",
+        "4) Φ(lateral) = Φ(base) = B·π·R² = 3,233 Wb.",
+        "6) fem = µ₀I·ℓ·v/(2π)·(1/x − 1/(x + b)) = 14,04 µV, en sentido antihorario.",
+        "7) Q₀/3 = Q₀·e^(−9/τ) → τ = 9/ln 3 = 8,192 s.",
+        "8) Sin C: Z = R/cos φ = 76,87 Ω → L = √(Z² − R²)/ω = 0,7912 H. Resonancia: C = 1/(ω²L) = 247,2 µF.",
+        "9) R total = R pared/0,39 → x = 0,21·(1/0,39 − 1)·0,05 = 1,64 cm de aislante.",
+        "10) T₂ = 0,8 × 513 K = 137,4 °C; Q₁ = 39/0,8 = 48,75 kJ → W = 9,75 kJ."
+      ]
+    }
+  ]
+}

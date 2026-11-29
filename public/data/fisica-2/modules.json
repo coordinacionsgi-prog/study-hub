@@ -58,5 +58,11 @@
     "title": "1er parcial resuelto",
     "unidad": "Exámenes",
     "description": "Los cinco ejercicios del 1er parcial: selector, espira, varilla, carga inducida y RLC."
+  },
+  {
+    "id": "finales",
+    "title": "Finales resueltos (2020-2022)",
+    "unidad": "Exámenes",
+    "description": "Seis finales de 2022 con la resolución oficial y uno de 2020, explicados ejercicio por ejercicio."
   }
 ]
