@@ -1,0 +1,19 @@
+{
+  "thesis": "Las juntas cardánicas conectan ejes que no están alineados; la relación de velocidades no es constante y depende del ángulo entre los ejes. Los rodamientos soportan los ejes con poco rozamiento y se eligen por carga y vida.",
+  "examTip": "Del cardán, lo clave: la velocidad de salida oscila durante cada vuelta (no uniformidad), aunque los dos ejes tardan lo mismo en dar una vuelta completa. Con dos cardanes bien fasados se compensa.",
+  "concepts": [
+    "Junta cardánica",
+    "No uniformidad",
+    "Doble cardán",
+    "Rodamientos de bolas y de rodillos",
+    "Carga radial y axial",
+    "Vida L₁₀"
+  ],
+  "sections": [
+    {
+      "h": "Cardán y rodamientos",
+      "p": "Cardán: dos horquillas unidas por una cruz; acopla ejes con un ángulo β entre ellos. La salida acelera y frena dos veces por vuelta (más cuanto mayor es β); con β = 0 no hay diferencia. Doble cardán con horquillas en fase y ángulos iguales: la irregularidad se cancela. Rodamientos: de bolas (cargas moderadas, altas vueltas), de rodillos cilíndricos (mucha carga radial), cónicos (radial y axial combinadas), axiales. Se eligen con la carga equivalente y la vida L₁₀ = (C/P)^p millones de vueltas (p = 3 para bolas, 10/3 para rodillos).",
+      "easy": "El cardán transmite aunque los ejes estén torcidos, pero la salida va a los tirones; con dos cardanes se compensa."
+    }
+  ]
+}

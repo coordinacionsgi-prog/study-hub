@@ -1,0 +1,27 @@
+{
+  "thesis": "Una máquina es un conjunto de mecanismos que transforma energía en trabajo. Un mecanismo transforma un movimiento de entrada en otro de salida, con eslabones unidos por juntas: manivela (gira completa), balancín (oscila), biela (une sin pivote fijo) y anclaje (fijo).",
+  "examTip": "Para rotación → lineal, la respuesta clásica es piñón-cremallera (también biela-manivela, tornillo-tuerca o leva-émbolo). Llevá un ejemplo dibujado de cada tipo: biestable, de aprisionamiento, de indexación y de avance y detención.",
+  "concepts": [
+    "Máquina y mecanismo",
+    "Eslabones y juntas",
+    "Manivela, balancín, biela",
+    "Mecanismo de 4 barras",
+    "Biestables",
+    "Aprisionamiento",
+    "Indexación (cruz de Malta)",
+    "Avance y detención",
+    "Piñón-cremallera"
+  ],
+  "sections": [
+    {
+      "h": "Tipos de mecanismos",
+      "p": "De barras (cadena de 4 o más barras). Biestables: tienen dos posiciones estables y suelen llevar un resorte que lo empuja a una u otra (interruptores, tapas de cajas, pinzas de cierre). De ajuste (tornillo que posiciona). De aprisionamiento: aprietan, sujetan o rompen (morsas, prensas de palanca, cuñas, biela-manivela). De indexación: movimiento intermitente (cruz de Malta o mecanismo de Ginebra, trinquete, cabezal divisor). De avance y detención: dejan girar en un sentido y no en el otro, o frenan por sobrecarga o por posición. Oscilantes, alternativos (biela-manivela), generadores de curvas y de levas.",
+      "easy": "Biestable = dos posiciones y un resorte que lo lleva a una de las dos; indexación = avanza a pasos."
+    },
+    {
+      "h": "Movimiento de entrada y de salida",
+      "p": "Giratorio → giratorio: ruedas de fricción, correas, cadenas, engranajes, sinfín-corona. Giratorio → oscilante: leva-palanca, excéntrica-biela-palanca. Giratorio → lineal alternativo: biela-manivela, leva-émbolo. Giratorio → lineal continuo: piñón-cremallera, tornillo-tuerca, torno-cuerda. Piñón-cremallera: convierte giro en avance lineal de precisión (carro del torno, taladros de columna, puertas de garaje, instrumentos ópticos).",
+      "easy": "Elegí según qué movimiento entra y qué movimiento querés que salga."
+    }
+  ]
+}

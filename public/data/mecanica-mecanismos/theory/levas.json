@@ -1,0 +1,26 @@
+{
+  "thesis": "Una leva impulsa por contacto directo a un seguidor para darle un movimiento determinado (alternativo u oscilante). Para que el seguidor no se despegue se usa un resorte, o una leva desmodrómica que lo empuja y lo retira.",
+  "examTip": "Para el despegue nombrá las tres variables: masa del seguidor (más masa, más despegue), rigidez del resorte (más rígido, menos despegue) y velocidad de la leva (más rápido, más despegue).",
+  "concepts": [
+    "Leva y seguidor",
+    "Tipos: disco, cuña, cilíndrica",
+    "Seguidor de rodillo, de cara plana, de punta",
+    "Diagrama de desplazamiento",
+    "Ley fundamental",
+    "Despegue",
+    "Flotado de válvulas",
+    "Desmodrómica"
+  ],
+  "sections": [
+    {
+      "h": "Diseño y ley fundamental",
+      "p": "Pasos: 1) definir el movimiento deseado del seguidor (diagrama desplazamiento vs ángulo de la leva: subida, detención, bajada); 2) elegir la ley del movimiento (uniforme, armónico, cicloidal) cuidando que velocidad y aceleración sean continuas; 3) elegir el tipo de seguidor y el radio base; 4) trazar el perfil por inversión (se deja la leva quieta y se gira el seguidor). Ley fundamental: la función de desplazamiento debe ser continua en sus derivadas primera y segunda (velocidad y aceleración) para evitar golpes; si la aceleración salta, aparecen impactos (sacudida infinita).",
+      "easy": "Una buena leva mueve al seguidor sin tirones: velocidad y aceleración sin saltos."
+    },
+    {
+      "h": "Despegue y leva desmodrómica",
+      "p": "Al final de la subida el seguidor tiende a seguir de largo por inercia; el resorte lo mantiene apoyado. En motores, a altas vueltas el resorte no llega a cerrar la válvula a tiempo (flotado y rebote): se pierde potencia y se pueden romper las válvulas. Soluciones: resortes más duros, dobles o progresivos, taqués de rodillo, o el sistema desmodrómico, donde el árbol de levas abre y también cierra la válvula sin resorte (motores de competición: permite más vueltas, pero es caro y complejo).",
+      "easy": "Si la leva gira muy rápido, el seguidor «vuela»: o le ponés un resorte más fuerte o lo atás a la leva (desmodrómico)."
+    }
+  ]
+}

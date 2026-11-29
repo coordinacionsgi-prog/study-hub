@@ -1,0 +1,30 @@
+{
+  "thesis": "Un sistema con masa y resorte vibra a su frecuencia natural ωn = √(k/m). El amortiguamiento disipa energía. Si una fuerza externa lo excita a una frecuencia cercana a la natural, la amplitud crece mucho: resonancia.",
+  "examTip": "Si no se puede cambiar la excitación externa, para salir de la resonancia se modifica el sistema: cambiar la rigidez o la masa (correr la frecuencia natural), agregar amortiguamiento, o aislar con soportes elásticos.",
+  "concepts": [
+    "Frecuencia natural",
+    "Frecuencia de perturbación",
+    "Vibración libre y forzada",
+    "Subamortiguado, crítico, sobreamortiguado",
+    "Amortiguamiento crítico",
+    "Resonancia",
+    "Factor de amplificación",
+    "Aislamiento"
+  ],
+  "sections": [
+    {
+      "h": "Libre y amortiguada · ejemplo propio",
+      "p": "Sin amortiguar: m·x'' + k·x = 0 → ωn = √(k/m). Amortiguada: m·x'' + c·x' + k·x = 0; cc = 2√(k·m). Si c < cc (subamortiguado) oscila con amplitud que decae; si c = cc (crítico) vuelve lo más rápido posible sin oscilar; si c > cc (sobreamortiguado) vuelve lento y sin oscilar. Ejemplo: m = 10 kg, k = 40.000 N/m.",
+      "easy": "Con poco amortiguamiento rebota; con mucho, vuelve despacio sin rebotar.",
+      "steps": [
+        "ωn = √(40.000/10) = 63,25 rad/s → fn = 10,07 Hz.",
+        "Amortiguamiento crítico: cc = 2√(k·m) = 1.264,9 N·s/m."
+      ]
+    },
+    {
+      "h": "Forzada y resonancia",
+      "p": "Frecuencia propia: la del sistema (depende de su masa y rigidez). Frecuencia de perturbación: la de la fuerza externa (desbalanceo de un motor, golpes periódicos). En régimen el sistema vibra a la frecuencia de la perturbación con una amplitud que depende de la relación r = ω/ωn: si r ≈ 1 hay resonancia y la amplitud la limita solo el amortiguamiento. Para evitarla: alejar ωn de la frecuencia de trabajo (cambiar k o m), agregar amortiguamiento o aislar (con r > √2 la base transmite menos fuerza que la aplicada). En un sistema productivo que ya está en resonancia: cambiar la velocidad de trabajo si se puede; si no, rigidizar, agregar masa, amortiguadores o soportes antivibratorios.",
+      "easy": "Resonancia es empujar una hamaca justo a su ritmo: con poco esfuerzo la amplitud se dispara."
+    }
+  ]
+}

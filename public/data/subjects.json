@@ -78,5 +78,10 @@
     "id": "mecanica-fluidos",
     "title": "Mecánica de los Fluidos",
     "description": "Final: propiedades, hidrostática, Bernoulli y medidores, tuberías y bombas, cantidad de movimiento y aire comprimido, con la lista de temas de final y ejercicios resueltos."
+  },
+  {
+    "id": "mecanica-mecanismos",
+    "title": "Mecánica y Mecanismos",
+    "description": "Final: cinemática del cuerpo rígido (CIR, planetarios), mecanismos, correas, engranajes, levas, vibraciones y juntas, con finales resueltos y la teoría tomada por fecha."
   }
 ]

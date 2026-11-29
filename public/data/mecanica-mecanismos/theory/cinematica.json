@@ -1,0 +1,25 @@
+{
+  "thesis": "La cinemática describe el movimiento sin mirar las fuerzas. En un cuerpo rígido plano, la velocidad de cualquier punto es la del centro más ω × r, y existe un punto que en ese instante está quieto: el centro instantáneo de rotación (CIR), desde el cual todo el cuerpo «gira».",
+  "examTip": "En el final piden la velocidad con SENTIDO: al lado de cada resultado poné la flechita (dirección y sentido). Sin eso, lo dan por mal resuelto aunque el número esté bien.",
+  "concepts": [
+    "Punto material: v y a",
+    "Componentes tangencial y normal",
+    "Cuerpo rígido: vB = vA + ω × r",
+    "Centro instantáneo de rotación",
+    "Rodadura sin deslizamiento",
+    "Movimiento relativo",
+    "Trenes planetarios"
+  ],
+  "sections": [
+    {
+      "h": "Velocidades en el cuerpo rígido y CIR",
+      "p": "vB = vA + ω × rA/B. El CIR está en la intersección de las perpendiculares a las velocidades de dos puntos (si son paralelas, se usa la proporción de sus módulos). Desde ahí, v = ω·d (d = distancia al CIR) y la velocidad es perpendicular a la línea que lo une con el punto. En una rueda que rueda sin deslizar, el CIR es el punto de contacto con el piso: v centro = ω·R.",
+      "easy": "Si encontrás el punto quieto, todo el cuerpo es como si girara alrededor de él en ese instante."
+    },
+    {
+      "h": "Engranajes que ruedan unos sobre otros",
+      "p": "En el punto de contacto entre dos engranajes (o entre un engranaje y una cremallera) los dos tienen la misma velocidad. En un tren planetario con brazo, para el engranaje que gira montado en el brazo conviene pensar en velocidades relativas al brazo: (ωA − ω brazo)·rA = −(ωB − ω brazo)·rB para engrane exterior (el signo menos porque giran en sentidos opuestos).",
+      "easy": "Donde los dientes se tocan no hay resbalamiento: la velocidad tiene que ser la misma de los dos lados."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "thesis": "Los engranajes transmiten giro con relación de velocidades constante gracias a perfiles conjugados. El perfil de evolvente es el que se usa: su línea de engrane es una recta y el ángulo de presión es constante, aunque cambie un poco la distancia entre centros.",
+  "examTip": "Las preguntas de engranajes son siempre estas: paso, módulo, línea de engrane y ángulo de presión, perfiles conjugados, evolvente, ley de engrane y ventajas de los helicoidales. Con definición más un dibujito, sumás el punto.",
+  "concepts": [
+    "Circunferencia primitiva",
+    "Addendum y dedendum",
+    "Paso circular p = π·m",
+    "Módulo m = D/Z",
+    "Ley de engrane",
+    "Perfiles conjugados",
+    "Línea de engrane",
+    "Ángulo de presión",
+    "Evolvente",
+    "Helicoidales",
+    "Trenes y epicicloidal",
+    "Diferencial"
+  ],
+  "sections": [
+    {
+      "h": "Definiciones y módulo · ejemplo propio",
+      "p": "Circunferencia primitiva (de paso), exterior (addendum a = Re − R) e inferior (dedendum l = R − Ri). Paso circular p = 2πR/Z: distancia entre puntos homólogos de dos dientes sobre la primitiva; dos ruedas que engranan tienen el mismo paso. Módulo m = D/Z = p/π (en mm): determina el tamaño del diente, y por eso también si dos ruedas pueden engranar (mismo módulo). Juego y holgura completan el huelgo entre dientes. Ejemplo: m = 3 mm y Z = 40.",
+      "easy": "El módulo es «el tamaño del diente»: mismo módulo, engranan.",
+      "steps": [
+        "Dp = m·Z = 120 mm; p = π·m = 9,42 mm; De = Dp + 2m = 126 mm; Di = Dp − 2,5m = 112,5 mm.",
+        "Relación de transmisión con otra rueda de Z₂ dientes: i = n₁/n₂ = Z₂/Z₁ = D₂/D₁."
+      ]
+    },
+    {
+      "h": "Ley de engrane, perfiles conjugados y evolvente",
+      "p": "Ley de engrane: la relación de transmisión es constante si la normal común a los perfiles en el punto de contacto pasa siempre por un punto fijo de la línea de centros (el punto primitivo). Perfiles conjugados: los que cumplen esa condición (acción conjugada); si η₂ es conjugado de η₁, también vale al revés. Línea de engrane: lugar de los puntos de contacto sucesivos. Ángulo de presión: el que forma la línea de presión (dirección del empuje entre dientes) con la tangente común a las primitivas; si varía, produce vibraciones. Lo ideal: línea de engrane recta y ángulo de presión constante, y eso solo lo da la evolvente (curva cuyos centros de curvatura forman una circunferencia, la de base). Ventajas de la evolvente: cumple la ley de engrane, admite variaciones de la distancia entre centros sin cambiar la relación, y es fácil de generar.",
+      "easy": "Con evolvente el empuje entre dientes siempre va en la misma dirección: transmisión suave."
+    },
+    {
+      "h": "Helicoidales, trenes y diferencial",
+      "p": "Helicoidales frente a rectos: entran en contacto de a poco (sin golpes), andan más suaves y silenciosos, tienen mayor relación de contacto y admiten ejes no paralelos; a cambio generan empuje axial. Tren epicicloidal (planetario): sol, satélites, portasatélites y corona; da muchas relaciones con poco volumen (cajas automáticas, diferenciales). Diferencial: cuatro engranajes cónicos que permiten que las ruedas motrices giren a distinta velocidad en las curvas (la de afuera recorre más).",
+      "easy": "El diferencial reparte el giro para que en la curva la rueda de afuera pueda ir más rápido."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "thesis": "Las correas transmiten movimiento y potencia por fricción entre ejes alejados. Hay un ramal tenso y uno flojo; la relación entre sus tensiones depende del rozamiento y del ángulo abrazado. El largo se calcula con la geometría de las poleas y se elige el normalizado más próximo del catálogo.",
+  "examTip": "Pregunta fija: el cálculo analítico del largo. Correa abierta: L = 2C + π(D + d)/2 + (D − d)²/(4C); cruzada: L = 2C + π(D + d)/2 + (D + d)²/(4C). Con ese L teórico se va a la tabla del fabricante.",
+  "concepts": [
+    "Planas, en V, redondas, sincrónicas",
+    "Ramal tenso y flojo",
+    "T₁/T₂ = e^(µθ)",
+    "Tensión inicial",
+    "Largo analítico",
+    "Polea mínima",
+    "Costo total",
+    "Potencia vs velocidad",
+    "Nivel de servicio"
+  ],
+  "sections": [
+    {
+      "h": "Largo de la correa · ejemplo propio",
+      "p": "Correa abierta entre poleas de D = 300 mm y d = 100 mm con distancia entre centros C = 600 mm. Se supone máxima extensión sin deformación: las tangentes forman 90° con los radios.",
+      "easy": "Son dos tramos rectos más los dos arcos abrazados; la corrección del final es por la diferencia de diámetros.",
+      "steps": [
+        "Abierta: L = 2·600 + π·400/2 + 200²/(4·600) = 1.845,0 mm.",
+        "Si fuera cruzada: L = 1.895,0 mm.",
+        "Ángulo abrazado en la polea chica: θ = π − 2·arcsen((D − d)/2C) = 2,807 rad (160,8°); con µ = 0,3, T₁/T₂ = e^(µθ) = 2,32."
+      ]
+    },
+    {
+      "h": "Tensiones, tensión inicial y potencia",
+      "p": "Potencia: P = (T₁ − T₂)·v. Tensión inicial: la que se le da al montar; sin ella la correa no arranca a transmitir (la fricción depende de la presión contra la polea). A lo largo de un ciclo cada tramo pasa de T₂ a T₁ y se le suman la tensión centrífuga y la de flexión al rodear las poleas (máxima en la polea chica). Potencia por unidad de ancho en función de la velocidad: crece al principio, llega a un máximo y después cae, porque la tensión centrífuga (∝ v²) se come la tensión útil. Polea mínima: cuanto más chica, más flexión y menos vida; el fabricante fija el diámetro mínimo.",
+      "easy": "A más velocidad transmitís más, hasta que la fuerza centrífuga empieza a «despegar» la correa."
+    },
+    {
+      "h": "Costo y vida económica",
+      "p": "Costo total: CT = CP + (Tn/tn)·N·CC, donde CP es el costo de las poleas, CC el de cada correa, N el número de correas, Tn la vida de la máquina y tn la de la correa (Tn/tn = cuántas veces hay que reponerlas). De la curva costo-vida sale una vida económica de 3 a 5 años para caucho y unos 7 para cuero. Nivel de servicio: si el número de correas calculado no es entero, redondear hacia arriba alarga la vida y hacia abajo la acorta. Materiales: caucho (barato, uso común), cuero (caro, ambientes donde el caucho no sirve), plástico (alta velocidad, muy caro).",
+      "easy": "La correa más barata no es la mejor: importa cuántas veces la vas a cambiar en la vida de la máquina."
+    }
+  ]
+}

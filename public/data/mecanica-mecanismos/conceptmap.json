@@ -1,0 +1,127 @@
+{
+  "intro": "Primero la mecánica (cinemática y dinámica del punto y del cuerpo rígido), que es la base del ejercicio práctico del final. Después los elementos de máquinas: mecanismos de barras, correas, engranajes, levas, juntas y rodamientos, y las vibraciones que aparecen cuando todo eso gira.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Cinemática",
+      "subtitle": "CIR, planetarios",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 290,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Dinámica",
+      "subtitle": "ΣF = m·a, ΣM = I·α",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 540,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Mecanismos",
+      "subtitle": "Barras, biestables",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 40,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Correas",
+      "subtitle": "Largo, tensiones, costo",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 290,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Engranajes",
+      "subtitle": "Módulo, evolvente",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n6",
+      "x": 540,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Levas",
+      "subtitle": "Despegue, desmodrómica",
+      "color": "#4bb3c7"
+    },
+    {
+      "id": "n7",
+      "x": 290,
+      "y": 400,
+      "w": 200,
+      "h": 90,
+      "title": "Vibraciones",
+      "subtitle": "Resonancia",
+      "color": "#8a9a5b"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n1",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n3",
+      "n5"
+    ],
+    [
+      "n3",
+      "n6"
+    ],
+    [
+      "n5",
+      "n7"
+    ],
+    [
+      "n4",
+      "n7"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Correas vs engranajes",
+      "Correas: ejes lejanos, silenciosas, pueden patinar. Engranajes: relación exacta, ejes cercanos, más caros."
+    ],
+    [
+      "Rectos vs helicoidales",
+      "Los helicoidales entran de a poco y son más suaves, pero generan empuje axial."
+    ],
+    [
+      "Frecuencia propia vs de perturbación",
+      "La propia es del sistema (k y m); la de perturbación la impone la excitación externa. Si coinciden, resonancia."
+    ],
+    [
+      "Subamortiguado vs sobreamortiguado",
+      "Uno oscila mientras se apaga; el otro vuelve lento sin oscilar."
+    ],
+    [
+      "Leva con resorte vs desmodrómica",
+      "Con resorte puede despegarse a altas vueltas; la desmodrómica abre y cierra con la leva."
+    ]
+  ]
+}

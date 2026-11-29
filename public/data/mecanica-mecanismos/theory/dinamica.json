@@ -1,0 +1,19 @@
+{
+  "thesis": "La dinámica relaciona el movimiento con sus causas: ΣF = m·a para el punto, y para el cuerpo rígido además ΣMG = IG·α. También se usan energía (trabajo y energía cinética) e impulso.",
+  "examTip": "En la teoría de dinámica alcanza con plantear bien el diagrama de cuerpo libre y las ecuaciones; los finales recientes la toman poco frente a correas, engranajes, levas y vibraciones.",
+  "concepts": [
+    "Segunda ley de Newton",
+    "Componentes tangencial y normal",
+    "Momento de inercia",
+    "ΣM = I·α",
+    "Trabajo y energía",
+    "Impulso y cantidad de movimiento"
+  ],
+  "sections": [
+    {
+      "h": "Ecuaciones del movimiento",
+      "p": "Punto material: ΣF = m·a (cartesianas, o tangencial m·dv/dt y normal m·v²/ρ). Cuerpo rígido plano: ΣF = m·aG y ΣMG = IG·α. Energía: T₁ + U₁₂ = T₂, con T = ½·m·vG² + ½·IG·ω². Impulso: m·v₁ + ΣF·Δt = m·v₂.",
+      "easy": "Las fuerzas cambian la velocidad del centro; los momentos cambian el giro."
+    }
+  ]
+}

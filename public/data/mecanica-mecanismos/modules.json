@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cinematica",
+    "title": "Cinemática del punto y del cuerpo rígido",
+    "unidad": "Unidades 1-2",
+    "description": "Velocidades relativas, CIR, rodadura y trenes planetarios."
+  },
+  {
+    "id": "dinamica",
+    "title": "Dinámica",
+    "unidad": "Unidades 3-4",
+    "description": "Ecuaciones del movimiento, energía e impulso."
+  },
+  {
+    "id": "mecanismos",
+    "title": "Mecanismos",
+    "unidad": "Unidad 5",
+    "description": "Eslabones, tipos de mecanismos y transformación de movimientos."
+  },
+  {
+    "id": "correas",
+    "title": "Correas",
+    "unidad": "Unidad 6",
+    "description": "Largo analítico, tensiones, costo, potencia y vida."
+  },
+  {
+    "id": "engranajes",
+    "title": "Engranajes",
+    "unidad": "Unidad 10",
+    "description": "Módulo, paso, ley de engrane, evolvente, helicoidales y diferencial."
+  },
+  {
+    "id": "levas",
+    "title": "Levas",
+    "unidad": "Unidad 8",
+    "description": "Diseño, ley fundamental, despegue y desmodrómica."
+  },
+  {
+    "id": "vibraciones",
+    "title": "Vibraciones",
+    "unidad": "Unidad 9",
+    "description": "Frecuencia natural, amortiguamiento, forzadas y resonancia."
+  },
+  {
+    "id": "juntas",
+    "title": "Juntas y rodamientos",
+    "unidad": "Unidades 7 y 11",
+    "description": "Cardán y selección de rodamientos."
+  },
+  {
+    "id": "final",
+    "title": "Finales resueltos y teoría tomada",
+    "unidad": "Final",
+    "description": "Ejercicios de 2013-2014 resueltos y las preguntas de teoría por fecha."
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "thesis": "El final es una hora con un ejercicio práctico de cinemática del cuerpo rígido (barras, CIR, engranajes, cremallera o tren planetario: cambian los datos, no la resolución) y tres preguntas de teoría cortas (correas, engranajes, vibraciones, levas o mecanismos). Los alumnos cuentan que se le da mucha importancia a la teoría: hay quien desaprobó solo por eso.",
+  "examTip": "En el práctico, cada velocidad con su flechita de dirección y sentido. En la teoría, respuesta corta y al pie: definición, fórmula si la hay, y un dibujo.",
+  "concepts": [
+    "Ejercicio de CIR",
+    "Planetario con brazo",
+    "Piñón-cremallera",
+    "Teoría corta"
+  ],
+  "sections": [
+    {
+      "h": "Final 09/12/2014 · Tema 1 (resolución revisada)",
+      "p": "La barra AB (120 mm) gira en sentido horario a 10 rpm; el arco de engranaje C, centrado en A, gira antihorario a 30 rpm; el planetario de radio 50 mm está montado en B y engrana con el arco. Velocidad del punto D (arriba del planetario). Teoría: largo analítico de la correa; módulo de un diente y qué determina; frecuencia propia vs frecuencia de perturbación.",
+      "easy": "El centro del planetario se mueve con la barra; el borde que toca el arco se mueve con el arco. Con esas dos velocidades sale el giro del planetario.",
+      "steps": [
+        "vB = ωAB·AB = 1,0472 rad/s × 120 mm = 125,66 mm/s hacia abajo.",
+        "El arco tiene radio 120 + 50 = 170 mm: en el contacto v = 3,1416 × 170 = 534,07 mm/s hacia arriba.",
+        "Planetario: ω = (vC + vB)/50 = 13,19 rad/s antihorario; el CIR queda a 9,52 mm de B.",
+        "D (50 mm arriba de B): vD = vB + ω × rBD = (−659,7; −125,7) mm/s → |vD| = 671,6 mm/s, hacia la izquierda y 10,8° hacia abajo (la resolución da 671,35 mm/s).",
+        "Teoría: largo de correa (ver Correas), módulo = D/Z, determina el tamaño del diente y que dos ruedas engranen (ver Engranajes), y la frecuencia propia es del sistema mientras que la de perturbación la impone la excitación externa (ver Vibraciones)."
+      ]
+    },
+    {
+      "h": "Finales 03/12 y 09/12/2013 · planetario con brazo",
+      "p": "Engranaje A (centro fijo) y engranaje B montado en el brazo AB. 03/12: ωAB = 90 rpm horario, ωA = 120 rpm antihorario, rA = 90 mm, rB = 180 mm: ωB. 09/12: ωAB = 90 rpm antihorario, ωB = 120 rpm horario, rA = 60 mm, rB = 120 mm: ωA.",
+      "easy": "Mirado desde el brazo, los engranajes giran como si el brazo estuviera quieto: ahí vale la relación de radios.",
+      "steps": [
+        "Relación (antihorario +): (ωA − ωAB)·rA = −(ωB − ωAB)·rB.",
+        "03/12: (120 + 90)·90 = −(ωB + 90)·180 → ωB = -195 rpm, o sea 195 rpm en sentido horario.",
+        "09/12: (ωA − 90)·60 = −(−120 − 90)·120 → ωA = 510 rpm antihorario = 17π rad/s (coincide con lo que reportan los alumnos)."
+      ]
+    },
+    {
+      "h": "Final 16/12/2014 · barras con piñón y cremallera (marcha de resolución)",
+      "p": "Dan la velocidad angular de la barra BC y piden la de la cremallera. AB pivotea en A y el piñón tiene centro fijo en D.",
+      "easy": "Encadenás velocidades: barra → piñón → cremallera, siempre con el sentido.",
+      "steps": [
+        "vB es perpendicular a AB (A fijo); vC es perpendicular a DC (el piñón gira en D). Con esas dos direcciones se ubica el CIR de BC.",
+        "vC = ωBC·(distancia de C al CIR), con el sentido que da ωBC.",
+        "ωpiñón = vC/DC; la velocidad del contacto con la cremallera es ωpiñón·rpiñón, y esa es la velocidad de la cremallera (sentido según el giro del piñón)."
+      ]
+    },
+    {
+      "h": "Teoría tomada por fecha",
+      "p": "Preguntas reales de los finales 2013–2015.",
+      "easy": "Son siempre de la misma bolsa: correas, engranajes, vibraciones, levas y mecanismos.",
+      "steps": [
+        "02/05/13: línea de engrane y ángulo de presión; largo de correa; perfil evolvente.",
+        "27/09/13: resonancia en vibraciones forzadas. 07/11/13: paso de engranaje; módulo; criterio económico de selección de correa.",
+        "10/02/14: paso y módulo; importancia de la tensión inicial. 17/02/14: largo de correa; ángulo de presión ideal; vibraciones sobreamortiguadas y cómo salir del régimen.",
+        "24/02/14: perfil conjugado; costo de correa; resonancia en un sistema productivo. 27/05/14: resonancia sin poder cambiar lo externo; evolvente; largo de correa.",
+        "28/07/14: potencia por unidad de ancho vs velocidad; relación de transmisión; pasos para diseñar una leva.",
+        "10/02/15: largo de correa; módulo; vibraciones de perturbación y naturales. 24/02/15: biestables; evolvente; leva desmodrómica. 26/05/15: ley fundamental de levas; resonancia masa-resorte; función del diferencial."
+      ]
+    }
+  ]
+}
