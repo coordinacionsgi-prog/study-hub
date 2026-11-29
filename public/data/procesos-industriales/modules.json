@@ -46,5 +46,17 @@
     "title": "V/F y preguntas que se toman",
     "unidad": "Final",
     "description": "Verdadero o falso de los tests de clase con su justificación y las preguntas de desarrollo que se repiten."
+  },
+  {
+    "id": "finales-resueltos",
+    "title": "Finales resueltos (dic 2020)",
+    "unidad": "Final",
+    "description": "Finales del 09/12 y 15/12/2020 resueltos paso a paso: baricentro de líneas, fresado de canaletas, trefilado y agujereado."
+  },
+  {
+    "id": "parciales-resueltos",
+    "title": "2dos parciales resueltos (práctica)",
+    "unidad": "Final",
+    "description": "Los 2dos parciales virtuales de 2020 y parciales anteriores: fresado, torno, cepillado, agujereado, potencia, galvanizado, dado y plato divisor."
   }
 ]

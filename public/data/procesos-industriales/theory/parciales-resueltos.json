@@ -1,0 +1,207 @@
+{
+  "thesis": "Los 2dos parciales virtuales de 2020 y los parciales anteriores usan los mismos cálculos que el punto 1 del final: tiempos netos de mecanizado (fresado, torno, cepillado, agujereado), potencia de corte, galvanizado, extrusión y plásticos. Sirven como banco de práctica con la resolución explicada.",
+  "examTip": "Leé qué pide: «tiempo neto» o «estricto de arranque de viruta» excluye carga y descarga; si el enunciado las da, sumalas solo cuando pide «tiempo total». Y ojo con los datos de más: en el de cepillado el largo de la mesa y la separación entre columnas no se usan.",
+  "concepts": [
+    "Va = m·c/a",
+    "Tm = Va/n",
+    "m = P/p",
+    "q = a·p",
+    "F = q·σ",
+    "N(CV) = F·v/4500",
+    "v = n·π·D",
+    "Separación broca-pieza",
+    "Plato divisor 40:1"
+  ],
+  "sections": [
+    {
+      "h": "11/11/2020 · Rectificado interior de un aro",
+      "p": "Torno vertical: rectificado del interior de un aro de Dex 1.200, Din 1.100 y alto 300 mm. Inserto de 9 mm de ancho y 2 mm de profundidad que baja a 0,4 mm/s. Dato de más: el aro gira a 20 RPM.",
+      "easy": "El inserto baja una sola vez mientras el aro gira: la carrera es el alto más el ancho del inserto (desde que toca hasta que se libera). El diámetro crece el doble de la profundidad.",
+      "steps": [
+        "Diámetro final = 1.100 + 2 × 2 = 1104 mm.",
+        "Tiempo = (300 + 9) / 0,4 = 772,5 s = 12,875 min."
+      ]
+    },
+    {
+      "h": "12/11/2020 · Canaleta sobre una pieza con orificios y brochado",
+      "p": "1) Canaleta de 28 × 5 mm a lo largo de 364 mm, en una pieza con tres orificios pasantes de 52 mm (los tramos son de 52), fresa frontal Φ 28 y avance 2 mm/s. 2) Brochado de dos piezas con brocha de 150 mm; la pieza 1 mide 150 mm; el tiempo de la pieza 1 es la mitad que el de la 2 y el avance en la 2 es 25 % mayor. ¿Cuánto mide la pieza 2?",
+      "easy": "Donde hay agujero no hay viruta: contás solo los tramos con material, cada uno con su radio de fresa. En el brochado la carrera es largo de pieza + largo de brocha.",
+      "steps": [
+        "1) Hay 4 tramos con material: 4 × (52 + 14) = 264 mm → 264 / 2 = 132 s = 2,2 min.",
+        "2) t₁ = (150 + 150)/Av₁ y t₂ = (l₂ + 150)/(1,25·Av₁). Con t₁ = t₂/2: 600 = (l₂ + 150)/1,25 → l₂ = 600 × 1,25 − 150 = 600 mm."
+      ]
+    },
+    {
+      "h": "18/11/2020 · Canaletas en un bloque y perfiles L desde un tubo",
+      "p": "1) Bloque de 150 × 150 × 40 con canaletas de 30 mm como en el final del 09/12, fresa Φ 30, avance 2 mm/s. 2) De un tubo cuadrado de 40 × 40 (exterior), 38 × 38 (interior) y 780 mm se sacan 20 perfiles L iguales. Cada corte consume 2 mm y cada borde se lima 0,3 mm salvo la arista de unión.",
+      "easy": "Mismo truco que el final: canaletas enteras con largo + R y las cruzadas por tramos. Para los perfiles, 20 = 4 L por sección × 5 tramos a lo largo.",
+      "steps": [
+        "a) Profundidad: 5 mm (del esquema). b) 150 = 5 × 30 → 2 canaletas por sentido = 4.",
+        "c) 2 × (150 + 15)/2 = 165 s + 6 tramos × (30 + 15)/2 = 135 s → 300 s = 5 min.",
+        "2) Cortando cada lado al medio salen 4 L. Ala exterior: (40 − 2)/2 − 0,3 = 18,7 mm; interior: (38 − 2)/2 − 0,3 = 17,7 mm.",
+        "Largo: (780 − 4 cortes × 2)/5 = 154,4 mm, menos 0,3 por cada extremo = 153,8 mm."
+      ]
+    },
+    {
+      "h": "19/11/2020 · Torno, láminas y tanque rotomoldeado",
+      "p": "1) Dos piezas (Φ 40 × 37 + Φ 20 × 23) desde una barra Φ 40 × 124: cilindrado a 500 RPM, p = 2 mm, a = 0,5 mm/v; tronzado a 200 RPM, 4 mm de ancho, a = 0,1 mm/v. 2) Láminas en cruz de 55 × 60 desde tiras de 120 × 330 con 4 mm de separación. 3) Peso de polímero para un tanque cilíndrico de Φ 62 cm, 113 cm de alto y 6 mm de pared, + 20 %; ρ = 0,9 kg/dm³.",
+      "easy": "En el torno conviene enfrentar las dos piezas por la parte angosta: cilindrás una sola vez los 50 mm del medio (23 + 4 + 23) y tronzás solo el Φ 20 que queda.",
+      "steps": [
+        "Cilindrado de Φ 40 a Φ 20: P = 10 mm → 5 pasadas × 50 mm / 0,5 = 500 vueltas → 1 min. Tronzado: radio 10 / 0,1 = 100 vueltas / 200 RPM = 0,5 min. Total 1,5 min.",
+        "2) Encastrando las cruces en dos filas: alto 55 × 2 + 4 = 114 < 120 y ancho 28 × 3 + 60 × 4 = 324 < 330 → 11 láminas por tira.",
+        "3) V pared = π·31²·113 − π·30,4²·111,8 = 16.554 cm³ → 14,90 kg → con 20 % más: 17,88 kg."
+      ]
+    },
+    {
+      "h": "25/11/2020 · Cuatro operaciones de torno y dado extrusor",
+      "p": "1) Desde Φ 100 × 200: agujereado Φ 18 (0,3 mm/s), perforado Φ 20 (0,4 mm/s), cilindrado a Φ 72 (p 2, 0,2 mm/v, 1.000 RPM) y frenteado (p 2, 0,1 mm/v, 1.000 RPM) para obtener la pieza de 196 mm con un agujero de 68. 2) Área del dado para un perfil cuadrado de 40 con radio de curvatura entrante de 35 mm en cada lado. π = 3,14.",
+      "easy": "Las brocas avanzan en mm/s, así que el tiempo es carrera/avance directo; en el torno se cuentan vueltas y se dividen por las RPM.",
+      "steps": [
+        "Agujereado: (68 + 4)/0,3 = 240 s = 4 min. Perforado: 72/0,4 = 180 s = 3 min.",
+        "Cilindrado: (100 − 72)/2 / 2 = 7 pasadas × 136 mm / 0,2 = 4.760 vueltas → 4,76 min.",
+        "Frenteado: 4 mm → 2 pasadas × (72 − 20)/2 / 0,1 = 520 vueltas → 0,52 min. Total 12,28 min.",
+        "2) Cada lado pierde un segmento circular de cuerda 40 y R 35: θ = 2·arcsen(20/35) = 69,70°, h = √(35² − 20²) = 28,72. Segmento = π·35²·θ/360 − 20·h = 170,3 mm².",
+        "Área = 1.600 − 4 × 170,3 ≈ 919 mm² (la resolución con ángulos en grados y minutos da 918,9)."
+      ]
+    },
+    {
+      "h": "26/11/2020 · Trayecto de fresado sobre un tubo",
+      "p": "Tubo de Φ 110 exterior y Φ 60 interior; canaleta en el centro de una base de 60 mm de ancho y 4 mm de profundidad, fresa frontal Φ 60. Trayecto estricto de arranque de viruta.",
+      "easy": "La fresa empieza a cortar antes de llegar al diámetro máximo: toca primero donde la cuerda de 60 cruza el círculo de Φ 110.",
+      "steps": [
+        "Distancia del centro a esa cuerda: √(55² − 30²) = 46,1 mm → la fresa entra 8,9 mm «después» del borde.",
+        "Trayecto = 110 + 30 (radio de salida) − 8,9 = 131,1 mm."
+      ]
+    },
+    {
+      "h": "Parcial · Cepillado de una barra",
+      "p": "Cepilladora de doble columna: pieza de 2 m × 60 mm × 62 mm a llevar a 60 mm de alto. Avance de la pieza 50 mm/s en ambos sentidos, 5 s de posicionamiento por pasada, herramienta a 1 m de la pieza antes y después, ancho de corte 5 mm y profundidad 2 mm. Datos de más: medidas de la mesa y separación entre columnas.",
+      "easy": "Es pasada por pasada: cuántas entran a lo ancho, cuánto recorre la mesa en cada una y el tiempo de posicionar la herramienta.",
+      "steps": [
+        "Pasadas: 60/5 = 12 a lo ancho y 2/2 = 1 en profundidad.",
+        "Por pasada: (1.000 + 2.000 + 1.000)/50 = 80 s + 5 s.",
+        "Total: 12 × 85 = 1.020 s = 17 min."
+      ]
+    },
+    {
+      "h": "Parcial · Fresado de un prisma trapezoidal",
+      "p": "Prisma de 30 × 90 abajo, 90 × 90 arriba y 100 de alto; hay que bajar 20 mm una franja de 30 mm en dos pasadas iguales con fresa Φ 30, avance 2 mm/s y 10 cm de separación antes y después.",
+      "easy": "En la segunda pasada la cara es más angosta porque el prisma se angosta hacia abajo: 30 mm por lado en 100 de alto, o sea 3 mm por lado cada 10 mm.",
+      "steps": [
+        "1ª pasada: vacío 2 × 100/2 = 100 s; corte (90 + 30)/2 = 60 s.",
+        "2ª pasada: corte (90 − 2·3 + 30)/2 = 57 s; vacío 100 s.",
+        "Total 317 s ≈ 5,28 min."
+      ]
+    },
+    {
+      "h": "Parcial · Galvanizado de 100 vigas tubulares",
+      "p": "Vigas de 300 × 500 exterior y 220 × 420 interior, 6 m de largo; ρFe 7,8 y ρZn 6,5 kg/dm³; cuba de 2 × 8 m con 80 cm de Zn; recubrimiento de 100 µm.",
+      "easy": "Orden lógico: limpiar (desengrase, decapado, enjuague), preparar (fundente, secado), galvanizar y enfriar. El Zn que se va en las vigas baja el nivel de la cuba.",
+      "steps": [
+        "a) Desengrase → Decapado → Enjuague → Fundente → Secado → Galvanizado → Enfriado.",
+        "b) Sección = 15 − 9,24 = 5,76 dm² → V = 345,6 dm³ → 2.695,68 kg por viga.",
+        "c) Superficie = (16 + 12,8) dm × 60 dm; × 0,001 dm = 1,728 dm³ → 11,232 kg por viga → 1.123,2 kg en total.",
+        "d) 172,8 dm³ / 1.600 dm² = 0,108 dm = 1,08 cm → nivel final 78,92 cm."
+      ]
+    },
+    {
+      "h": "Parcial · Giro y potencia en cada pasada de cilindrado",
+      "p": "Cilindrado de Φ 100 a Φ 88 en 3 pasadas de 2 mm, a = 0,2 mm/v, σ = 50 kg/mm², potencia máxima 2,2 CV. Giros disponibles: 400 a 1.800 RPM de 200 en 200. π = 3,14.",
+      "easy": "La fuerza de corte no cambia (misma sección de viruta); lo que cambia es la velocidad, que depende del diámetro. En cada pasada elegís el giro más alto que no pase de 2,2 CV.",
+      "steps": [
+        "q = 0,2 × 2 = 0,4 mm²; F = 0,4 × 50 = 20 kg.",
+        "1ª pasada (D = 0,1 m): a 1400 RPM, v = 439,6 m/min → N = 1,95 CV (a 1.600 daría 2,23, se pasa).",
+        "2ª pasada (D = 0,096 m): 1600 RPM → 2,14 CV.",
+        "3ª pasada (D = 0,092 m): 1600 RPM → 2,05 CV."
+      ]
+    },
+    {
+      "h": "Parcial · Agujereado en dos pasos con carga y descarga",
+      "p": "Pieza de 63 × 29 mm: broca Φ 8 (punta 2 mm, A = 20 mm) y luego Φ 12 (punta 3 mm, A = 18 mm) con 10 mm extra al final del perforado. 500 RPM, ac 0,1 mm/v, av y r 1 mm/v. Carga y descarga: broca 15 + 15 s (×2 brocas), pieza 15 + 15 s, utilaje 60 + 30 s.",
+      "easy": "En el perforado la punta de la Φ 12 entra 2 mm «gratis» por el agujero de 8 (3·8/12) y le queda 1 mm que corta.",
+      "steps": [
+        "Φ 8: vacío 20, corte 29 + 2 = 31 → 310 v, retroceso 51 → 381 vueltas.",
+        "Φ 12: vacío 18 + 2 = 20, corte 29 + 1 = 30 → 300 v, salida 10, retroceso 60 → 390 vueltas.",
+        "(381 + 390)/500 = 1,542 min + 180 s de cargas y descargas = 4,542 min."
+      ]
+    },
+    {
+      "h": "Parcial · Perforado con descarga de viruta",
+      "p": "Pieza Φ 60 × 40 con agujero de 6; perforar a 12 en 3 pasos de corte iguales; entre pasos la broca retrocede la mitad del avance; al final avanza 5 mm extra y vuelve a 15 mm de la pieza. Punta 4 mm, 400 RPM, ac 0,1, av y r 1 mm/v.",
+      "easy": "Repartís el corte total (40 + la punta que no entra, 2 mm) en tres pasos de 14 mm, y al volver a la posición inicial acordate de la altura de la punta (4 mm).",
+      "steps": [
+        "Paso 1: vacío 15 + 2 = 17; corte 14 → 140 v; retroceso 7 → 164 vueltas.",
+        "Paso 2: vacío 7; corte 140 v; retroceso 7 → 154 vueltas.",
+        "Paso 3: vacío 7 + 5 = 12; corte 140 v; retroceso 5 + 40 + 15 + 4 = 64 → 216 vueltas.",
+        "534 vueltas / 400 RPM = 1,335 min."
+      ]
+    },
+    {
+      "h": "TP 8 · Plato divisor 40:1",
+      "p": "Con un plato divisor 40:1 y discos de agujeros (1: 9 a 14; 2: 15 a 20; 3: 21, 23, 27, 29, 31, 33; 4: 37, 39, 41, 43, 47, 49; 5: 50 a 55), fabricar engranajes de 13, 16, 22, 25, 35, 49, 54 y 58 dientes.",
+      "easy": "40 vueltas de manivela = 1 vuelta de la pieza. Por diente: 40/Z vueltas. La parte entera son vueltas completas; la fracción se hace con un círculo de agujeros cuyo número sea múltiplo del denominador.",
+      "tables": [
+        {
+          "title": "Resultado",
+          "head": [
+            "Dientes",
+            "40/Z",
+            "Disco",
+            "Por diente"
+          ],
+          "rows": [
+            [
+              "13",
+              "3,077 = 3 + 1/13",
+              "Disco 1 (13 agujeros)",
+              "3 vueltas + 1 agujeros"
+            ],
+            [
+              "16",
+              "2,500 = 2 + 1/2",
+              "Disco 1 (10 agujeros)",
+              "2 vueltas + 5 agujeros"
+            ],
+            [
+              "22",
+              "1,818 = 1 + 9/11",
+              "Disco 1 (11 agujeros)",
+              "1 vueltas + 9 agujeros"
+            ],
+            [
+              "25",
+              "1,600 = 1 + 3/5",
+              "Disco 1 (10 agujeros)",
+              "1 vueltas + 6 agujeros"
+            ],
+            [
+              "35",
+              "1,143 = 1 + 1/7",
+              "Disco 1 (14 agujeros)",
+              "1 vueltas + 2 agujeros"
+            ],
+            [
+              "49",
+              "0,816 = 0 + 40/49",
+              "Disco 4 (49 agujeros)",
+              "0 vueltas + 40 agujeros"
+            ],
+            [
+              "54",
+              "0,741 = 0 + 20/27",
+              "Disco 3 (27 agujeros)",
+              "0 vueltas + 20 agujeros"
+            ],
+            [
+              "58",
+              "0,690 = 0 + 20/29",
+              "Disco 3 (29 agujeros)",
+              "0 vueltas + 20 agujeros"
+            ]
+          ],
+          "strong": []
+        }
+      ]
+    }
+  ]
+}

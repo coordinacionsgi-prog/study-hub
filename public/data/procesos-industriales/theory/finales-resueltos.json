@@ -1,0 +1,161 @@
+{
+  "thesis": "El final práctico de Procesos tiene un punto 1 de cálculo (vale 18 de 48 puntos) y tres puntos de desarrollo. El punto 1 sale casi siempre de cuatro familias: baricentro de líneas (para chapa), tiempos de mecanizado (fresado, torno, agujereado), trefilado/laminación con volumen constante y galvanizado. Acá están los finales de diciembre de 2020 resueltos y explicados.",
+  "examTip": "La corrección es por tolerancia: OK si el valor está bien, OK(−) si te alejás hasta 3 %, Reg hasta 6 %. Usá π = 3,14 si lo pide el enunciado y no redondees en los pasos intermedios.",
+  "concepts": [
+    "Baricentro de líneas Σ(L·x)/ΣL",
+    "Zg = R·sen α / α",
+    "Arco: 2α·R",
+    "Tiempo estricto de arranque de viruta",
+    "Carrera = largo + radio de fresa",
+    "Volumen constante en trefilado",
+    "Espiras por capa",
+    "Puntas de broca y agujero previo"
+  ],
+  "sections": [
+    {
+      "h": "Final 09/12/2020 · Tema 1 · Baricentro de una lámina conformada",
+      "p": "Determinar analíticamente dx y dy (1 decimal) de la lámina formada por A(80; 60), B(100; 60), C(100; 0), D(−40; −60), E(−100; −60), F(−100; 0), G(−40; 60), H(20; 0), I(−60; 10), J(−70; −20), K(−60; −50). L1 a L5 son segmentos; L6 es un cuarto de circunferencia F-G con centro (−40; 0); L7 una semicircunferencia G-H-A con centro (20; 60); la abertura es el segmento I-K (L8) y el arco I-J-K (L9). π = 3,14. (En una versión del enunciado A figura como (8; 60): es un error de tipeo, el resto del ejercicio solo cierra con (80; 60).)",
+      "easy": "Es un promedio ponderado: cada línea «pesa» su largo y tira el baricentro hacia su propio centro. Los segmentos tienen el centro en el medio; los arcos, sobre la bisectriz a una distancia R·sen α / α del centro del arco.",
+      "steps": [
+        "Segmentos: largo con Pitágoras y centro en el punto medio. L3 = √(140² + 60²) = 152,32 mm.",
+        "L6 (cuarto de arco, α = 45°): L = 2π·60/4 = 94,2 mm; Zg = 60·sen 45° / (π/4) = 54,05 mm desde el centro, a 45° → x = −40 − 38,22 = -78,22, y = 38,22.",
+        "L7 (semicircunferencia): L = π·60 = 188,4 mm; Zg = 2R/π = 38,22 mm hacia abajo → y = 60 − 38,22 = 21,78.",
+        "L9: la cuerda I-K mide 60 y la flecha (de x = −60 a J en x = −70) mide 10 → R² = (R − 10)² + 30² → R = 50 mm, centro en (−20; −20). sen α = 30/50 → α = 36,87° = 0,6432 rad. Zg = 50·0,6/0,6432 = 46,64 → x = -66,64. L = 2·α·R = 64,32 mm.",
+        "ΣL = 759,23 mm; Σ(L·x) = -9.316,9; Σ(L·y) = -1.751,8.",
+        "dx = -9.316,9 / 759,23 = -12,3 mm; dy = -1.751,8 / 759,23 = -2,3 mm.",
+        "Ojo con la resolución que circula: llega a dx ≈ −12,3 (igual que acá) pero su suma de L·y está mal (da −8.938) y por eso le da dy = −11,8. Rehaciendo fila por fila, Σ(L·y) da lo de arriba."
+      ],
+      "tables": [
+        {
+          "title": "Tabla de líneas",
+          "head": [
+            "Línea",
+            "L (mm)",
+            "x (mm)",
+            "y (mm)",
+            "L·x",
+            "L·y"
+          ],
+          "rows": [
+            [
+              "L1 · A-B",
+              "20,00",
+              "90,00",
+              "60,00",
+              "1.800,0",
+              "1.200,0"
+            ],
+            [
+              "L2 · B-C",
+              "60,00",
+              "100,00",
+              "30,00",
+              "6.000,0",
+              "1.800,0"
+            ],
+            [
+              "L3 · C-D",
+              "152,32",
+              "30,00",
+              "-30,00",
+              "4.569,5",
+              "-4.569,5"
+            ],
+            [
+              "L4 · D-E",
+              "60,00",
+              "-70,00",
+              "-60,00",
+              "-4.200,0",
+              "-3.600,0"
+            ],
+            [
+              "L5 · E-F",
+              "60,00",
+              "-100,00",
+              "-30,00",
+              "-6.000,0",
+              "-1.800,0"
+            ],
+            [
+              "L6 · ¼ arco F-G",
+              "94,20",
+              "-78,22",
+              "38,22",
+              "-7.368,0",
+              "3.600,0"
+            ],
+            [
+              "L7 · semicírculo G-H-A",
+              "188,40",
+              "20,00",
+              "21,78",
+              "3.768,0",
+              "4.104,0"
+            ],
+            [
+              "L8 · I-K",
+              "60,00",
+              "-60,00",
+              "-20,00",
+              "-3.600,0",
+              "-1.200,0"
+            ],
+            [
+              "L9 · arco I-J-K",
+              "64,32",
+              "-66,64",
+              "-20,00",
+              "-4.286,3",
+              "-1.286,3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Final 15/12/2020 · Tema 2 · Mismo baricentro con un orificio",
+      "p": "La misma lámina del 09/12, ahora con un orificio circular L10 de Φ 20 mm con centro en (−40; −30).",
+      "easy": "Un agujero en una lámina de líneas es una línea más: su contorno suma largo (π·D) con el centro en el centro del círculo.",
+      "steps": [
+        "L10 = π·20 = 62,8 mm en (−40; −30).",
+        "ΣL = 822,03; Σ(L·x) = -11.828,9; Σ(L·y) = -3.635,8.",
+        "dx = -14,4 mm; dy = -4,4 mm."
+      ]
+    },
+    {
+      "h": "Final 09/12/2020 · Tema 2 · Tiempo de fresado de canaletas",
+      "p": "Semielaborado de 200 × 200 × 60 mm. Hay que fresar canaletas de 40 mm de ancho y 5 mm de profundidad (quedan 9 tacos de 40 × 40): dos en un sentido y dos en el otro. Fresadora vertical, avance de mesa 2 mm/s, fresa frontal Φ 40, una pasada por canaleta. Calcular el tiempo en minutos solo de arranque de viruta.",
+      "easy": "Para el tiempo «estricto» solo cuenta cuando la fresa está comiendo material: arranca a cortar cuando el borde toca la pieza y termina cuando el centro llega al otro borde. Por eso a la carrera se le suma el RADIO, no el diámetro.",
+      "steps": [
+        "Primeras dos canaletas (de lado a lado): carrera = 200 + 20 = 220 mm → 220 / 2 = 110 s cada una → 220 s.",
+        "Las dos canaletas cruzadas ya no son continuas: las primeras dejaron 3 tramos de 40 mm por canaleta → 6 tramos de (40 + 20) / 2 = 30 s → 180 s.",
+        "Total: 400 s = 6,67 min."
+      ]
+    },
+    {
+      "h": "Final 15/12/2020 · Tema 1 · Trefilado y carretes",
+      "p": "Un alambre de Φ 6 mm se trefila a Φ 4 mm con 4 dados en secuencia. Peso total 280 kg, densidad 9,5 kg/dm³. Se enrolla en carretes de Φ externo 300 mm y ancho interno 364 mm; cada carrete lleva 4 capas y el último lleva lo que sobra. ¿Cuántos metros van al último carrete? π = 3,14.",
+      "easy": "En el trefilado el volumen no cambia: si el alambre se afina, se alarga. Después contás cuántas vueltas entran por capa y cuánto mide cada capa (cada capa nueva está un diámetro de alambre más afuera).",
+      "steps": [
+        "Volumen: 280 / 9,5 = 29,47 dm³. Largo inicial: V / (π·0,003²) = 1.042,9 m; largo final: V / (π·0,002²) = 2.346,6 m.",
+        "Cada dado saca (6 − 4)/4 = 0,5 mm de diámetro.",
+        "Vueltas por capa: 364 / 4 − 1 = 90.",
+        "Capa k (k = 0…3): 2π·90·(0,15 + 0,002 + k·0,004) → 85,91 + 88,17 + 90,43 + 92,69 = 357,21 m por carrete.",
+        "2.346,6 / 357,21 = 6,57 → 6 carretes llenos y el último lleva 2.346,6 − 6 × 357,21 ≈ 203,4 m.",
+        "La resolución que circula da 203,6 m porque redondea el volumen a 29,47 dm³ y el cociente a 6,57; la diferencia entra en la tolerancia OK(−)."
+      ]
+    },
+    {
+      "h": "Ejercicio de agujereado «tomado en examen final»",
+      "p": "Perforar a Φ 24 una pieza de 100 × 100 × 70 mm que tiene un agujero pasante de Φ 12. Primero broca Φ 18 (punta 6 mm, 500 RPM, separación 30 mm), después broca Φ 24 (punta 8 mm, 300 RPM, separación 20 mm). Avance en corte 0,1 mm/v; en vacío y retroceso 1 mm/v. Ambas brocas pasan 10 mm de la base inferior para no dejar rebaba.",
+      "easy": "La punta de la broca entra «gratis» por el agujero que ya existe: la parte de la punta más angosta que ese agujero no corta. Se suma a la carrera en vacío, y lo que queda de punta se suma a la de corte.",
+      "steps": [
+        "Φ 18 sobre agujero de 12: punta que entra sin cortar b = 6·12/18 = 4 mm; la que corta a = 2 mm. Vacío de entrada 30 + 4 = 34 mm; corte 70 + 2 = 72 mm; salida 10 mm; retroceso 116 mm.",
+        "Vueltas Φ 18: 72/0,1 + (34 + 10)/1 + 116/1 = 880 → 880/500 = 1,76 min.",
+        "Φ 24 sobre agujero de 18: b = 8·18/24 = 6 mm, a = 2. Vacío 20 + 6 = 26; corte 72; salida 10; retroceso 108. Vueltas = 720 + 36 + 108 = 864 → 2,88 min.",
+        "Total: 4,64 min por pieza."
+      ]
+    }
+  ]
+}
