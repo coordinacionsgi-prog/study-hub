@@ -1,0 +1,38 @@
+{
+  "thesis": "Soldar es unir en forma permanente dos o más piezas metálicas con calor, presión o ambos, con o sin material de aporte. Es más barato y liviano que remachar o abulonar, pero exige soldadores calificados, mucha energía y control de defectos internos.",
+  "examTip": "Polaridad en arco con CC: directa = electrodo negativo (más penetración, cordón angosto); inversa = electrodo positivo (más calor en el electrodo, cordón ancho, rompe la capa de óxido del aluminio). TIG con gas inerte; MIG inerte; MAG activo (CO₂).",
+  "concepts": [
+    "Uniones: a tope, esquina, solape, borde, T",
+    "Surcos",
+    "Zona de fusión y ZAC",
+    "SMAW",
+    "TIG",
+    "MIG y MAG",
+    "Polaridad directa e inversa",
+    "Resistencia: punto, costura, proyección, tope, alta frecuencia",
+    "Oxiacetilénica",
+    "Llama neutra, carburante, oxidante"
+  ],
+  "sections": [
+    {
+      "h": "Generalidades",
+      "p": "Ventajas: unión permanente, a veces más fuerte que el material base, más económica que el ensamble y posible fuera de planta. Desventajas: mano de obra cara, alto consumo de energía, no se desarma sin cortar y puede tener defectos internos (ensayos no destructivos o metalográficos). Uniones: a tope, en esquina, sobrepuesta, de bordes y en T. Surcos (bisel, V, U, J) preparan los bordes para el aporte; en el surco cuadrado no hay preparación y el aporte no penetra entre las piezas. Zonas: de fusión, interfase y zona afectada por el calor (ZAC), que no se funde pero cambia sus propiedades.",
+      "easy": "La ZAC es el lugar crítico: no se fundió pero ya no es el mismo material."
+    },
+    {
+      "h": "Arco eléctrico",
+      "p": "Corriente alta (50 a 900 A) y tensión baja (25 a 65 V) desde un transformador (con rectificador para CC). Electrodo revestido (SMAW): el revestimiento genera gas protector y escoria; portátil y versátil, pero manual y con limpieza de escoria. TIG (GTAW): electrodo de tungsteno no consumible con gas inerte (argón, helio); el aporte, si hace falta, se agrega con una varilla; soldaduras muy limpias y precisas pero lentas; no siempre hay aporte. MIG/MAG (GMAW): alambre consumible alimentado en forma continua con gas inerte (MIG) o activo como el CO₂ (MAG); semiautomático y productivo.",
+      "easy": "Revestido: el electrodo trae su protección; TIG: electrodo que no se gasta; MIG/MAG: alambre continuo con gas."
+    },
+    {
+      "h": "Resistencia",
+      "p": "Ley de Joule (E = I²·R·t): corrientes muy altas (10.000 a 30.000 A) y tensiones de 1 a 2 V; el calor se concentra en el contacto entre piezas; no hay material de aporte. De punto (carrocerías, robots), por costura o engargolada (electrodos rueda, uniones herméticas como tanques), por proyección (salientes de una pieza: parrillas y canastos), a tope o por chisporroteo (rieles: se calientan los extremos y se aplica presión) y de alta frecuencia (costura longitudinal de tubos chicos por inducción). Se ajustan los parámetros con probetas antes de producir.",
+      "easy": "Se calienta solo donde las piezas se tocan y se aprieta: sin aporte."
+    },
+    {
+      "h": "Oxigás (autógena)",
+      "p": "Un soplete mezcla oxígeno con un gas combustible (acetileno, propano) y la llama funde los bordes y una varilla de aporte. Llamas: neutra (proporciones iguales, la más usada), carburante (exceso de combustible: aluminio, magnesio) y oxidante (exceso de oxígeno: corte). Seguridad: mangueras largas, encendido abriendo primero el oxígeno y luego el acetileno en el soplete, y apagado en orden inverso, purgando las mangueras. En la soldadura por gas a presión no hay aporte: se calientan los extremos y se aprietan.",
+      "easy": "Más acetileno, carburante; más oxígeno, oxidante."
+    }
+  ]
+}

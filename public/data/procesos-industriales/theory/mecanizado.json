@@ -1,0 +1,155 @@
+{
+  "thesis": "El mecanizado quita el material sobrante con una herramienta de corte para llegar a la forma y la terminación finales; suele venir después de la fundición o el forjado. El tiempo de cada operación es el recorrido total de la herramienta dividido por el avance por vuelta y por las rpm.",
+  "examTip": "Para el tiempo: pasadas = profundidad total / profundidad por pasada; recorrido = carrera × pasadas (en frenteado la carrera es el radio; en agujereado se suma la punta de la broca); vueltas = recorrido / avance; minutos = vueltas / rpm.",
+  "concepts": [
+    "Dureza, tenacidad, resistencia en caliente y al desgaste",
+    "Velocidad, avance, profundidad",
+    "Torno: careado, cilindrado, cónico, roscado",
+    "Sujeción: plato, mandril, boquilla, perro",
+    "Fresado periférico y frontal",
+    "Ascendente y descendente",
+    "Agujereadora radial y vertical",
+    "Aserrado",
+    "Macho, terraja, laminación de roscas",
+    "Esmerilado",
+    "Utillajes"
+  ],
+  "sections": [
+    {
+      "h": "Herramientas y torno",
+      "p": "Propiedades de la herramienta: dureza, tenacidad, resistencia en caliente y al desgaste; materiales: acero al carbono, acero rápido, aleaciones de cobalto, carburo cementado y recubierto, cerámicos, diamante sintético y nitruro de boro. Condiciones de corte: velocidad, avance y profundidad. Torneado: herramienta de punta sencilla sobre una pieza que gira; en el cilindrado avanza paralela al eje. Operaciones: careado o frenteado, cilindrado, cónico, de contornos, roscado, agujereado. Sujeción: entre puntos con perro de arrastre (piezas largas), mandril o plato de 3 o 4 mordazas, plato para piezas irregulares y boquilla.",
+      "easy": "En el torno gira la pieza y la herramienta avanza."
+    },
+    {
+      "h": "Fresado, agujereado, aserrado, roscado y esmerilado",
+      "p": "Fresadora horizontal (fresado periférico) y vertical (frontal, de contornos). Fresado ascendente: los dientes cortan en contra del avance; descendente: a favor. En el fresado frontal convencional la fresa gira y la mesa con la pieza es la que avanza. Agujereadora radial (brazo que permite llegar a piezas grandes) y vertical o de banco. Aserrado con sierra alternativa, de cinta o circular. Roscado interior con macho y portamacho (la broca previa es menor que el macho) y exterior con terraja (cojinete o peines), en torno o por laminación. Esmerilado: muela abrasiva a alta velocidad; los granos gastados se desprenden y aparecen nuevos (la muela no «pierde el filo»).",
+      "easy": "Fresa: herramienta que gira con varios filos; torno: pieza que gira con un filo."
+    },
+    {
+      "h": "Ejercicio de clase 6 · Tiempo en torno paralelo (400 rpm)",
+      "p": "Barra de ø 100 × 240 mm; frenteado a 236 mm; cilindrado a ø 80 en 200 mm y a ø 60 en 40 mm; conicidad entre ambos y agujero de ø 18 en 60 mm. Profundidades de 2 mm (3 en conicidad).",
+      "easy": "Para cada operación: recorrido / (avance × rpm).",
+      "tables": [
+        {
+          "title": "Tiempos por operación",
+          "head": [
+            "Operación",
+            "Recorrido (mm)",
+            "Avance (mm/v)",
+            "Vueltas",
+            "Tiempo (min)"
+          ],
+          "rows": [
+            [
+              "Frenteado 240 → 236 (2 pasadas de 50 mm)",
+              "100",
+              "0,25",
+              "400",
+              "1,00"
+            ],
+            [
+              "Cilindrado ø100 → ø80 (5 pasadas de 200 mm)",
+              "1.000",
+              "0,40",
+              "2.500",
+              "6,25"
+            ],
+            [
+              "Cilindrado ø80 → ø60 (5 pasadas de 40 mm)",
+              "200",
+              "0,40",
+              "500",
+              "1,25"
+            ],
+            [
+              "Conicidad (30 mm en diagonal)",
+              "30",
+              "0,25",
+              "120",
+              "0,30"
+            ],
+            [
+              "Agujereado ø18 (60 + 6 de punta)",
+              "66",
+              "0,30",
+              "220",
+              "0,55"
+            ],
+            [
+              "Total",
+              "",
+              "",
+              "",
+              "9,35"
+            ]
+          ],
+          "strong": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejercicio de clase 8 · Torno, fresadora y agujereadora",
+      "p": "Barra de ø 120 × 248 mm. Torno a 500 rpm: frenteado a 240 mm (4 mm por pasada) y cilindrado a ø 100 en 180 mm (2 mm por pasada). Fresadora vertical con fresa frontal de ø 60, avance 0,6 mm/s, una pasada de 10 mm en 60 mm de largo. Agujereadora radial a 250 rpm: agujero de ø 20 (38 mm + 7 de punta) y perforado de 42 mm.",
+      "easy": "En la fresa se suma la aproximación (el radio de la fresa) al largo.",
+      "tables": [
+        {
+          "title": "Tiempos por operación",
+          "head": [
+            "Operación",
+            "Recorrido (mm)",
+            "Avance",
+            "Tiempo (min)"
+          ],
+          "rows": [
+            [
+              "Torno · frenteado 248 → 240 (2 pasadas de 60 mm)",
+              "120",
+              "0,25 mm/v",
+              "0,96"
+            ],
+            [
+              "Torno · cilindrado ø120 → ø100 (5 pasadas de 180 mm)",
+              "900",
+              "0,45 mm/v",
+              "4,00"
+            ],
+            [
+              "Fresadora · fresado frontal (60 + 30 de aproximación)",
+              "90",
+              "0,6 mm/s",
+              "2,50"
+            ],
+            [
+              "Agujereadora · agujereado ø20 (38 + 7 de punta)",
+              "45",
+              "0,18 mm/v",
+              "1,000"
+            ],
+            [
+              "Agujereadora · perforado (42 mm)",
+              "42",
+              "0,25 mm/v",
+              "0,672"
+            ],
+            [
+              "Total",
+              "",
+              "",
+              "9,13"
+            ]
+          ],
+          "strong": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Utillajes y tolerancias",
+      "p": "Utillaje: dispositivo que posiciona y sujeta la pieza (y a veces guía la herramienta) para repetir operaciones con precisión y rapidez. Plantillas y bujes guía orientan brocas (herramientas de varios filos, no de punta sencilla); los dispositivos de fijación usan topes, apoyos y elementos de apriete. Si el material no permite broca de centrado ni casquillo guía, se diseña un dispositivo que fije la pieza y referencie la posición del agujero respecto de la máquina. Tolerancias: rango admisible de cada cota; se verifican con calibres y galgas.",
+      "easy": "El utillaje hace que todas las piezas queden iguales sin medir cada una."
+    }
+  ]
+}

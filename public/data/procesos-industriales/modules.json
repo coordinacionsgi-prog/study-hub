@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fundicion",
+    "title": "Manufactura, materiales y fundición",
+    "unidad": "1er cuatrimestre",
+    "description": "Entradas y salidas, desechos y desperdicios, industrias, materiales, alto horno y acería, tipos de fundición, moldeo en arena (mazarota, noyos, caja falsa), moldeos especiales, Chorinov y fundición centrífuga con ejemplos."
+  },
+  {
+    "id": "conformacion",
+    "title": "Conformación: laminación, forjado, extrusión y trefilado",
+    "unidad": "1er cuatrimestre",
+    "description": "Laminación en frío y en caliente, dúo, trío y cuarteto, draft máximo, Mannesmann, roscas laminadas, forjado (dados, martinete y prensa, recalcado, acuñado), extrusión y trefilado."
+  },
+  {
+    "id": "laminas",
+    "title": "Conformación de láminas y baricentro",
+    "unidad": "1er cuatrimestre",
+    "description": "Corte, estampado, punzonado y perforado, engrafado, doblado, cilindrado, bordoneado, perfilado, repujado, embutido y tubo con costura, con el baricentro de líneas pesadas resuelto."
+  },
+  {
+    "id": "soldadura",
+    "title": "Soldadura",
+    "unidad": "1er cuatrimestre",
+    "description": "Uniones y surcos, zona afectada por el calor, arco (electrodo revestido, TIG, MIG/MAG, polaridades), resistencia (punto, costura, proyección, a tope, alta frecuencia) y oxigás."
+  },
+  {
+    "id": "superficies",
+    "title": "Tratamientos superficiales",
+    "unidad": "2do cuatrimestre",
+    "description": "Desengrasado y decapado, pinturas, galvanizado, electrodeposición, cromado y anodizado, con el ejercicio de galvanizado de vigas resuelto."
+  },
+  {
+    "id": "mecanizado",
+    "title": "Mecanizado y utillajes",
+    "unidad": "2do cuatrimestre",
+    "description": "Herramientas y condiciones de corte, torno, fresado, agujereado, aserrado, roscado y esmerilado, cálculo de tiempos con los ejercicios de clase resueltos, y utillajes."
+  },
+  {
+    "id": "plasticos",
+    "title": "Procesos de plásticos",
+    "unidad": "2do cuatrimestre",
+    "description": "Extrusión (tornillo, placa rompedora, hinchamiento), inyección, soplado, rotomoldeo, transferencia y termoformado, con el dado extrusor resuelto."
+  },
+  {
+    "id": "final",
+    "title": "V/F y preguntas que se toman",
+    "unidad": "Final",
+    "description": "Verdadero o falso de los tests de clase con su justificación y las preguntas de desarrollo que se repiten."
+  }
+]

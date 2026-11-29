@@ -1,0 +1,66 @@
+{
+  "thesis": "Un proceso de manufactura transforma materia prima en un producto con más valor usando máquinas, herramientas, energía y trabajo. La fundición es el proceso más antiguo: se funde el metal y se lo vierte en un molde con la forma de la pieza; el moldeo en arena es el más versátil, y la mazarota se encarga de que el rechupe no quede en la pieza.",
+  "examTip": "La mazarota tiene que solidificar DESPUÉS que la pieza: con Chorinov, su relación volumen/área debe ser mayor que la de la pieza, aunque tenga menos volumen.",
+  "concepts": [
+    "Desechos y desperdicios",
+    "Valor agregado",
+    "Alto horno",
+    "Convertidor, eléctrico, inducción",
+    "Colada continua",
+    "Fundición gris, nodular, blanca, maleable",
+    "Cubilote",
+    "Mazarota y rechupe",
+    "Arena verde, seca, capa seca",
+    "Modelo: contracción y sobreespesor",
+    "Noyos y sujetadores",
+    "Caja falsa",
+    "Cáscara, vacío, espuma perdida, cera perdida",
+    "Chorinov",
+    "Centrífuga"
+  ],
+  "sections": [
+    {
+      "h": "Manufactura, industrias y materiales",
+      "p": "Entradas: materia prima, máquinas, herramientas, energía y trabajo. Salidas: material procesado, desechos (no reutilizables) y desperdicios (subproductos que se pueden reprocesar). Todo agregado de valor (diseño, envase, transporte) crea riqueza: vender aceite en vez de soja. Industrias primarias (extractivas), secundarias (de transformación) y terciarias (servicios). Materiales: metales ferrosos y no ferrosos, cerámicos (ladrillos, vidrio, alúmina, carburos) y polímeros (termoplásticos, termofijos, elastómeros). Operaciones: formado (fundición, moldeo, sinterizado por debajo del punto de fusión, deformación), remoción (mecanizado), tratamientos térmicos, tratamientos superficiales y ensamble.",
+      "easy": "Lo que sobra y se puede reaprovechar es desperdicio; lo que no, desecho."
+    },
+    {
+      "h": "Hierro y acero",
+      "p": "Alto horno (marcha continua, sin parar hasta el mantenimiento): se cargan mineral de hierro, coque (combustible) y piedra caliza (fundente); por las toberas se inyecta aire caliente; sale arrabio y flota la escoria; los gases se recuperan. Acero: al arrabio se le quitan impurezas y carbono y se agregan aleantes, en convertidor (arrabio, chatarra y cal con oxígeno, el más usado), horno eléctrico (electrodos, mayor control y calidad) o de inducción (aceros especiales). Colada continua: del horno a un molde donde el acero solidifica y se corta en planchones o tochos para laminar.",
+      "easy": "El alto horno hace arrabio; el convertidor o el eléctrico lo convierten en acero."
+    },
+    {
+      "h": "Fundiciones y cubilote",
+      "p": "Gris (≈ 70 %, frágil, amortigua vibraciones: bases de máquinas), nodular o dúctil (grafito en nódulos por tratamiento químico), blanca (dura y frágil, enfriamiento brusco), maleable (de la blanca con tratamiento térmico) y aleada (Ni, Cr, Mo…). El cubilote es un horno chico de planta que funde chatarra con coque y caliza, de marcha continua, con las toberas en la parte inferior. Ventajas frente al acero: más baratas y simples, funden a menor temperatura, se mecanizan fácil, admiten formas complejas, absorben vibraciones y se contraen menos.",
+      "easy": "La fundición es más barata y fácil de colar; el acero, más resistente y dúctil."
+    },
+    {
+      "h": "Moldeo en arena",
+      "p": "Molde abierto (simple, con rechupe y mucho mecanizado) o cerrado (dos o más cajas). Componentes: cajas con pernos, arena, copa de vaciado, conductos, salida de gases y mazarota (depósito que solidifica último y se lleva el rechupe). Arenas: verde (arena + arcilla + agua, la más barata), seca (aglomerante sintético horneado a 150–300 °C, mejor terminación) y capa seca (intermedia, se endurece la superficie). Modelo: debe compensar la contracción del metal y sumar sobreespesor para mecanizar (por ejemplo 3 mm + 1 % de cada cota); por eso una pieza fundida no sirve como modelo. Noyos o corazones (arena compactada) para huecos, con sujetadores inferiores (peso) y superiores (empuje de Arquímedes del metal). Caja falsa: se usa cuando el modelo no se puede compactar bien en la primera caja; con medios modelos no hace falta. Ventajas: formas complejas, cualquier metal y tamaño. Desventajas: rugosidad, riesgo para el operario e impacto ambiental. Hay que poner peso sobre la caja superior por la presión del metal.",
+      "easy": "El modelo es la pieza «agrandada»; el molde es su negativo en arena."
+    },
+    {
+      "h": "Moldeos especiales",
+      "p": "Cáscara (shell): arena con resina termoestable sobre un modelo caliente forma una cáscara dura; excelente terminación y precisión. Al vacío: hojas plásticas y succión compactan la arena perfectamente; el modelo y la caja necesitan conductos para el vacío. Espuma perdida: modelo de telgopor recubierto que no se retira; se evapora con el metal (genera humo). Cera perdida (microfusión): modelo de cera recubierto de refractario; el molde se hornea a alta temperatura (del orden de 1.000 °C o más) para no quebrarse al colar; ideal para piezas complejas y precisas.",
+      "easy": "En los especiales ganás precisión y terminación pagando más."
+    },
+    {
+      "h": "Tiempo de solidificación (Chorinov) · ejemplo propio",
+      "p": "t = Cm · (V / A)², con Cm la constante del molde y A toda el área de contacto. La mazarota debe tener t mayor que la pieza. Pieza: placa de 200 × 100 × 20 mm con Cm = 2 s/mm².",
+      "easy": "Con la pieza sacás el tiempo; la mazarota tiene que tardar más, o sea tener mayor V/A.",
+      "steps": [
+        "V = 400.000 mm³; A = 2 × (200·100 + 200·20 + 100·20) = 52.000 mm² → V/A = 7,69 mm → t = 2 × 7,69² = 118 s.",
+        "Mazarota cilíndrica con D = H: V/A = (πD³/4) / (1,5πD²) = D/6 → D/6 > 7,69 → D > 46,2 mm.",
+        "Adoptando D = H = 50 mm: t = 2 × (50/6)² = 139 s > 118 s, aunque su volumen (98.175 mm³) es mucho menor que el de la pieza."
+      ]
+    },
+    {
+      "h": "Fundición centrífuga · ejemplo propio",
+      "p": "El metal se vierte en un molde que gira y forma piezas tubulares. Horizontal: N = 42,3 · √(GF / D), con N en rpm, D el diámetro interior del molde en metros y GF el factor gravitatorio entre 60 y 80 (menos de 60, el metal «llueve»; más de 80, presiona de más y genera defectos). Vertical: la pared queda más gruesa abajo; N = 42,3 · √(L / (Rsup² − Rinf²)).",
+      "easy": "Gira lo justo para que el metal se pegue a la pared sin caerse.",
+      "steps": [
+        "Molde de 300 mm con GF = 70: N = 42,3 × √(70 / 0,3) ≈ 646 rpm."
+      ]
+    }
+  ]
+}

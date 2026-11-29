@@ -1,0 +1,38 @@
+{
+  "thesis": "Los plásticos se procesan calentándolos hasta un estado plástico y dándoles forma en un molde o a través de un dado: termoplásticos por extrusión, inyección, soplado, rotomoldeo y termoformado; termofijos por transferencia o compresión.",
+  "examTip": "En la extrusión el plástico «se hincha» al salir del dado (en todo su contorno, también en el interior de un tubo), por eso el dado se diseña con una forma distinta a la del perfil final: ese es el ejercicio del dado.",
+  "concepts": [
+    "Tornillo extrusor: alimentación, compresión, dosificación",
+    "Malla y placa rompedora",
+    "Hinchamiento",
+    "Inyección: unidad de inyección y de cierre",
+    "Rebaba en la línea de partición",
+    "Inyección con reacción",
+    "Soplado y preformas",
+    "Rotomoldeo",
+    "Transferencia",
+    "Termoformado al vacío, a presión y mecánico"
+  ],
+  "sections": [
+    {
+      "h": "Extrusión e inyección",
+      "p": "Extrusora: tolva, cilindro calefaccionado y tornillo con zonas de alimentación, compresión y dosificación; al final, la malla y la placa rompedora filtran contaminantes y ordenan el flujo antes del dado. El perfil se hincha a la salida en todo su contorno. Inyección: el polímero se calienta y se inyecta a alta presión en la cavidad del molde, donde solidifica; puede haber varias cavidades. Componentes: unidad de inyección y unidad de cierre o sujeción del molde. La rebaba aparece en la junta de partición del molde. Inyección con reacción (RIM): se mezclan dos componentes que reaccionan en el molde, en proporciones que dependen de la formulación.",
+      "easy": "La extrusora es una picadora caliente que empuja el plástico por un agujero con forma."
+    },
+    {
+      "h": "Soplado, rotomoldeo, transferencia y termoformado",
+      "p": "Soplado: se extruye o inyecta una preforma que después se infla dentro de un molde (las preformas se pueden almacenar y soplar luego: envases PET). Rotomoldeo: polvo o líquido en un molde que gira en dos ejes mientras se calienta; piezas huecas sin costura (polietileno de alta densidad; tanques). Transferencia: un termofijo precalentado se fuerza desde una cámara a la cavidad caliente. Termoformado: una lámina caliente se adapta a un molde por vacío (molde negativo), por presión (desde arriba) o mecánicamente (molde macho y hembra): bañeras, interiores de heladeras. Presión insuficiente da pliegues; excesiva, rotura.",
+      "easy": "Soplar para botellas, girar para tanques, termoformar para bandejas."
+    },
+    {
+      "h": "Ejercicio de clase 5 · Abertura del dado extrusor",
+      "p": "Se quiere un perfil macizo de 50 × 80 mm. Por el hinchamiento, cada lado del dado lleva un segmento circular entrante: flecha de 10 mm en los lados de 50 y de 16 mm en los de 80. ¿Qué área tiene la abertura?",
+      "easy": "Al rectángulo le restás los cuatro segmentos circulares que entran.",
+      "steps": [
+        "Lado de 80 (semicuerda 40, flecha 16): R² = 40² + (R − 16)² → R = 58 mm; semiángulo = arctg(40/42) = 43,6°; sector 2.559 mm² − triángulos 40 × 42 = 1.680 → segmento 879 mm².",
+        "Lado de 50 (semicuerda 25, flecha 10): R = 36,25 mm; semiángulo 43,6°; sector 1.000 − 656 → segmento 343 mm².",
+        "Área del dado = 50 × 80 − 2 × 879 − 2 × 343 ≈ 1.556 mm² (con π = 3,14 como pide la consigna; redondeando cada segmento, como en la resolución del grupo, da 1.558 mm²)."
+      ]
+    }
+  ]
+}

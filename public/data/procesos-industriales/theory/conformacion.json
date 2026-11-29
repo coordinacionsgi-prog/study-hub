@@ -1,0 +1,58 @@
+{
+  "thesis": "La conformación cambia la forma del metal por deformación plástica, sin quitar material: se trabaja en la zona elástico-plástica, por encima del punto de fluencia, y el volumen se conserva. En frío mejoran la resistencia, la terminación y las tolerancias; en caliente la máquina necesita menos potencia y se pueden trabajar piezas grandes.",
+  "examTip": "Draft máximo en una pasada = μ² · R. Si no alcanza: calentar el material (sube μ y baja la resistencia) o usar rodillos más grandes; si no, más pasadas.",
+  "concepts": [
+    "Frío y caliente",
+    "Conservación del volumen",
+    "Lupia, plancha, tocho",
+    "Dúo, trío, cuarteto",
+    "Draft máximo μ²R",
+    "Mannesmann",
+    "Rosca laminada",
+    "Dado abierto, impresor, cerrado",
+    "Abarrilamiento",
+    "Martinete y prensa",
+    "Recalcado y acuñado",
+    "Extrusión directa e indirecta",
+    "Trefilado"
+  ],
+  "sections": [
+    {
+      "h": "Laminación",
+      "p": "Dúo: dos rodillos que giran en sentido contrario; el material entra con espesor T0 y sale con Tf; el volumen se conserva, así que la velocidad de salida es mayor que la de entrada. Trío: el rodillo del medio gira en sentido contrario a los otros dos (que giran en el mismo sentido) y permite pasar en ida y vuelta. Cuarteto: rodillos de trabajo chicos apoyados en rodillos de respaldo. En serie: varios pares en línea. Semielaborados: lupia (sección cuadrada grande, para perfiles y rieles), plancha (ancha, para chapas y rollos) y tocho (sección chica, para barras). Otros: laminación de anillos y de roscas (en frío, sin cortar las fibras: más resistentes que con terraja o macho).",
+      "easy": "Achicás el espesor y el material se alarga y sale más rápido."
+    },
+    {
+      "h": "Draft máximo · ejemplo propio",
+      "p": "Draft = T0 − Tf; en una pasada, draft máx = μ² · R. Se quiere pasar una plancha de 25 a 18 mm con rodillos de R = 250 mm y μ = 0,12.",
+      "easy": "Si la reducción pedida supera el draft máximo, se necesitan más pasadas.",
+      "steps": [
+        "Draft máx = 0,12² × 250 = 3,6 mm < 7 mm pedidos → hacen falta 2 pasadas (por ejemplo 25 → 21,4 → 18).",
+        "Con ancho constante, la velocidad de salida es 1,39 veces la de entrada (25 / 18)."
+      ]
+    },
+    {
+      "h": "Tubos sin costura (Mannesmann)",
+      "p": "Un tocho cilíndrico macizo se calienta en un horno rotatorio; en el laminador perforador, dos rodillos bicónicos de ejes cruzados (≈ 7°) que giran en el mismo sentido abren una grieta central que guía una punta perforadora (mandril). Después, varios pares de rodillos reducen el espesor de pared (laminador continuo) y la calibración se hace con conjuntos de tres rodillos a 120°. Pérdida de material mínima.",
+      "easy": "Los rodillos bicónicos abren el tocho y el mandril hace el agujero."
+    },
+    {
+      "h": "Forjado",
+      "p": "Cambio de forma por golpes (martinete: más pérdida de material incandescente y más abarrilamiento) o por presión gradual (prensa). El yunque es la base de apoyo de la pieza y el bastidor es la estructura del martinete; el volumen se conserva. Dado abierto (requiere operaciones posteriores), dado impresor (deja rebaba que hay que cortar) y dado cerrado sin rebaba (el volumen del semielaborado debe ser exacto). Deformación ε = ln(h0/h); fluencia promedio Ȳf = K·εⁿ/(1 + n); fuerza F = Kf · Ȳf · A, con un factor de forma Kf que considera el rozamiento y la relación diámetro/altura (abarrilamiento). La presión sube a medida que baja la altura. Especiales: progresivo, recalcado (cabezas de tornillos), con rodillos, orbital y acuñado (por golpe, en frío, espesores chicos, como las monedas).",
+      "easy": "Golpe o presión; si el dado es cerrado, el volumen inicial tiene que ser justo."
+    },
+    {
+      "h": "Acuñado: altura del semielaborado · ejemplo propio",
+      "p": "Pieza final: disco de ø 40 mm y 5 mm de espesor con un saliente prismático de 10 × 10 × 3 mm. Se parte de un cilindro de ø 30 mm. ¿Qué altura debe tener?",
+      "easy": "El volumen no cambia: igualás el volumen inicial con el final.",
+      "steps": [
+        "V final = π·20²·5 + 10·10·3 = 6.583 mm³ = π·15²·h → h = 9,31 mm."
+      ]
+    },
+    {
+      "h": "Extrusión y trefilado",
+      "p": "Extrusión directa: un pistón empuja el tocho dentro de un contenedor y lo obliga a pasar por un dado; siempre queda un remanente; los perfiles huecos se logran con un mandril que atraviesa el dado. Indirecta: el dado va en el elemento de empuje y el material fluye hacia atrás. ε = ln(A0/Af); presión de extrusión según la fluencia, el ángulo del dado y L/D; fuerza = presión × área del tocho; potencia = fuerza × velocidad. Trefilado (en frío): se tira del alambre a través de trefilas sucesivas que reducen el diámetro; hay que afilar la punta, limpiar y a veces recocer; los tambores o cabrestantes entre trefilas compensan el alargamiento.",
+      "easy": "Extrudir es empujar por un agujero; trefilar es tirar a través de él."
+    }
+  ]
+}

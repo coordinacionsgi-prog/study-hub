@@ -1,0 +1,46 @@
+{
+  "thesis": "Los parciales y el final combinan tests de verdadero o falso por tema (los tests de clase), preguntas de desarrollo con esquemas (torno, fresadoras, agujereadoras, galvanoplastia, extrusora, inyectora) y ejercicios numéricos (Chorinov, laminación, acuñado, baricentro, tiempos de mecanizado, galvanizado, dado extrusor).",
+  "examTip": "En los esquemas pedidos («esquema con detalle de partes y funcionamiento») nombrá cada parte y explicá en una frase qué hace: suele valer más que un dibujo prolijo sin referencias.",
+  "concepts": [
+    "V/F por tema",
+    "Esquemas con partes",
+    "Ejercicios numéricos"
+  ],
+  "sections": [
+    {
+      "h": "V/F · Materiales y fundición",
+      "p": "La alúmina es un metal no ferroso: F (es un cerámico). La piedra caliza actúa como fundente: V. El alto horno y el cubilote no se pueden detener con material adentro: V. Las toberas del cubilote están en la zona inferior: V. Con medios modelos no hace falta caja falsa: V. Una pieza fundida puede usarse como modelo: F (no compensa contracción ni sobreespesor). En el moldeo al vacío el modelo y la caja necesitan conductos para el vacío: V. La mazarota debe solidificar antes que la pieza: F.",
+      "easy": "Repasá qué hace cada insumo y cada parte del molde."
+    },
+    {
+      "h": "V/F · Laminación y Mannesmann",
+      "p": "En un trío, los dos rodillos que no son el del medio giran en el mismo sentido: V (el del medio gira al revés). En un dúo la velocidad de salida es mayor que la de entrada: V (se conserva el volumen). El draft máximo es μ²R y vale para una pasada: V. El punto de fluencia está en la zona elástico-plástica: V. En el Mannesmann el perforado se hace con dos rodillos bicónicos y un mandril: V. Los rodillos bicónicos giran en el mismo sentido: V. El espesor se logra con tres rodillos a 120°: F (esos son de calibración; el espesor lo da el laminador continuo).",
+      "easy": "Volumen constante: si baja el espesor, sube la velocidad."
+    },
+    {
+      "h": "V/F · Forjado y láminas",
+      "p": "El forjado no conserva el volumen: F. El yunque fija la pieza: F (es la base de apoyo). La pieza se apoya en el bastidor: F (el bastidor es la estructura). El martinete genera chispas y desprendimiento de material incandescente: V. En el doblado la chapa sufre tracción y compresión: V. El bordoneado da robustez: V. El repujado se puede hacer sin utilaje: F. El embutido parte de una chapa rectangular: F (parte de un disco). El reembutido aumenta la profundidad: V. La lubricación en el embutido protege matriz y punzón: V. El engrafado une por multiplegado hermético: V.",
+      "easy": "Forja y chapa: volumen constante y siempre con su herramental."
+    },
+    {
+      "h": "V/F · Soldadura",
+      "p": "En el surco cuadrado el aporte no penetra entre las piezas: V. Con arco eléctrico siempre hay aporte: F (TIG puede no tenerlo). MIG/MAG con corriente continua necesita rectificador: V. En TIG con polaridad directa el electrodo va al positivo: F (va al negativo). En la soldadura por proyección no hay aporte: V. En MAG el gas protector es inerte: F (es activo, CO₂). La llama carburante tiene más oxígeno que acetileno: F (tiene exceso de acetileno). En la soldadura por gas a presión no hay aporte: V.",
+      "easy": "Directa = electrodo negativo; carburante = más combustible; MAG = gas activo."
+    },
+    {
+      "h": "V/F · Tratamientos superficiales",
+      "p": "El lubricante es una impureza orgánica: V. Sendzimir desengrasa por pirogenación: V. En la electrodeposición el espesor crece con la corriente: V. El barniz no tiene pigmento: V. El tambor se usa para piezas chicas: V. El decapado anódico deja la superficie lisa: F. El cromado necesita una capa previa de otro metal (níquel): V. En el anodizado el aluminio es el cátodo: F (es el ánodo). En la galvanoplastia la pieza es el cátodo y se necesita transformador más rectificador: V.",
+      "easy": "Galvanoplastia: pieza cátodo; anodizado: pieza ánodo."
+    },
+    {
+      "h": "V/F · Mecanizado y plásticos",
+      "p": "En el cilindrado la herramienta se mueve paralela al eje de la pieza: V. En la extrusión de un tubo de PVC el hinchamiento es solo exterior: F (es en todo el contorno). La malla y la placa rompedora retienen contaminantes: V. El esmerilado trabaja a mayor velocidad de corte que el fresado: V. En el fresado frontal convencional la fresa gira y además se desplaza: F (avanza la mesa con la pieza). Los bujes guía son para herramientas de punta sencilla: F (guían brocas). La rebaba de inyección depende de la junta de partición: V. La muela de esmeril pierde el filo con el uso: F (se autoafila). Las preformas se pueden almacenar y soplar después: V.",
+      "easy": "Si dudás, pensá qué se mueve: la pieza, la herramienta o la mesa."
+    },
+    {
+      "h": "Desarrollo · Preguntas que se repiten",
+      "p": "Esquema y funcionamiento del torno, de las fresadoras horizontal y vertical, de la agujereadora radial y del taladro vertical. Fresado ascendente y descendente. Métodos de sujeción en torno. Roscado manual interno y externo (herramental y pasos; la broca previa es menor que el macho). Elementos eléctricos de la galvanoplastia y requisitos de la instalación. Etapas del anodizado. Decapado mecánico (abrasivos, arenado, granallado). Pinturas: componentes, tipos y características. Esquema del tornillo extrusor, de la inyectora, del rotomoldeo, del termoformado y del moldeo por transferencia. Utillaje para agujerear una pieza sin broca de centrado ni casquillo guía.",
+      "easy": "Llevá cada máquina con 5 o 6 partes nombradas y una frase de cómo funciona."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "thesis": "La conformación de láminas trabaja chapa en frío, sin arranque de viruta y a bajo costo relativo: se corta, se dobla, se une por plegado y se embute para obtener piezas acopadas, perfiles y tubos. Para dimensionar los punzones se usa el baricentro de líneas pesadas, que dice dónde se aplica la fuerza resultante del corte.",
+  "examTip": "El embutido parte de un DISCO de chapa; si la profundidad no alcanza, se reembute. El repujado se hace en torno y necesita un utilaje (la horma) sobre la que se modela.",
+  "concepts": [
+    "Cizallado y rebaba",
+    "Punzonado vs perforado",
+    "Engrafado",
+    "Doblado y línea neutra",
+    "Arrollado",
+    "Cilindrado",
+    "Bordoneado",
+    "Perfilado",
+    "Repujado",
+    "Embutido y reembutido",
+    "Tubo con costura",
+    "Baricentro de líneas pesadas"
+  ],
+  "sections": [
+    {
+      "h": "Procesos de chapa",
+      "p": "Corte o cizallado en guillotina (la rebaba indica el estado de las cuchillas; el corte rasurado deja poca rebaba). Estampado en balancín con punzón y matriz: punzonado (se usa la parte que cae) o perforado (se usa la que queda); el juego punzón-matriz depende del material y el corte de trozos se organiza para no desperdiciar. Engrafado: unión hermética por plegados sucesivos (latas, zinguería). Doblado: la chapa sufre tracción y compresión; la línea neutra se toma en el centro del espesor; el desarrollo se calcula sobre esa línea. Arrollado: bucle en el borde. Cilindrado de placas con tres rodillos (uno superior y dos inferiores que giran en sentido contrario). Bordoneado: nervios que dan robustez sin agregar peso (tambores de 200 l). Perfilado: una tira pasa por una secuencia de estaciones rotativas, progresivamente. Repujado: un disco se modela en torno sobre una horma (utilaje), sin arranque de viruta. Embutido: el punzón empuja un disco dentro de la matriz, con prensachapas que controla el flujo y lubricación que protege la matriz y el punzón; reembutido para más profundidad; mando bimanual por seguridad. Tubo con costura: se rola una chapa rectangular (U y O) y se suelda el borde; mucho más barato que el sin costura.",
+      "easy": "Cortás, doblás, cerrás o embutís: todo en frío y casi sin desperdicio."
+    },
+    {
+      "h": "Baricentro de líneas pesadas",
+      "p": "La fuerza de corte es proporcional al largo del contorno, así que se calcula el baricentro de las líneas (no de la superficie). Segmento: en su punto medio. Arco: sobre la bisectriz, a Zg = R · sen α / α del centro (α = mitad del ángulo, en radianes): cuarto de circunferencia 0,9 R, media 0,636 R y circunferencia completa 0 (en el centro). Xg = Σ(Li·xi) / ΣLi; Yg = Σ(Li·yi) / ΣLi. Ahí va el eje del punzón para que la prensa no trabaje descentrada.",
+      "easy": "Cada tramo «pesa» según su largo; el baricentro es el promedio ponderado.",
+      "tables": [
+        {
+          "title": "Ejemplo propio · contorno de dos segmentos y un cuarto de arco",
+          "head": [
+            "Tramo",
+            "L (mm)",
+            "x (mm)",
+            "y (mm)",
+            "L·x",
+            "L·y"
+          ],
+          "rows": [
+            [
+              "Segmento horizontal (0,0)→(100,0)",
+              "100,00",
+              "50,00",
+              "0,00",
+              "5.000",
+              "0"
+            ],
+            [
+              "Segmento vertical (0,0)→(0,60)",
+              "60,00",
+              "0,00",
+              "30,00",
+              "0",
+              "1.800"
+            ],
+            [
+              "Cuarto de arco R 40, centro (100,40), de (100,0) a (140,40)",
+              "62,83",
+              "125,46",
+              "14,54",
+              "7.883",
+              "913"
+            ]
+          ],
+          "note": "ΣL = 222,83 mm → Xg = 57,82 mm; Yg = 12,18 mm. El arco tiene su baricentro a 0,9 × 40 = 36,01 mm del centro, sobre la bisectriz."
+        }
+      ]
+    }
+  ]
+}

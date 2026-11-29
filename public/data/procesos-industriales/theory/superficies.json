@@ -1,0 +1,48 @@
+{
+  "thesis": "Un tratamiento superficial protege o mejora la superficie de una pieza: primero se la limpia (desengrasado de impurezas orgánicas y decapado de óxidos) y después se la recubre (pintura, inmersión en metal fundido o depósito electroquímico) o se la convierte (anodizado).",
+  "examTip": "En la electrodeposición la PIEZA es el CÁTODO y hace falta corriente continua (transformador + rectificador). En el anodizado la pieza de aluminio es el ÁNODO. El espesor depositado crece con la corriente y el tiempo.",
+  "concepts": [
+    "Desengrasado",
+    "Decapado químico y mecánico",
+    "Arenado y granallado",
+    "Pinturas: vehículo y pigmento",
+    "Galvanizado por inmersión",
+    "Sendzimir",
+    "Electrodeposición",
+    "Cromado sobre níquel",
+    "Anodizado y colmatado",
+    "Tambor para piezas chicas"
+  ],
+  "sections": [
+    {
+      "h": "Preparación de la superficie",
+      "p": "Desengrasado: elimina impurezas orgánicas (lubricantes, grasas) por pirogenación, solventes orgánicos o sales alcalinas. Decapado: elimina el óxido; químico (ácidos) o mecánico: con abrasivos (muelas), arenado (chorro de partículas en frío) y granallado (chorro de perdigones que además compacta la superficie). El decapado anódico no deja la superficie lisa.",
+      "easy": "Primero se saca la grasa y después el óxido; sin eso, nada se adhiere."
+    },
+    {
+      "h": "Pinturas",
+      "p": "Suspensión que al secar (por evaporación o reacción) forma una película que aísla el objeto. Componentes: vehículo (disolvente + aglutinante) y pigmento; el barniz no tiene pigmento. Tipos: imprimación, fenólicas, oleorresinosas, alquídicas, vinílicas, al aceite, poliuretánicas, epoxi, bituminosas, antiincrustantes. Características: pintabilidad, nivelación, secado, poder cubritivo, rendimiento y estabilidad.",
+      "easy": "La pintura es un aglutinante que pega el pigmento y forma una capa protectora."
+    },
+    {
+      "h": "Galvanizado y electrodeposición",
+      "p": "Galvanizado en caliente: inmersión de la pieza en zinc fundido (no es un proceso electrolítico); Sendzimir es el galvanizado continuo de chapa que desengrasa por pirogenación. Electrodeposición o galvanoplastia: la pieza (cátodo) y el ánodo del metal a depositar están en un electrolito; con corriente continua los iones metálicos migran y recubren la pieza. Espesor = (eficiencia × constante × corriente × tiempo) / área. Las piezas chicas se tratan en tambor. Cromado: el cromo no adhiere bien al hierro, por eso se niquela antes. Instalación: ambiente sin polvo, pisos con desagüe, ventilación, aguas de enjuague con tratamiento, cubas aisladas y separadas del piso, instalación eléctrica para el rectificador, agitación y cabina de secado.",
+      "easy": "En la galvanoplastia la pieza atrae el metal porque es el polo negativo."
+    },
+    {
+      "h": "Anodizado",
+      "p": "Recubrimiento por conversión: tratamiento electrolítico que forma una capa de óxido estable sobre el aluminio, que actúa como ánodo. Etapas: preparación de la superficie, oxidación anódica y colmatado (sella los poros).",
+      "easy": "No se agrega otro metal: se engrosa el óxido del propio aluminio."
+    },
+    {
+      "h": "Ejercicio de clase · Galvanizado de 1.000 vigas tubulares",
+      "p": "Vigas de 6 m con sección exterior 300 × 500 mm e interior 220 × 420 mm; cuba de 2 × 8 m con 70 cm de zinc; recubrimiento de 100 µm (0,01 cm). ¿Qué altura de zinc queda al final?",
+      "easy": "Superficie a recubrir × espesor = volumen de zinc que se consume.",
+      "steps": [
+        "Superficie por viga: exterior 96.000 + interior 76.800 + caras frontales 1.152 = 173.952 cm².",
+        "Zinc por viga = 173.952 × 0,01 = 1.739,52 cm³; para 1.000 vigas = 1.739.520 cm³.",
+        "Volumen inicial = 200 × 800 × 70 = 11.200.000 cm³ → final 9.460.480 cm³ → altura = 9.460.480 / (200 × 800) = 59,13 cm."
+      ]
+    }
+  ]
+}

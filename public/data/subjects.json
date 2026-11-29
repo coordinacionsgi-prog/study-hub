@@ -63,5 +63,10 @@
     "id": "ingenieria-calidad",
     "title": "Ingeniería en Calidad",
     "description": "Final: calidad y SGC (ISO 9001, auditorías), herramientas y planificación (Pareto, AMFE, plan de control), muestreo IRAM 15-1, CEP y capacidad, metrología, gestión ambiental y responsabilidad por productos, con ejercicios de parciales resueltos."
+  },
+  {
+    "id": "procesos-industriales",
+    "title": "Procesos Industriales",
+    "description": "Final: fundición y moldeo, conformación (laminación, forja, extrusión, trefilado), chapa, soldadura, tratamientos superficiales, mecanizado y plásticos, con los ejercicios de clase resueltos y los V/F de los tests."
   }
 ]
