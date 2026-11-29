@@ -73,5 +73,10 @@
     "id": "fisica-2",
     "title": "Física II",
     "description": "Final: termodinámica (calorimetría, transmisión del calor, gases y primer principio, máquinas y Carnot) y electromagnetismo (electrostática, capacitores, campo magnético, inducción y alterna), con ejercicios de la guía y el 1er parcial resueltos."
+  },
+  {
+    "id": "mecanica-fluidos",
+    "title": "Mecánica de los Fluidos",
+    "description": "Final: propiedades, hidrostática, Bernoulli y medidores, tuberías y bombas, cantidad de movimiento y aire comprimido, con la lista de temas de final y ejercicios resueltos."
   }
 ]

@@ -1,0 +1,41 @@
+{
+  "thesis": "Una bomba centrífuga le entrega energía al líquido con un rodete que gira. Sus curvas características (H, η, potencia y NPSH requerido contra Q) se cruzan con la curva de la instalación en el punto de funcionamiento. Si en la aspiración la presión cae hasta la de vapor, la bomba cavita.",
+  "examTip": "Para que no cavite: ANPA (NPSH) disponible > ANPA requerido (dato del fabricante), con un margen. El disponible se calcula con la instalación: (p superficie − p vapor)/γ ± z aspiración − pérdidas en la aspiración.",
+  "concepts": [
+    "Clasificación de bombas",
+    "Curvas H-Q, η-Q, P-Q, NPSHr-Q",
+    "Curva del sistema",
+    "Punto de funcionamiento",
+    "Selección con catálogos",
+    "NPSH disponible y requerido",
+    "Cavitación",
+    "Efecto de γ y viscosidad",
+    "Turbinas: rendimiento"
+  ],
+  "sections": [
+    {
+      "h": "Clasificación y curvas",
+      "p": "Bombas: de desplazamiento positivo (alternativas: pistón, diafragma; rotativas: engranajes, lóbulos, tornillo, paletas) y rotodinámicas (centrífugas, de flujo mixto, axiales). Curvas de una centrífuga: la altura H baja al aumentar el caudal; el rendimiento tiene un máximo (punto de diseño); la potencia sube con Q. Selección: con el caudal y la altura total se entra al catálogo y se obtienen modelo, diámetro de rodete, rendimiento, potencia y NPSH requerido. Si aumenta γ, la altura en metros de líquido no cambia pero la presión y la potencia suben en proporción; si aumenta la viscosidad, bajan H y η y sube la potencia.",
+      "easy": "La bomba ofrece una curva, la instalación pide otra; donde se cruzan es donde trabaja."
+    },
+    {
+      "h": "Curva del sistema y punto de funcionamiento",
+      "p": "Curva de la instalación: Hsist = Δz + Δp/γ + k·Q² (lo estático más las pérdidas, que crecen con Q²). Donde corta la curva H-Q de la bomba está el punto de funcionamiento real. Conviene que caiga cerca del máximo rendimiento. Si se estrangula una válvula, la curva del sistema se empina y el punto se corre a menos caudal.",
+      "easy": "La instalación «pide» más altura cuanto más caudal le hacés pasar."
+    },
+    {
+      "h": "NPSH y cavitación · ejemplo propio",
+      "p": "Bomba que aspira agua a 20 °C (pv = 2,34 kPa) de un tanque abierto ubicado 3 m por debajo, con 0,5 m de pérdidas en la aspiración.",
+      "easy": "Cuanto más arriba está la bomba respecto del tanque, menos presión le llega a la entrada y más fácil cavita.",
+      "steps": [
+        "NPSHd = (patm − pv)/γ − zasp − hf,asp = (101.325 − 2.340)/9.810 − 3 − 0,5 = 6,59 m.",
+        "Si el catálogo pide, por ejemplo, 4 m, hay margen; si pidiera más de 6,6 m, habría que bajar la bomba o achicar las pérdidas de aspiración."
+      ]
+    },
+    {
+      "h": "Turbinas",
+      "p": "Una turbina extrae energía del fluido: P = η·γ·Q·H. Rendimiento = potencia en el eje / potencia hidráulica disponible (adimensional o en %). En la ecuación de la energía aparece como hT del lado de la salida. Tipos: de acción (Pelton, el chorro golpea cucharas a presión atmosférica) y de reacción (Francis, Kaplan, el agua llena el rodete a presión).",
+      "easy": "La turbina es una bomba al revés: el agua le cede energía al eje."
+    }
+  ]
+}

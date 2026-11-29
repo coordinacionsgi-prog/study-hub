@@ -1,0 +1,39 @@
+{
+  "thesis": "En un caño real la energía se pierde por fricción a lo largo del tramo (Darcy-Weisbach) y en los accesorios (pérdidas localizadas). El número de Reynolds dice si el flujo es laminar o turbulento, y el diagrama de Moody da el factor de fricción. Con todo eso se calcula la altura y la potencia de la bomba.",
+  "examTip": "Marcha de cálculo de una bomba: 1) planteás la energía entre la superficie de la aspiración y la de la descarga; 2) calculás v, Re y ε/D; 3) sacás f de Moody; 4) sumás hf + Σ K·v²/2g + Δz → HB; 5) P = γ·Q·HB/η.",
+  "concepts": [
+    "Re = ρ·v·D/µ",
+    "Laminar f = 64/Re",
+    "Darcy: hf = f·(L/D)·v²/2g",
+    "Rugosidad relativa ε/D",
+    "Diagrama de Moody",
+    "Pérdidas localizadas K·v²/2g",
+    "Longitud equivalente",
+    "Potencia de bomba",
+    "Semejanza"
+  ],
+  "sections": [
+    {
+      "h": "Reynolds, Moody y pérdidas",
+      "p": "Re = ρ·v·D/µ = v·D/ν: cociente entre fuerzas de inercia y viscosas. Re < 2.000 laminar; > 4.000 turbulento. Pérdidas por fricción: hf = f·(L/D)·v²/(2g). Moody: se entra con Re (eje horizontal) y ε/D (curvas a la derecha) y se lee f (eje izquierdo). Zonas: laminar (recta f = 64/Re), crítica, transición y turbulencia completa (f solo depende de ε/D, curvas horizontales). Pérdidas localizadas (codos, válvulas, entradas, salidas): h = K·v²/2g, o con longitud equivalente K = fT·(Le/D) (por ejemplo codo 30·fT y válvula esclusa abierta 8·fT).",
+      "easy": "Reynolds dice si el agua va ordenada o revuelta; Moody, cuánto «roza» el caño."
+    },
+    {
+      "h": "Final 2014-5 · altura de una bomba (datos completados)",
+      "p": "Sistema que bombea 10 m³/h de agua por un caño de 35 mm, con 50 m de cañería y 25 m de desnivel, µ = 10⁻³ Pa·s. Como el enunciado no da la rugosidad ni los K (en el final se los pide al docente), se adoptan ε = 0,045 mm (acero comercial) y ΣK = 5.",
+      "easy": "Primero velocidad y Reynolds; con eso y la rugosidad sale f; después sumás todo lo que tiene que vencer la bomba.",
+      "steps": [
+        "v = Q/A = 2,89 m/s; Re = 101.051 → turbulento.",
+        "ε/D = 0,00129 → f ≈ 0,0233 (Moody, o Swamee-Jain).",
+        "hf = f·(50/0,035)·v²/2g = 14,12 m; localizadas = 5·v²/2g = 2,12 m.",
+        "HB = 25 + 14,12 + 2,12 = 41,2 m → con η = 0,7, P = γ·Q·H/η ≈ 1.606 W.",
+        "ANPA (NPSH) disponible: hacen falta la presión sobre el tanque de aspiración, la altura de aspiración, las pérdidas en la aspiración y la presión de vapor a la temperatura del agua."
+      ]
+    },
+    {
+      "h": "Semejanza",
+      "p": "Para ensayar un modelo y llevar los resultados al prototipo, deben coincidir los números adimensionales que gobiernan el fenómeno: Reynolds (cuando dominan las fuerzas viscosas: caños, cuerpos sumergidos), Froude (cuando domina la gravedad: canales, barcos), Mach (compresibilidad), Euler (presión). Semejanza geométrica (misma forma a escala), cinemática (velocidades proporcionales) y dinámica (fuerzas proporcionales).",
+      "easy": "Para que la maqueta se comporte como lo real, alcanza con que los números adimensionales sean los mismos."
+    }
+  ]
+}

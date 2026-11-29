@@ -1,0 +1,35 @@
+{
+  "thesis": "En los gases la densidad cambia con la presión, así que el flujo es compresible. En la industria aparece sobre todo en el aire comprimido: hay que pasar el consumo de los equipos a aire libre aspirado, dimensionar el compresor y elegir los diámetros de cañería para que la caída de presión sea chica.",
+  "examTip": "El caudal de los equipos se da a la presión de trabajo; el compresor se elige por aire libre (FAD): Q libre = Q comprimido·(pman + patm)/patm, más los coeficientes de simultaneidad, fugas y ampliaciones.",
+  "concepts": [
+    "Flujo compresible",
+    "Número de Mach",
+    "Flujo isentrópico en toberas",
+    "Flujo de Fanno (con fricción)",
+    "Aire libre (FAD)",
+    "Simultaneidad y fugas",
+    "Pérdida de carga admisible",
+    "Compresores",
+    "Vacío"
+  ],
+  "sections": [
+    {
+      "h": "Aire comprimido en planta",
+      "p": "Marcha: 1) listar consumos de cada equipo (ℓ/min a su presión); 2) aplicar coeficiente de simultaneidad y de uso; 3) sumar fugas (5–10 %) y reserva para ampliaciones (20–30 %); 4) pasar a aire libre; 5) elegir compresor; 6) dimensionar cañerías (anillo principal, bajadas por arriba para que no caiga agua) con una caída de presión admisible (≈ 0,1 bar en la red); 7) accesorios: tanque pulmón, secador, filtros, purgas, unidades FRL (filtro-regulador-lubricador) en cada equipo, con pendiente del 1–2 % hacia las purgas. Ejemplo propio: 2 m³/min a 7 bar manométricos.",
+      "easy": "El compresor se elige por el aire que chupa de afuera, no por el que llega comprimido al equipo.",
+      "steps": [
+        "Q libre = 2 × (7 + 1,013)/1,013 = 15,8 m³/min."
+      ]
+    },
+    {
+      "h": "Compresores y vacío",
+      "p": "Compresores: de desplazamiento positivo (alternativos de pistón, rotativos de tornillo, paletas, lóbulos) y dinámicos (centrífugos y axiales, para grandes caudales). Vacío: presión por debajo de la atmosférica; se mide en mbar, mmHg o porcentaje de vacío. Usos: sujeción de piezas, envasado, filtrado, secado y desgasificado.",
+      "easy": "Para poco caudal y mucha presión, pistón; para servicio continuo, tornillo; para caudales enormes, centrífugo."
+    },
+    {
+      "h": "Flujo compresible en toberas (lo que dejó el final 02/08/2010)",
+      "p": "Cuando el gas va del recipiente a una tobera convergente el flujo es isentrópico (se usa la relación A/A* en función del Mach); en un caño con fricción es flujo de Fanno (relación f·L/D en función del Mach). Se resuelve por tanteo: con A₂/A* se saca M₂ y con f·L/D se saca M₁. Los alumnos cuentan que el docente aconseja dejar este ejercicio para el final.",
+      "easy": "Es el ejercicio más largo; asegurá primero los otros."
+    }
+  ]
+}

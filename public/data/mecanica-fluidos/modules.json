@@ -1,0 +1,50 @@
+[
+  {
+    "id": "propiedades",
+    "title": "Propiedades de los fluidos",
+    "unidad": "Unidad 1",
+    "description": "Viscosidad, newtonianos y no newtonianos, tensión superficial, presión de vapor y cavitación."
+  },
+  {
+    "id": "hidrostatica",
+    "title": "Hidrostática",
+    "unidad": "Unidad 2",
+    "description": "Presión, manómetros, compuertas planas y curvas, empuje y estabilidad."
+  },
+  {
+    "id": "bernoulli",
+    "title": "Cinemática, Bernoulli y medidores",
+    "unidad": "Unidad 3",
+    "description": "Euler y Lagrange, continuidad, Bernoulli, energía, Venturi y Pitot."
+  },
+  {
+    "id": "tuberias",
+    "title": "Flujo en tuberías",
+    "unidad": "Unidad 4",
+    "description": "Reynolds, Moody, pérdidas, potencia de bomba y semejanza."
+  },
+  {
+    "id": "bombas",
+    "title": "Bombas, NPSH y turbinas",
+    "unidad": "Unidad 5",
+    "description": "Curvas, punto de funcionamiento, selección, cavitación y turbinas."
+  },
+  {
+    "id": "cantidad-movimiento",
+    "title": "Cantidad de movimiento",
+    "unidad": "Unidad 6",
+    "description": "Fuerzas sobre codos, chorros y álabes."
+  },
+  {
+    "id": "compresibles",
+    "title": "Flujo compresible y aire comprimido",
+    "unidad": "Unidad 7",
+    "description": "Aire comprimido en planta, compresores, vacío y toberas."
+  },
+  {
+    "id": "final",
+    "title": "El final: temas y ejercicios resueltos",
+    "unidad": "Final",
+    "description": "Cómo es el examen, lista de teoría y el cubo flotante que se repite."
+  }
+]

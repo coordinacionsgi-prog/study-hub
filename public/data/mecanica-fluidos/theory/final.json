@@ -1,0 +1,42 @@
+{
+  "thesis": "El final de Fluidos tiene 4 o 5 puntos: 2 o 3 de teoría (siempre de la misma lista) y 1 o 2 problemas, casi todos del libro de Mott. Los temas que más se repiten: Venturi y Pitot con manómetro en U, compuertas planas y curvas, estabilidad del cubo flotante, potencia de bomba con pérdidas, NPSH, cantidad de movimiento y aire comprimido.",
+  "examTip": "Si al problema le faltan datos (rugosidad, K de los accesorios), se los podés pedir al docente: en los finales históricos daba codos 30·f y válvulas 150·f, sin considerar entradas ni salidas.",
+  "concepts": [
+    "Teoría de la lista oficial",
+    "Cubo flotante",
+    "Venturi y Pitot",
+    "Compuertas",
+    "Bomba con pérdidas",
+    "Cantidad de movimiento",
+    "Aire comprimido"
+  ],
+  "sections": [
+    {
+      "h": "Cubo flotante (finales 2012-8, 2013-9, 2014-10 y 2016-9)",
+      "p": "Un cubo de lado L flota sumergido una profundidad X: a) expresión de X para que sea estable; b) valor para L = 75 mm.",
+      "easy": "Si se hunde muy poco es una «balsa» ancha y estable; si se hunde casi entero, el peso queda bajo. En el medio, se da vuelta.",
+      "steps": [
+        "G está a L/2 del fondo y B a X/2 → BG = (L − X)/2.",
+        "BM = I/V = (L·L³/12)/(L²·X) = L²/(12X).",
+        "Estable si BM > BG: L²/(12X) > (L − X)/2 → 6X² − 6LX + L² > 0.",
+        "Raíces: X = L·(1 ∓ √(1/3))/2 → estable si X < 0,2113·L o X > 0,7887·L.",
+        "Con L = 75 mm: X < 15,8 mm o X > 59,2 mm."
+      ]
+    },
+    {
+      "h": "Temas de teoría que se repiten",
+      "p": "La lista oficial de temas de final (cada examen toma 2 o 3).",
+      "easy": "Si sabés dibujar y deducir Venturi, Pitot, compuerta inclinada y NPSH, tenés cubierta la mitad de la teoría.",
+      "steps": [
+        "Propiedades: newtonianos y no newtonianos (gráfico τ vs du/dy), viscosidad, tensión superficial, presión de vapor y cavitación.",
+        "Hidrostática: presión en un punto, manómetro en U entre dos ductos, empuje (volumen y γ de un cuerpo pesado en aire y sumergido), compuerta plana inclinada, superficie curva, estabilidad (altura metacéntrica).",
+        "Cinemática: Euler y Lagrange, línea y tubo de corriente, flujos desarrollados, viscosos, invíscidos, externos, laminar y turbulento, capa límite, continuidad (caudal volumétrico y másico).",
+        "Energía: Bernoulli vs ecuación de la energía, Venturi y Pitot con manómetro, ecuación general de la energía, potencia de bomba con accesorios, turbina en la instalación.",
+        "Tuberías: Reynolds, pérdidas por fricción y localizadas, diagrama de Moody (entradas, salidas y zonas), semejanza.",
+        "Bombas: curvas características y selección con catálogo, efecto de γ y viscosidad, curva del sistema y punto de funcionamiento, NPSH y cavitación, clasificación de bombas y compresores.",
+        "Cantidad de movimiento: fuerzas sobre codos, chorros y álabes móviles (potencia).",
+        "Compresibles: aire comprimido (caudal en condiciones de planta, accesorios, marcha de cálculo) y usos del vacío."
+      ]
+    }
+  ]
+}

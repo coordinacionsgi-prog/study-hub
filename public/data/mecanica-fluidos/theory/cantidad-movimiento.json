@@ -1,0 +1,39 @@
+{
+  "thesis": "Cuando un fluido cambia de velocidad o de dirección, aparece una fuerza: ΣF = ρ·Q·(v₂ − v₁), aplicada en cada eje. Con eso se calculan los empujes sobre codos, toberas, bridas, álabes y placas.",
+  "examTip": "Dibujá el volumen de control, poné ejes x e y, y escribí ΣF = ρQ(vsal − vent) en cada eje con sus signos. En codos no te olvides de las fuerzas de presión p·A en cada sección.",
+  "concepts": [
+    "Cantidad de movimiento",
+    "Volumen de control",
+    "Fuerza sobre codos",
+    "Reacción en apoyos y bridas",
+    "Chorro sobre placa",
+    "Álabes fijos y móviles",
+    "Potencia de un álabe"
+  ],
+  "sections": [
+    {
+      "h": "Ecuación de la cantidad de movimiento",
+      "p": "ΣFx = ρ·Q·(v₂ₓ − v₁ₓ) y ΣFy = ρ·Q·(v₂ᵧ − v₁ᵧ). Las fuerzas incluyen las de presión (p·A en cada sección), el peso y la que hace el soporte o el codo sobre el fluido (la reacción sobre el apoyo es la opuesta). Álabe móvil que se aleja a velocidad u: se usa la velocidad relativa (v − u) y el caudal que realmente lo alcanza; la potencia es F·u.",
+      "easy": "Para desviar un chorro hay que empujarlo; el chorro empuja igual y para el otro lado."
+    },
+    {
+      "h": "Final 2014-5 · copa hemisférica (Mott)",
+      "p": "Un chorro de agua a 180 °F de 1 in de diámetro sale hacia arriba a 30 ft/s, entra a una copa hemisférica y sale hacia abajo como un anillo de 4,0 in de diámetro exterior y 3,8 in interior. Fuerza necesaria para sostener la copa (ρ = 1,88 slug/ft³).",
+      "easy": "El agua entra subiendo y sale bajando: el cambio de velocidad es la suma de las dos, por eso la copa recibe más fuerza que una placa plana.",
+      "steps": [
+        "Q = (π/4)·(1/12)²·30 = 0,1636 ft³/s.",
+        "Área del anillo = (π/4)·(4² − 3,8²)/144 = 0,00851 ft² → v₂ = 19,23 ft/s hacia abajo.",
+        "F = ρ·Q·(v₁ + v₂) = 1,88 × 0,1636 × (30 + 19,23) = 15,1 lb hacia abajo."
+      ]
+    },
+    {
+      "h": "Codo de 90° · ejemplo propio",
+      "p": "Codo horizontal de 90° y 100 mm que lleva 30 ℓ/s de agua a 150 kPa (manométrica, se desprecian pérdidas): fuerza sobre el codo.",
+      "easy": "En cada eje suman la presión que empuja en la boca y el cambio de cantidad de movimiento.",
+      "steps": [
+        "v = 3,82 m/s; p·A = 1.178 N; ρ·Q·v = 115 N.",
+        "En cada eje: R = p·A + ρ·Q·v = 1.293 N → resultante 1.828 N a 45°, que deben tomar los anclajes."
+      ]
+    }
+  ]
+}

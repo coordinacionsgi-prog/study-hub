@@ -1,0 +1,47 @@
+{
+  "thesis": "En un fluido en reposo la presión en un punto es igual en todas las direcciones y crece con la profundidad: p = p₀ + γ·h. Con eso se calculan manómetros, fuerzas sobre compuertas (planas y curvas), empuje y estabilidad de cuerpos que flotan.",
+  "examTip": "En compuertas pedí siempre los mismos datos: γ del líquido, geometría (ancho, largo, ángulo) y profundidad del centroide. F = γ·hc·A, y el centro de presión queda más abajo que el centroide: ycp = yc + Ic/(yc·A).",
+  "concepts": [
+    "Presión en un punto",
+    "p = γ·h",
+    "Absoluta, manométrica, vacío",
+    "Manómetro en U y diferencial",
+    "Fuerza sobre superficie plana",
+    "Centro de presión",
+    "Superficie curva: FH y FV",
+    "Empuje (Arquímedes)",
+    "Metacentro y estabilidad"
+  ],
+  "sections": [
+    {
+      "h": "Presión y manómetros",
+      "p": "Presión en un punto: la fuerza por unidad de área que actúa igual en todas las direcciones (se demuestra con un prisma elemental). p = γ·h (en Pa = N/m²; también bar, kgf/cm², mca, mmHg, psi). Absoluta = manométrica + atmosférica. Manómetro en U entre dos ductos con fluidos distintos: se recorre el tubo sumando γ·h al bajar y restando al subir: pA + γA·hA − γM·hM − γB·hB = pB.",
+      "easy": "Bajar en un líquido suma presión, subir la resta; así se «camina» cualquier manómetro."
+    },
+    {
+      "h": "Compuerta plana inclinada",
+      "p": "Compuerta rectangular inclinada un ángulo α respecto de la vertical que retiene un nivel h. F = γ·hc·A (hc = profundidad del centroide). Medido sobre la compuerta desde la superficie: ycp = yc + Ic/(yc·A), con Ic = b·L³/12. Si la compuerta empieza en la superficie, el centro de presión queda a 2/3 del largo. Ejemplo propio: h = 3 m, α = 30°, ancho 2 m, agua.",
+      "easy": "La presión crece con la profundidad, así que la fuerza «se carga» más abajo que el centro de la compuerta.",
+      "steps": [
+        "Largo L = h/cos α = 3,464 m; A = 6,93 m²; hc = 1,5 m.",
+        "F = 9.810 × 1,5 × 6,93 = 101.949 N.",
+        "Centro de presión a 2L/3 = 2,309 m de la superficie, medido sobre la compuerta."
+      ]
+    },
+    {
+      "h": "Superficie curva",
+      "p": "Se descompone: la componente horizontal es la fuerza sobre la proyección vertical de la superficie (FH = γ·hc·A proyectada); la vertical es el peso del líquido que hay encima de la superficie hasta la superficie libre (real o imaginaria). La resultante pasa por el centro de curvatura. Para un cuarto de cilindro, el centroide del área está a 4R/(3π) = 0,424·R del centro: es el «X = 0,424 R» que aparece en el enunciado del final. Ejemplo propio: cuarto de cilindro de R = 1,5 m y 2 m de ancho, con agua hasta el borde superior.",
+      "easy": "Lo horizontal es una compuerta plana «de sombra»; lo vertical es el peso del agua que tiene encima.",
+      "steps": [
+        "FH = 9.810 × (R/2) × R × b = 22.073 N.",
+        "FV = 9.810 × (π·R²/4) × b = 34.671 N.",
+        "F = 41.101 N, inclinada 57,5° sobre la horizontal y pasando por el centro del arco. La línea de FV está a 0,637 m (0,424·R) del centro."
+      ]
+    },
+    {
+      "h": "Empuje, flotación y estabilidad",
+      "p": "Empuje = peso del fluido desalojado (E = γ·V sumergido), aplicado en el centro de carena B. Con un cuerpo de peso W en el aire y W₁ sumergido: V = (W − W₁)/γ y su peso específico es W/V. Estabilidad de un cuerpo flotante: la da la altura metacéntrica GM = BM − BG, con BM = I/V sumergido (I = momento de inercia del área de flotación respecto del eje de giro). GM > 0: estable; GM < 0: inestable. Un cuerpo totalmente sumergido es estable solo si G está por debajo de B.",
+      "easy": "Si al inclinarse el empuje se corre hacia el lado que se hunde y lo endereza, es estable: eso pasa cuando el metacentro queda arriba del centro de gravedad."
+    }
+  ]
+}

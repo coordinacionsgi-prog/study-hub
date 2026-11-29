@@ -1,0 +1,53 @@
+{
+  "thesis": "Para describir un flujo se usa el enfoque euleriano (qué pasa en cada punto del espacio) más que el lagrangiano (seguir cada partícula). Con la continuidad (lo que entra sale) y Bernoulli (la energía se conserva a lo largo de una línea de corriente sin fricción) se resuelven los medidores de caudal: Venturi, Pitot y placas orificio.",
+  "examTip": "Las deducciones de Venturi y de Pitot con manómetro en U salen en casi todos los finales. Practicá el esquema y las tres ecuaciones: continuidad, Bernoulli entre 1 y 2, y el manómetro.",
+  "concepts": [
+    "Euleriano y lagrangiano",
+    "Línea y tubo de corriente",
+    "Flujo estacionario",
+    "Laminar y turbulento",
+    "Viscoso e invíscido",
+    "Interno y externo",
+    "Desarrollado",
+    "Capa límite",
+    "Continuidad: Q = A·v",
+    "Caudal másico ṁ = ρ·Q",
+    "Bernoulli",
+    "Ecuación de la energía"
+  ],
+  "sections": [
+    {
+      "h": "Descripción del movimiento",
+      "p": "Euleriano: se fija un punto del espacio y se mira cómo varían velocidad y presión ahí (campo de velocidades). Lagrangiano: se sigue a cada partícula. Línea de corriente: tangente en cada punto a la velocidad; no se cruzan. Tubo de corriente: conjunto de líneas que pasan por una curva cerrada; el fluido no atraviesa sus paredes. Flujo estacionario: nada cambia con el tiempo en un punto. Flujo desarrollado: el perfil de velocidad ya no cambia a lo largo del caño. Viscoso / invíscido: con o sin efectos de la viscosidad. Interno (en caños) / externo (alrededor de cuerpos). Laminar (capas ordenadas, Re < 2.000) / turbulento (mezcla, Re > 4.000). Capa límite: zona cercana a la pared donde la viscosidad frena el flujo; afuera de ella el flujo se comporta como invíscido.",
+      "easy": "Euler mira la ruta desde un puente; Lagrange viaja en un auto."
+    },
+    {
+      "h": "Continuidad, Bernoulli y energía",
+      "p": "Continuidad: ṁ = ρ·A·v constante; si es incompresible, Q = A₁·v₁ = A₂·v₂ (volumétrico en m³/s; másico en kg/s). Bernoulli: p/γ + v²/2g + z = cte a lo largo de una línea de corriente, en flujo estacionario, incompresible y sin fricción. La ecuación de la energía generaliza: p₁/γ + v₁²/2g + z₁ + hB = p₂/γ + v₂²/2g + z₂ + hT + hL, con bombas, turbinas y pérdidas. Diferencia: Bernoulli es la versión ideal sobre una línea de corriente; la ecuación de la energía vale entre dos secciones y admite fricción y máquinas.",
+      "easy": "Bernoulli: si el fluido acelera, la presión baja. La ecuación de la energía le agrega lo que suma la bomba y lo que se pierde."
+    },
+    {
+      "h": "Tubo de Venturi con manómetro en U",
+      "p": "Tubo de Venturi en una tubería de diámetro D₁ con garganta D₂; un manómetro en U con fluido γM marca un desnivel h. Ejemplo propio: D₁ = 0,2 m, D₂ = 0,1 m, agua y mercurio (13,6), h = 0,15 m.",
+      "easy": "En la garganta el fluido acelera y la presión baja; esa diferencia la lee el manómetro y de ahí sale la velocidad.",
+      "steps": [
+        "Continuidad: v₁ = v₂·(A₂/A₁).",
+        "Bernoulli 1-2 (misma altura): (p₁ − p₂)/γ = (v₂² − v₁²)/2g = v₂²·[1 − (A₂/A₁)²]/2g.",
+        "Manómetro: p₁ − p₂ = h·(γM − γ).",
+        "Q = A₂·√{2g·h·(γM/γ − 1)/[1 − (A₂/A₁)²]} (multiplicado por un coeficiente de descarga Cd ≈ 0,98 en la práctica).",
+        "Con los datos: Q = 49,4 ℓ/s."
+      ]
+    },
+    {
+      "h": "Tubo de Pitot con manómetro en U",
+      "p": "El Pitot apunta aguas arriba: en su boca (punto 2) el fluido se frena del todo (punto de estancamiento) y la presión sube a la de estancamiento; la toma lateral mide la presión estática. Ejemplo propio: agua con mercurio, h = 5 cm.",
+      "easy": "El Pitot convierte la velocidad en presión: cuanto más rápido viene el fluido, más sube la columna.",
+      "steps": [
+        "Bernoulli 1-2 con v₂ = 0: p₂ − p₁ = ρ·v₁²/2.",
+        "Manómetro: p₂ − p₁ = h·(γM − γ).",
+        "v = √[2g·h·(γM/γ − 1)].",
+        "Con los datos: v = 3,52 m/s. Para el caudal: Q = v media·A (en turbulento v media ≈ 0,8·vmáx en el eje)."
+      ]
+    }
+  ]
+}

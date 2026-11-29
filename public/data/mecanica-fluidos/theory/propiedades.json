@@ -1,0 +1,72 @@
+{
+  "thesis": "Un fluido es una sustancia que se deforma continuamente ante cualquier esfuerzo de corte, por chico que sea. La viscosidad mide cuánto se resiste a esa deformación: en un fluido newtoniano el esfuerzo de corte es proporcional a la velocidad de deformación, τ = µ·du/dy.",
+  "examTip": "Pregunta fija del final: el gráfico τ vs du/dy. Newtoniano es una recta por el origen (pendiente µ); dilatante se curva hacia arriba, pseudoplástico hacia abajo, y el plástico de Bingham arranca recién después de un esfuerzo mínimo.",
+  "concepts": [
+    "Ley de Newton τ = µ·du/dy",
+    "Viscosidad dinámica µ (Pa·s)",
+    "Viscosidad cinemática ν = µ/ρ (m²/s)",
+    "Newtonianos y no newtonianos",
+    "Efecto de la temperatura",
+    "Tensión superficial",
+    "Presión de vapor",
+    "Cavitación",
+    "Peso específico γ = ρ·g"
+  ],
+  "sections": [
+    {
+      "h": "Viscosidad",
+      "p": "τ = µ·du/dy. Si el perfil de velocidad es lineal en una película de espesor e, du/dy = v/e. Unidades: µ en Pa·s (= N·s/m²) o poise; ν = µ/ρ en m²/s o stoke. En los líquidos la viscosidad baja con la temperatura (se debilitan las fuerzas de cohesión); en los gases sube (más choques entre moléculas). A presiones normales casi no depende de la presión. Un fluido en reposo, o que se mueve como un bloque rígido, no genera esfuerzos de corte.",
+      "easy": "La viscosidad es el «rozamiento interno» del fluido: miel mucha, agua poca.",
+      "tables": [
+        {
+          "title": "Tipos de fluido según τ vs du/dy",
+          "head": [
+            "Tipo",
+            "Comportamiento",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Newtoniano",
+              "Recta por el origen",
+              "Agua, aire, aceites"
+            ],
+            [
+              "Pseudoplástico",
+              "Se afina al agitar",
+              "Pinturas, sangre"
+            ],
+            [
+              "Dilatante",
+              "Se espesa al agitar",
+              "Almidón con agua"
+            ],
+            [
+              "Plástico de Bingham",
+              "Necesita un esfuerzo mínimo",
+              "Pasta dental, barro"
+            ]
+          ],
+          "strong": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejercicio de parcial · bloque sobre película de aceite",
+      "p": "Bloque de ρ = 200 kg/m³ de 30 × 10 × 20 cm que baja por un plano inclinado a 30° sobre una película de 2 mm; se quiere que baje a 2 m/s: µ del fluido.",
+      "easy": "A velocidad constante, la componente del peso a lo largo del plano la equilibra la fuerza viscosa.",
+      "steps": [
+        "Peso: 200 × 0,006 m³ × 9,81 = 11,77 N → componente sobre el plano: W·sen 30° = 5,89 N.",
+        "Área de contacto 0,3 × 0,2 = 0,06 m² → τ = 98,1 Pa.",
+        "Perfil lineal: τ = µ·v/e → µ = τ·e/v = 0,0981 Pa·s."
+      ]
+    },
+    {
+      "h": "Tensión superficial, presión de vapor y cavitación",
+      "p": "Tensión superficial: en la superficie libre las moléculas no tienen vecinas arriba y quedan tironeadas hacia adentro; la superficie se comporta como una membrana tensa (σ en N/m). Explica gotas, capilaridad (h = 4σ·cos θ/(γ·d)) y meniscos. Presión de vapor: presión a la que el líquido hierve a una temperatura dada; sube con la temperatura. Cavitación: cuando en algún punto del flujo la presión baja hasta la de vapor se forman burbujas, que al llegar a zonas de mayor presión colapsan violentamente; erosionan el rodete de las bombas, hacen ruido y bajan el rendimiento. Pasa en la aspiración de bombas, hélices y válvulas.",
+      "easy": "Si la presión baja lo suficiente, el agua «hierve en frío»; cuando las burbujas implotan, pican el metal."
+    }
+  ]
+}
