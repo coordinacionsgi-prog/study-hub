@@ -64,5 +64,11 @@
     "title": "Finales resueltos (2020-2022)",
     "unidad": "Exámenes",
     "description": "Seis finales de 2022 con la resolución oficial y uno de 2020, explicados ejercicio por ejercicio."
+  },
+  {
+    "id": "finales-2016",
+    "title": "Finales resueltos (2016)",
+    "unidad": "Exámenes",
+    "description": "Finales de febrero de 2016 con la resolución revisada y los errores marcados."
   }
 ]

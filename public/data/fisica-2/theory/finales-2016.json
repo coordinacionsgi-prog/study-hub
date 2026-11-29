@@ -1,0 +1,45 @@
+{
+  "thesis": "Finales de 2016 (formato de 6 ejercicios, se aprobaba con 6 o más ítems bien), con la resolución de un alumno revisada. Los temas son los mismos que hoy: gases con ciclos en el plano PV, distribución de carga y potencial, circuito con capacitores, selector de velocidades, campo de dos hilos, inducción y RLC.",
+  "examTip": "Los ciclos en el plano PV se resuelven con áreas: el trabajo del ciclo es el área encerrada (negativa si se recorre antihorario) y Q = W porque ΔU = 0. No hace falta calcular cada tramo.",
+  "concepts": [
+    "ΔU de ciclo = 0",
+    "Área del ciclo",
+    "Isoterma: ΔU = 0",
+    "Capacitores en serie",
+    "Dieléctrico a medias: paralelo",
+    "v = E/B",
+    "Campo nulo entre hilos",
+    "fem = B·L·v⊥",
+    "RLC sobre o bajo resonancia"
+  ],
+  "sections": [
+    {
+      "h": "Final 11/02/2016",
+      "p": "1) 3 moles monoatómicos en el ciclo ABCDA (AB isobara arriba, BC isocora, CD isobara abajo, DA isocora; A y C en una isoterma); ΔUCD = −6.000 J, VB = 3VA, TA = 600 K: Q en DA y trabajo del ciclo. 2) Semicircunferencia con λ = λ₀·cos θ: E en (2L; 0) y si B = (0; 2L) está a mayor, igual o menor potencial que C = (0; 3L). 3) Circuito con pilas de 10, 20 y 30 V, resistencias de 10, 20, 30 Ω y la rama de capacitores C₁ = 4 µF (vacío) y C₂ = 20 µF (con dieléctrico) en serie: potencia de las pilas y ΔU si se quita el dieléctrico de C₂. 4) Partículas α en un selector con B = 0,4 T y E = 2 kV/m. 5) Carga que se mueve a velocidad constante sobre la recta AD entre dos hilos, a x de uno y 3x del otro: i₁/i₂. 6) RLC con XL = 10, R = 3, XC = 6 Ω y 1 V: corriente, otro C posible y potencia máxima.",
+      "easy": "Velocidad constante = fuerza neta cero = campo magnético nulo sobre la recta. En el RLC, la impedancia depende de (XL − XC)², así que hay dos capacitores que dan la misma corriente.",
+      "steps": [
+        "1) En el ciclo ΔU = 0: 0 = ΔUAC (isoterma, 0) + ΔUCD (−6.000) + ΔUDA → ΔUDA = 6.000 J; DA es isocora (W = 0) → QDA = +6.000 J (absorbido).",
+        "1b) PC = PA/3 (isoterma con V triple) → W = (PA − PC)·(VB − VA) = 4/3·PA·VA = 4/3·n·R·TA = 19.954 J.",
+        "2) La mitad derecha tiene carga positiva y la izquierda negativa: en A domina la positiva, que está más cerca, y E apunta hacia abajo a la derecha. Sobre el eje Y el campo es solo horizontal, así que moverse por el eje no hace trabajo: VB = VC.",
+        "3) Mallas: i₁ = −8/11 A, i₂ = 7/11 A, i₃ = −1/11 A → potencia neta de las pilas 150/11 ≈ 13,64 W. Capacitores en serie a 30 V: antes 3,33 µF; sin dieléctrico C₂ queda igual a C₁ = 4 µF → 2 µF → ΔU = ½·ΔC·V² = -0,6 mJ.",
+        "4) Para que pase derecho, la fuerza magnética debe anular la eléctrica: B entrante (−ẑ) y v = E/B = 5.000 m/s.",
+        "5) B nulo sobre AD → µ₀i₁/(2πx) = µ₀i₂/(2π·3x) → i₁/i₂ = 1/3, con i₂ en el MISMO sentido que i₁ (entre dos hilos, los campos se cancelan solo si las corrientes van igual). La resolución del alumno dibuja i₂ al revés: así los campos se sumarían.",
+        "6) Z = √(3² + 4²) = 5 Ω → Ief = 0,2 A. Con XC = 14 Ω, XL − XC = −4 y Z sigue siendo 5. Potencia máxima en resonancia: Z = R → I = 1/3 A → P = 0,33 W."
+      ]
+    },
+    {
+      "h": "Final 18/02/2016",
+      "p": "1) Tabique de dos capas de igual espesor: 45 °C a la izquierda, 5 °C a la derecha y 21 °C en la unión: λI/λD. 2) Gas en el ciclo ABCDA: A (120 kPa; 5 ℓ), B (120; 25), C (160; 25), D sobre la isoterma de B y a 160 kPa, G sobre la isocora de D a 120 kPa; TC = 1.600 K: Q del ciclo, ΔU de DGB y comparar QBGD con QBCD. 3) Capacitor de 0,1 m² con dieléctrico εr = 2,5 y C = 20 nF a 1,5 V: E; se desconecta y se quita medio dieléctrico (queda en paralelo): nueva tensión. 4) Alambre que sube por rieles en un plano inclinado α con B vertical = 2 T, v = 12 m/s, L = 1 m: fem. 5) Espira con B(t) = B₀(βt + α)(−ẑ): ¿fem variable? Con B constante, ¿el radio debe crecer o achicarse? 6) RLC a 90 kHz (sobre resonancia), Z = 200 Ω, cos φ = 0,8, P = 1,6 W, C = 0,2 nF: L y fasores.",
+      "easy": "Capa con menos salto de temperatura = la que conduce mejor. Si desconectás la fuente, la carga queda fija y la tensión cambia con la capacidad.",
+      "steps": [
+        "1) Mismo flujo: λI·(45 − 21) = λD·(21 − 5) → λI/λD = 16/24 = 2/3.",
+        "2) D: isoterma de B → VD = 120 × 25/160 = 18,75 ℓ. El ciclo es un trapecio (bases 20 y 6,25 ℓ, altura 40 kPa) recorrido antihorario → W = Q = −525 J.",
+        "2b) D y B están en la misma isoterma → ΔUDGB = 0. 2c) ΔU = 0 en ambos caminos, Q = W: QBCD = -1.000 J y QBGD = -750 J → |QBCD| > |QBGD|.",
+        "3) E = Q/(ε₀·εr·A) = C·V/(ε₀·εr·A) = 13.559 V/m. Al sacar medio dieléctrico quedan dos mitades en paralelo: la que conserva el dieléctrico aporta 10 nF y la vacía 10/2,5 = 4 nF → C' = 14 nF con Q = 30 nC fija → V = 2,14 V.",
+        "4) Con B vertical, solo cuenta la componente de v perpendicular a B: fem = B·L·v·cos α = 24·cos α V. La resolución del alumno pone 24 V olvidando el ángulo. La corriente circula de A a C para oponerse al aumento de flujo.",
+        "5) a) Φ = B(t)·πr² → fem = −πr²·B₀·β: constante. b) Para la misma fem con B constante, el flujo tiene que seguir creciendo igual: el radio tiene que aumentar.",
+        "6) R = Z·cos φ = 160 Ω; XC = 8.842 Ω; sobre resonancia es inductivo: XL − XC = +120 Ω → L = 15,85 mH. Ief = √(P/R) = 0,1 A → I₀ = 0,141 A y V₀ = 28,28 V, con la tensión adelantada 37°."
+      ]
+    }
+  ]
+}
