@@ -1,0 +1,54 @@
+{
+  "thesis": "Los tres finales de febrero de 2018 (6 ejercicios cada uno), con enunciado y resolución revisada. El del 15/02 trae las respuestas oficiales impresas y el del 22/02 una resolución tipeada de la cátedra para los primeros ejercicios. Aparecen dos formatos nuevos: elegir la afirmación correcta entre cuatro y justificar sin números.",
+  "examTip": "En los ejercicios de «indique la correcta» no hace falta hacer cuentas largas: buscá qué magnitud se conserva (ΔU en una isoterma, el flujo si la fem es nula, el campo nulo entre cargas) y descartá las opciones que la contradicen.",
+  "concepts": [
+    "Radiación: kelvin a la cuarta",
+    "Q = W en un ciclo",
+    "Equilibrio de cargas: x/y",
+    "R(T) = R₀(1 + αΔT)",
+    "Capacitor en régimen: no pasa corriente",
+    "M de solenoide y bobina",
+    "Resonancia: VL máxima",
+    "Dos L posibles para la misma potencia"
+  ],
+  "sections": [
+    {
+      "h": "Final 08/02/2018",
+      "p": "1) Cubo de 0,2 m a 40 °C en un recinto vacío a 20 °C (e = 0,8), mantenido por una resistencia de 100 Ω: corriente. 2) Evolución ABC de n moles con PA = PC (B arriba): cuáles dos expresiones son correctas. 3) Carga de 8,85π pC en el centro de un cascarón dieléctrico (a = 0,2 m, b = 0,3 m); en r = 0,25 m |E| = 1 N/C: εr y flujo por una esfera de 0,6 m. 4) Pila de 12 V en paralelo con C₁ = 1 µF, R₁ = 100 Ω y R₂ = 200 Ω, con otra pila de 24 V a tierra: corrientes y energía del capacitor. 5) Solenoide ideal (L = 2 H, n = 10.000 vueltas/m, R = 100 Ω) a 12 V, con una bobina interior de 3 vueltas y 10/π cm²: i(t) al cerrar y fem en la bobina.",
+      "easy": "1: toda la potencia eléctrica se va por radiación. 4: en régimen el capacitor es una rama abierta; la pila de 24 V solo fija el potencial respecto de tierra. 5: la sección 10/π cm² está elegida para que se cancele el π.",
+      "steps": [
+        "1) Prad = 6·(0,2)²·0,8·σ·(313⁴ − 293⁴) = 24,25 W = i²·100 → i = 0,492 A.",
+        "2) Correctas: «si PB·VB = PC·VC ⇒ ΔUBC = 0» (misma isoterma) y «WABC = (PA + PB)·(VC − VA)/2» (área bajo los dos tramos rectos con PA = PC). Las demás son falsas: el camino no es isobárico, Q = W solo si TA = TC, y una isoterma no tiene Q = 0.",
+        "3) E = q/(4π·ε₀·εr·r²) = 4/εr N/C = 1 → εr = 4. El flujo por la esfera de 0,6 m solo depende de la carga libre: q/ε₀ = π N·m²/C.",
+        "4) R₁, R₂ y C están en paralelo con la pila de 12 V: i₁ = 0,12 A, i₂ = 0,06 A, la pila entrega 0,18 A y por el capacitor y la pila de 24 V no pasa corriente. U = ½·C·V² = 72 µJ.",
+        "5) i(t) = (V/R)·(1 − e^(−R·t/L)) = 0,12·(1 − e^(−50t)) A. M = N·µ₀·n·S = 1,2 × 10⁻⁵ H → fem = −M·di/dt = −7,2 × 10⁻⁵·e^(−50t) V; en función de i: fem = −M·(V − R·i)/L."
+      ]
+    },
+    {
+      "h": "Final 15/02/2018 (respuestas oficiales)",
+      "p": "1) Recipiente de zinc de 200 g con 800 g de agua a 80 °C que se enfría a 1,5 °C/min (cZn = 389, cagua = 4.184 J/kg°C): potencia disipada. 2) Ciclo A (2 m³; 120 kPa), B (2; 40), C (5; 70) de un gas con cv = 3R/2: Q del ciclo y ΔU de BCA. 3) Tres cargas en línea, +2q, +q y +3q, con la del medio en equilibrio: x/y y trabajo para intercambiar las distancias. 4) Calentador de nicromo de 8 Ω a 0 °C con 120 V que llega a 1.000 °C (α = 0,4 × 10⁻³ 1/°C): potencia. 5) Cuatro configuraciones de dos hilos: en cuál B en el origen apunta en −Y. 6) RLC a 220 V y 50 Hz con L = 0,4 H, R = 72 Ω; con C ajustado se miden 314 V en L: C (capacitivo) y VL en resonancia.",
+      "easy": "1: la potencia es cuánto calor pierde por segundo todo el conjunto: (m·c del recipiente + m·c del agua) × la velocidad de enfriamiento. 4: la resistencia se calcula a la temperatura de trabajo, no a la inicial.",
+      "steps": [
+        "1) P = (0,2·389 + 0,8·4.184)·1,5/60 = 85,6 W. La resolución del alumno da 570 W porque toma 1,5 °C × 60 como salto de temperatura.",
+        "2) Área del triángulo = ½·80 kPa·3 m³ = 120 kJ, recorrido antihorario → Q = W = -120 kJ. ΔUBCA = −ΔUAB = −3/2·(PB·VB − PA·VA) = +240 kJ.",
+        "3) K·2q·q/x² = K·3q·q/y² → x/y = √(2/3). W = −q·(V final − V inicial) = K·q²·(x − y)/(x·y).",
+        "4) R(1.000 °C) = 8·(1 + 0,4) = 11,2 Ω → P = 120²/11,2 = 1.286 W (respuesta oficial ≈ 1.290 W). La resolución del alumno usa 100 °C y da 1.730 W.",
+        "5) Respuesta c): con 2I en −a y I en +a, los dos campos se oponen en el origen y queda µ₀I/(2πa) en −Y.",
+        "6) XL = 125,7 Ω → Ief = 314/XL = 2,499 A; VR = 179,9 V; |VL − VC| = √(220² − VR²) = 126,6 V; capacitivo → VC = 440,6 V → XC = 176,3 Ω → C = 18,1 µF. En resonancia I = 220/72 → VL = 384 V."
+      ]
+    },
+    {
+      "h": "Final 22/02/2018",
+      "p": "1) Ciclos ABFCA y CFDC (cp = 7R/2) con A (4 ℓ; 300 kPa), B (8; 300), C (4; 240), F (8; 240) y D (8; PD), de igual calor: UD − UA y comparar QABD con QACD. 2) Carga q > 0 sujeta por dos resortes iguales entre placas con −2σ y +3σ: deformación. 3) Carga frente a un hilo λ > 0 con campo nulo en A: afirmación correcta. 4) Conductor hueco que encierra a otro: interior 10 µC, exterior 20 µC, ΔV = 100 V: capacidad y flujo por una esfera que encierra todo. 5) RLC con C = 90 µF, R = 98 Ω, 50 Hz: P = 49 W con cos φ = 0,96; luego P = 51 W: VR inicial y valores de L. 6) Cuadro que se aleja a v constante de un hilo con i(t) y fem nula siempre: afirmación correcta.",
+      "easy": "1: si los dos ciclos intercambian el mismo calor, tienen la misma área. 6: si la espira se aleja, el campo que la atraviesa baja; para que el flujo no cambie, la corriente del hilo tiene que crecer (el sentido da igual).",
+      "steps": [
+        "1) Áreas iguales: (300 − 240)·(8 − 4) = (240 − PD)·(8 − 4)/2 → PD = 120 kPa. UD − UA = (cv/R)·(PD·VD − PA·VA) = 2,5·(960 − 1.200) = -600 J. b) Mismo ΔU y WABD > WACD (más área bajo la curva) → QABD > QACD.",
+        "2) Entre las placas E = (2σ + 3σ)/(2ε₀) = 5σ/(2ε₀) hacia la placa negativa. Los dos resortes empujan juntos: 2·k·Δx = 5σq/(2ε₀) → Δx = 5σq/(4kε₀), con el izquierdo comprimido y el derecho estirado.",
+        "3) Correcta: sg(q) = sg(λ) y VB ≠ VA. Para anular el campo en A la carga debe tener el mismo signo que el hilo, y A y B están a distinta distancia del hilo.",
+        "4) C = Q/ΔV = 10 µC/100 V = 0,1 µF. Flujo = carga total/ε₀ = 30 µC/ε₀ = 3,39 × 10⁶ N·m²/C.",
+        "5) Ief = √(49/98) = 0,707 A → VR = 69,3 V; Z = 98/0,96 → Vef = 72,18 V. Con 51 W: Ief = 0,721 A → Z = 100,06 Ω → |X| = 20,21 Ω. XC = 35,37 Ω → L = 176,9 mH o L = 48,3 mH (dos soluciones, inductiva o capacitiva).",
+        "6) Correcta: «|i(t)| es creciente y su orientación es irrelevante»."
+      ]
+    }
+  ]
+}

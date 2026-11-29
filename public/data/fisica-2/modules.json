@@ -70,5 +70,11 @@
     "title": "Finales resueltos (2016)",
     "unidad": "Exámenes",
     "description": "Finales de febrero de 2016 con la resolución revisada y los errores marcados."
+  },
+  {
+    "id": "finales-2018",
+    "title": "Finales resueltos (2018)",
+    "unidad": "Exámenes",
+    "description": "Finales de febrero de 2018, uno con respuestas oficiales, resueltos y con los errores de la resolución marcados."
   }
 ]
