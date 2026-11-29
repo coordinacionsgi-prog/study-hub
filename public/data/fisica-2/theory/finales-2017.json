@@ -1,0 +1,42 @@
+{
+  "thesis": "Dos finales de diciembre de 2017. El del 05/12 trae al pie las respuestas de la cátedra; el del 12/12 viene solo con la resolución, así que los datos salen de ahí. Mezclan ejercicios numéricos con preguntas de verdadero o falso y de justificar.",
+  "examTip": "En las de V/F sobre inducción, acordate: la fem depende de cómo CAMBIA el flujo, no de cuánto vale. Puede haber fem con flujo nulo en un instante, y la inductancia de un solenoide depende solo de su geometría.",
+  "concepts": [
+    "ΔU = n·cv·ΔT",
+    "Trabajo como área de un trapecio",
+    "η real = fracción de Carnot",
+    "Kirchhoff con voltímetro y amperímetro",
+    "Fuerza sobre conductor curvo",
+    "Ley de Lenz y conservación de la energía",
+    "Fasores RL",
+    "Campo de hilos semi-infinitos y semicircunferencia",
+    "Dieléctrico en capacitores en serie"
+  ],
+  "sections": [
+    {
+      "h": "Final 05/12/2017 (con respuestas de la cátedra)",
+      "p": "1) 2 moles (cv = 3R/2) de A a B por una recta: la energía interna baja 3,24 kJ y la temperatura queda en 2/3; PA = 130 kPa y PB = 216 kPa: calor. 2) Motor real entre 300 K y 450 K con 3/4 del rendimiento de Carnot: trabajo por cada 60 kJ cedidos. 3) Circuito con amperímetro (2 A) y voltímetro (12 V), R₁ = 3 Ω, R₂ = 4 Ω, ε₂ = 18 V, ε₃ = 16 V: ε₁ y R₃. 4) Conductor con un cuarto de circunferencia de radio R en B = |B|·k̂ con corriente I: fuerza sobre la parte curva. 5) Cuáles dos afirmaciones de inducción son falsas. 6) R = 10 Ω disipa 0,9 W y el voltímetro sobre L marca 4 V a 50 Hz: ε(t); en resonancia con L = 23,9 mH y Vef = 5 V: lectura del voltímetro.",
+      "easy": "1: primero sacás las temperaturas con ΔU, después los volúmenes con P·V = nRT, y el trabajo es el área bajo la recta. 6: con VR y VL armás el triángulo de tensiones; el ángulo es el desfase.",
+      "steps": [
+        "1) ΔU = n·cv·(TB − TA) = −3·R·TA/3 → TA = 389,89 K, TB = 259,93 K. VA = 49,85 ℓ, VB = 20,00 ℓ. W = (130 + 216)/2 kPa × (VB − VA) = -5.163 J (compresión). Q = ΔU + W = -8.403,4 J (respuesta de la cátedra: −8.403,5 J).",
+        "2) η = 3/4 × (1 − 300/450) = 1/4 → QC = 60/(1 − 1/4) = 80 kJ → W = 20 kJ.",
+        "3) Con el voltímetro sobre la rama de ε₂ y R₂: 12 = 18 − 4·i₂ → i₂ = 1,5 A. Malla I: ε₁ = 6 V. Nodo: i₃ = −0,5 A. Malla II: R₃ = 8 Ω (respuestas de la cátedra).",
+        "4) dF = I·dl × B integrado sobre el cuarto de circunferencia: F = I·|B|·R·(−1; −1; 0), igual que si fuera el segmento recto que une los extremos.",
+        "5) Falsas: «la fem es proporcional al flujo» (depende de su variación) y «la inductancia de un solenoide es proporcional a la variación de la corriente» (depende solo de la geometría). Verdaderas: puede haber fem con flujo nulo en un instante, y la ley de Lenz expresa la conservación de la energía.",
+        "6) Ief = √(0,9/10) = 0,3 A → VR = 3 V; con VL = 4 V, Vef = 5 V y φ = arccos(3/5) = 0,295·π → ε(t) = 5√2·sen(100π·t + 0,295π) V. En resonancia I = 5/10 = 0,5 A → VL = I·XL = 3,75 V."
+      ]
+    },
+    {
+      "h": "Final 12/12/2017 (resolución sin enunciado)",
+      "p": "Los datos salen de la resolución. 1) Ciclo A (450 ℓ; 150 kPa) → B (450; 120) → C sobre una recta que pasa por el origen → A: V/F. 2) Hilo semi-infinito, semicircunferencia de R = 0,4 m y otro semi-infinito alineado con el centro, con 2 A; un protón pasa por el centro a 2·10⁻² m/s: aceleración. 3) C₁ = 0,5 µF y C₂ = 0,8 µF en serie a 100 V: εr del dieléctrico en C₂ para que la capacidad total sea C₂/2; y la carga de polarización si C₁ lleva un dieléctrico εr = 12. 4) Dos hilos paralelos con P a D/3 del primero y 2D/3 del segundo: relación λ₂/λ₁ para que E(P) = 0. 6) Una resistencia de 484 Ω a 220 V/50 Hz; se cambia por 450 Ω en serie con un capacitor y la potencia baja a la mitad: C.",
+      "easy": "El hilo alineado con el punto no aporta campo (dl paralelo a r). En dos hilos paralelos, el campo de cada uno cae como 1/distancia: el más lejano necesita más carga para empatar.",
+      "steps": [
+        "1) C está en la recta P = (120/450)·V → VC = 562,5 ℓ. WAB = 0 (isocora): «WAB > 0» es F. ΔU no depende del camino: «UABC > UAC» es F. TB < TA → «ΔUAB < 0» es V. «W ciclo = WCA + QAB» es F (es WBC + WCA). «η = 1 − TB/TC» es F (solo vale para Carnot).",
+        "2) B = µ₀I/(4πR)·(1 + π) = 2,07 µT en +k̂ (el hilo alineado no aporta). a = q·v·B/m = 3,97 m/s² en −ĵ.",
+        "3) 1/0,5 + 1/(0,8·εr) = 1/0,4 → εr = 2,5. Con εr = 12 en C₁: C₁ = 6 µF → C = 0,706 µF → Q = 70,6 µC; carga de polarización = (1 − 1/εr)·Q = 64,7 µC.",
+        "4) Cada hilo empuja a P alejándolo (si son positivos): 2Kλ₁/(D/3) = 2Kλ₂/(2D/3) → λ₂ = 2λ₁, con el MISMO signo. La resolución llega a λ₂ = −2λ₁ por un error de signo en las componentes: con signos opuestos los dos campos apuntarían igual y se sumarían.",
+        "6) P₁ = 220²/484 = 100 W. Con la mitad: I = √(50/450) = 0,333 A → VR = 150 V → VC = √(220² − 150²) = 160,93 V → XC = 482,8 Ω → C = 6,59 µF."
+      ]
+    }
+  ]
+}
