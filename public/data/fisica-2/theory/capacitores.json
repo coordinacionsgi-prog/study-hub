@@ -1,0 +1,65 @@
+{
+  "thesis": "Un capacitor guarda carga y energía en el campo entre dos conductores: C = Q/V. Un dieléctrico entre las placas multiplica la capacidad por su constante κ. La corriente es carga en movimiento; la resistencia depende del material, del largo, de la sección y de la temperatura.",
+  "examTip": "Capacitores y resistencias se combinan al revés: los capacitores en paralelo se suman y en serie van como 1/C; las resistencias en serie se suman y en paralelo van como 1/R.",
+  "concepts": [
+    "C = Q/V",
+    "Placas paralelas ε₀·S/d",
+    "Serie y paralelo",
+    "Dieléctrico κ",
+    "Vectores D y P",
+    "Energía ½·C·V²",
+    "Densidad de energía ½·ε₀·E²",
+    "Capacitor cilíndrico y esférico",
+    "Corriente y densidad J",
+    "Resistividad y R(T)",
+    "Ley de Ohm"
+  ],
+  "sections": [
+    {
+      "h": "Capacitores",
+      "p": "Placas paralelas: C = ε₀·S/d (con dieléctrico, κ·ε₀·S/d). Paralelo: Ceq = ΣCᵢ (misma tensión). Serie: 1/Ceq = Σ1/Cᵢ (misma carga). Energía: U = ½·C·V² = Q²/(2C); densidad de energía del campo: u = ½·ε₀·E². Con dieléctrico: D = ε₀·E + P, donde P es la polarización del material. Cilíndrico: C = 2π·ε₀·L / ln(b/a). Esférico: C = 4π·ε₀·a·b / (b − a).",
+      "easy": "Paralelo suma capacidades; serie las achica.",
+      "tables": [
+        {
+          "title": "Capacitores vs resistencias",
+          "head": [
+            "",
+            "Serie",
+            "Paralelo"
+          ],
+          "rows": [
+            [
+              "Capacitores",
+              "1/C = Σ 1/Cᵢ",
+              "C = Σ Cᵢ"
+            ],
+            [
+              "Resistencias",
+              "R = Σ Rᵢ",
+              "1/R = Σ 1/Rᵢ"
+            ]
+          ],
+          "strong": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejemplo propio · placas paralelas",
+      "p": "Placas de 100 cm² separadas 1 mm, cargadas a 100 V.",
+      "easy": "Primero la capacidad, después la energía.",
+      "steps": [
+        "C = 8,854 × 10⁻¹² × 0,01 / 0,001 = 88,5 pF.",
+        "U = ½ × C × 100² = 4,43 × 10⁻⁷ J.",
+        "Con un dieléctrico de κ = 4: C = 354 pF.",
+        "2 µF y 3 µF: en serie 1,2 µF; en paralelo 5 µF."
+      ]
+    },
+    {
+      "h": "Corriente y resistencia",
+      "p": "I = dQ/dt (ampere). Densidad de corriente J = I/S = n·q·vd. R = ρ·L/S, y con la temperatura R(T) = R₀·[1 + α·(T − T₀)]. Ley de Ohm: V = I·R. Potencia disipada: P = V·I = I²·R = V²/R (efecto Joule).",
+      "easy": "Más largo, más resistencia; más grueso, menos."
+    }
+  ]
+}

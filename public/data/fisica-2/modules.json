@@ -1,0 +1,62 @@
+[
+  {
+    "id": "calorimetria",
+    "title": "Temperatura y calorimetría",
+    "unidad": "Termodinámica",
+    "description": "Ley cero, dilatación, calor sensible y latente, equivalente en agua; ejercicios 1, 4 y 6 de la guía."
+  },
+  {
+    "id": "transmision",
+    "title": "Transmisión del calor",
+    "unidad": "Termodinámica",
+    "description": "Conducción, resistencias térmicas en serie y paralelo, convección y radiación; ejercicios 8, 11, 14, 16, 18 y 19."
+  },
+  {
+    "id": "gases",
+    "title": "Gases ideales y primer principio",
+    "unidad": "Termodinámica",
+    "description": "P·V = n·R·T, trabajo, ΔU = Q − W y las cuatro transformaciones; ejercicios 20, 22 y 23."
+  },
+  {
+    "id": "maquinas",
+    "title": "Máquinas térmicas y Carnot",
+    "unidad": "Termodinámica",
+    "description": "Rendimiento, refrigeradores, segundo principio y Carnot; ejercicios 31, 32 y 34."
+  },
+  {
+    "id": "electrostatica",
+    "title": "Electrostática",
+    "unidad": "Electricidad",
+    "description": "Coulomb, campo, Gauss, potencial y dipolo; pregunta 5 del cuestionario 1."
+  },
+  {
+    "id": "capacitores",
+    "title": "Capacitores y corriente",
+    "unidad": "Electricidad",
+    "description": "Capacidad, serie y paralelo, dieléctricos, energía, resistividad y Ohm."
+  },
+  {
+    "id": "magnetismo",
+    "title": "Campo magnético",
+    "unidad": "Magnetismo",
+    "description": "Fuerza de Lorentz, trayectorias, Biot-Savart, Ampère y tabla de campos."
+  },
+  {
+    "id": "induccion",
+    "title": "Inducción electromagnética",
+    "unidad": "Magnetismo",
+    "description": "Faraday, Lenz, fem de movimiento, inductancia y energía en bobinas."
+  },
+  {
+    "id": "alterna",
+    "title": "Corriente alterna",
+    "unidad": "Circuitos",
+    "description": "RC, RL y RLC, triángulos de tensiones, impedancias y potencias, resonancia."
+  },
+  {
+    "id": "parcial",
+    "title": "1er parcial resuelto",
+    "unidad": "Exámenes",
+    "description": "Los cinco ejercicios del 1er parcial: selector, espira, varilla, carga inducida y RLC."
+  }
+]

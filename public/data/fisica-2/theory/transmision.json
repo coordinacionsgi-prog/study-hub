@@ -1,0 +1,105 @@
+{
+  "thesis": "El calor viaja por conducción (a través de un sólido, Ley de Fourier), por convección (lo arrastra un fluido) y por radiación (ondas electromagnéticas, sin medio). En régimen estacionario la potencia que atraviesa cada capa es la misma, y las capas se combinan como resistencias eléctricas.",
+  "examTip": "Pensá cada capa como una resistencia térmica R = L/(λ·S): en serie se suman (paredes con revestimiento), en paralelo se combinan como 1/R (puerta y ventana en la misma pared). Φ = ΔT / Req.",
+  "concepts": [
+    "Conducción (Fourier)",
+    "Conductividad λ",
+    "Resistencia térmica",
+    "Serie y paralelo",
+    "Régimen estacionario",
+    "Convección h·S·ΔT",
+    "Radiación (Stefan-Boltzmann)",
+    "Emisividad",
+    "Cuerpo negro",
+    "Flujo radial en caños"
+  ],
+  "sections": [
+    {
+      "h": "Las tres formas",
+      "p": "Conducción: Φ = λ·S·ΔT / L, con λ en W/m·K. Resistencia térmica: R = L / (λ·S) en K/W, así Φ = ΔT / R. Convección: Φ = h·S·(Ts − T∞). Radiación: Φ = e·σ·S·(Ts⁴ − Te⁴) con σ = 5,67 × 10⁻⁸ W/m²K⁴ y temperaturas en kelvin. Caño cilíndrico: Φ = 2π·λ·L·ΔT / ln(Rext / Rint).",
+      "easy": "Conducción por el material, convección por el fluido, radiación por el aire o el vacío.",
+      "tables": [
+        {
+          "title": "Analogía eléctrica",
+          "head": [
+            "Térmico",
+            "Eléctrico"
+          ],
+          "rows": [
+            [
+              "ΔT",
+              "ΔV"
+            ],
+            [
+              "Φ (W)",
+              "I (A)"
+            ],
+            [
+              "R = L/(λ·S)",
+              "R = ρ·L/S"
+            ],
+            [
+              "Capas una tras otra: se suman",
+              "Serie"
+            ],
+            [
+              "Caminos lado a lado: 1/R = Σ 1/Rᵢ",
+              "Paralelo"
+            ]
+          ],
+          "strong": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejercicio 8 · pared de poliestireno",
+      "p": "S = 4 m², 3 cm de poliestireno (λ = 0,01 W/m°C), caras a 5 °C y 25 °C.",
+      "easy": "Aplicás Fourier y después multiplicás por los segundos del día.",
+      "steps": [
+        "Φ = 0,01 × 4 × 20 / 0,03 = 26,7 W.",
+        "En un día: 26,67 × 86.400 s ≈ 2.304.000 J ≈ 551 kcal (la guía da ≈ 552 kcal por redondeo).",
+        "R = 0,03 / (0,01 × 4) = 0,75 K/W."
+      ]
+    },
+    {
+      "h": "Ejercicio 11 · varilla cobre-acero en serie",
+      "p": "S = 0,5 cm², 1 m de cobre (λ = 0,92 cal/s·cm·°C) desde 100 °C y acero (0,12) hasta 0 °C; la unión queda a 60 °C.",
+      "easy": "Por las dos varillas pasa la misma potencia.",
+      "steps": [
+        "Por el cobre: Φ = 0,92 × 0,5 × (100 − 60) / 100 = 0,184 cal/s ≈ 0,77 W.",
+        "Por el acero pasa lo mismo: L₂ = 0,12 × 0,5 × 60 / 0,184 = 19,6 cm.",
+        "Si se agrega una tercera varilla en paralelo, la potencia total aumenta (baja Req), pero la temperatura de la unión no cambia."
+      ]
+    },
+    {
+      "h": "Ejercicio 14 · aislar para gastar 40 %",
+      "p": "Pared de 30 cm con λ = 0,6 W/mK; se reviste con corcho (λ = 0,04). Se quiere que la potencia baje al 40 %.",
+      "easy": "Si la potencia baja al 40 %, la resistencia total tiene que ser 2,5 veces mayor.",
+      "steps": [
+        "R de la pared por m²: 0,3 / 0,6 = 0,50 m²K/W → total necesario: 1,25 m²K/W.",
+        "El corcho aporta 0,75 → e = 0,75 × 0,04 = 3 cm."
+      ]
+    },
+    {
+      "h": "Ejercicio 16 · conducción + convección",
+      "p": "Plancha de acero de 2 cm (λ = 20 W/mK) que recibe 10⁵ W/m² y los disipa por convección (h = 500 W/m²K) a un fluido a 50 °C.",
+      "easy": "El mismo flujo atraviesa la plancha y sale por convección.",
+      "steps": [
+        "Convección: T₂ = 50 + 10⁵ / 500 = 250 °C.",
+        "Conducción: T₁ = T₂ + 10⁵ × 0,02 / 20 = 350 °C."
+      ]
+    },
+    {
+      "h": "Ejercicios 18 y 19 · radiación",
+      "p": "Ejercicio 18: un cubo de 0,5 m a 34 °C en un recinto a 10 °C, e = 0,8, h = 14 W/m²K. Ejercicio 19: el Sol a Teff = 5.770 K.",
+      "easy": "En radiación las temperaturas van SIEMPRE en kelvin y a la cuarta.",
+      "steps": [
+        "Cubo: S = 6 × 0,25 = 1,5 m². Convección: 14 × 1,5 × 24 = 504 W. Radiación: 0,8 × σ × 1,5 × (307,15⁴ − 283,15⁴) ≈ 168 W.",
+        "Luminosidad solar: L = 4πR²·σ·T⁴ = 3,826 × 10²⁶ W (con R = 696.000 km; con 700.000 km daría ≈ 3,87 × 10²⁶ W).",
+        "Constante solar: S = L / (4π·d²) con d = 1,496 × 10¹¹ m → ≈ 1.360 W/m²."
+      ]
+    }
+  ]
+}

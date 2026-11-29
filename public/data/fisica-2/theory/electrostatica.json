@@ -1,0 +1,78 @@
+{
+  "thesis": "Las cargas del mismo signo se repelen y las de signo opuesto se atraen con una fuerza que cae con el cuadrado de la distancia (Coulomb). El campo eléctrico es la fuerza por unidad de carga; el potencial, la energía por unidad de carga. Gauss permite calcular campos con mucha simetría contando la carga encerrada.",
+  "examTip": "Si te piden la fuerza a otra distancia, no hace falta calcular las cargas: F es proporcional a 1/d². A mitad de distancia, cuatro veces la fuerza.",
+  "concepts": [
+    "Conductor y aislante",
+    "Electrización por frotamiento, contacto, inducción",
+    "Ley de Coulomb",
+    "k = 8,99 × 10⁹ N·m²/C²",
+    "Campo eléctrico",
+    "Superposición",
+    "Flujo y Ley de Gauss",
+    "Dipolo y torque",
+    "Conductores en equilibrio",
+    "Potencial y energía",
+    "E = −∇V"
+  ],
+  "sections": [
+    {
+      "h": "Cargas, Coulomb y campo",
+      "p": "Un cuerpo es negativo si tiene más electrones que protones y positivo si le faltan. En un conductor las cargas se mueven libremente; en un aislante no. Un aislante se carga por frotamiento; un conductor, por contacto o por inducción con conexión a tierra. F = k·q₁·q₂ / r² con k = 1/(4πε₀) = 8,99 × 10⁹ N·m²/C². Campo: E = F/q; de una carga puntual E = k·q/r², alejándose de las positivas. Varios campos se suman como vectores.",
+      "easy": "Coulomb: producto de cargas sobre distancia al cuadrado."
+    },
+    {
+      "h": "Gauss y campos típicos",
+      "p": "ΦE = ∮E·dS = Qenc / ε₀. Sirve cuando hay simetría: esférica, cilíndrica o plana.",
+      "easy": "Elegí una superficie donde E sea constante y perpendicular, y despejás.",
+      "tables": [
+        {
+          "title": "Campos para recordar",
+          "head": [
+            "Distribución",
+            "Campo"
+          ],
+          "rows": [
+            [
+              "Carga puntual o esfera (afuera)",
+              "E = k·Q / r²"
+            ],
+            [
+              "Hilo infinito (λ)",
+              "E = λ / (2π·ε₀·r)"
+            ],
+            [
+              "Plano infinito (σ)",
+              "E = σ / (2ε₀)"
+            ],
+            [
+              "Entre placas paralelas",
+              "E = σ / ε₀"
+            ],
+            [
+              "Dentro de un conductor en equilibrio",
+              "E = 0"
+            ]
+          ],
+          "strong": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Potencial, energía y dipolo",
+      "p": "Energía de dos cargas: U = k·q₁·q₂ / r. Potencial: V = k·q / r (escalar, se suman sin vectores). ΔV = −∫E·dl, y al revés E = −∇V: el campo apunta hacia donde baja el potencial. Trabajo para llevar q de A a B: W = q·(VB − VA). Dipolo en un campo uniforme: fuerza neta nula pero torque τ = p × E, que lo alinea con el campo. En un conductor cargado toda la carga queda en la superficie y el volumen es equipotencial.",
+      "easy": "El potencial se suma como número; el campo, como flecha."
+    },
+    {
+      "h": "Cuestionario 1 · pregunta 5",
+      "p": "Dos cargas a 1 cm se repelen con 1,6 N.",
+      "easy": "La fuerza va con 1/d²: más lejos, mucho menos fuerza.",
+      "steps": [
+        "a) Para F = 0,1 N: d = 1 cm × √(1,6/0,1) = 4 cm.",
+        "b) A la mitad de distancia: F = 1,6 × 4 = 6,4 N.",
+        "c) Si son iguales: q = √(F·d²/k) = √(1,6 × 10⁻⁴ / 8,99 × 10⁹) ≈ 133 nC."
+      ]
+    }
+  ]
+}

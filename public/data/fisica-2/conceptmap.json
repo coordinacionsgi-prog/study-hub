@@ -1,0 +1,155 @@
+{
+  "intro": "La materia tiene dos mitades. Termodinámica: qué es el calor, cómo se mide (calorimetría), cómo viaja (conducción, convección, radiación) y cómo se convierte en trabajo (gases, primer principio, máquinas y Carnot). Electromagnetismo: cargas quietas (electrostática y capacitores), cargas que se mueven (corriente), el campo magnético que generan, la inducción cuando ese campo cambia y, al final, los circuitos de alterna.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Calorimetría",
+      "subtitle": "m·c·ΔT y m·L",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n2",
+      "x": 290,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Transmisión",
+      "subtitle": "Fourier, h·S·ΔT, σT⁴",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n3",
+      "x": 540,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Gases y 1er principio",
+      "subtitle": "ΔU = Q − W",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n4",
+      "x": 540,
+      "y": 200,
+      "w": 200,
+      "h": 90,
+      "title": "Máquinas",
+      "subtitle": "η = 1 − TF/TC",
+      "color": "#8a9a5b"
+    },
+    {
+      "id": "n5",
+      "x": 40,
+      "y": 340,
+      "w": 200,
+      "h": 90,
+      "title": "Electrostática",
+      "subtitle": "Coulomb, Gauss, V",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n6",
+      "x": 290,
+      "y": 340,
+      "w": 200,
+      "h": 90,
+      "title": "Capacitores y corriente",
+      "subtitle": "C = Q/V, R = ρL/S",
+      "color": "#4bb3c7"
+    },
+    {
+      "id": "n7",
+      "x": 540,
+      "y": 340,
+      "w": 200,
+      "h": 90,
+      "title": "Campo magnético",
+      "subtitle": "q·v × B, Biot-Savart",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n8",
+      "x": 540,
+      "y": 500,
+      "w": 200,
+      "h": 90,
+      "title": "Inducción",
+      "subtitle": "Faraday y Lenz",
+      "color": "#d9739b"
+    },
+    {
+      "id": "n9",
+      "x": 290,
+      "y": 500,
+      "w": 200,
+      "h": 90,
+      "title": "Alterna",
+      "subtitle": "Z, φ, P-Q-S",
+      "color": "#7c7fd9"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n5",
+      "n6"
+    ],
+    [
+      "n6",
+      "n7"
+    ],
+    [
+      "n7",
+      "n8"
+    ],
+    [
+      "n8",
+      "n9"
+    ],
+    [
+      "n6",
+      "n9"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Calor vs temperatura",
+      "El calor es energía en tránsito; la temperatura mide el estado. Durante un cambio de fase entra calor y la temperatura no se mueve."
+    ],
+    [
+      "Conducción vs radiación",
+      "La conducción depende de ΔT y necesita un medio; la radiación depende de T⁴ (en kelvin) y funciona en el vacío."
+    ],
+    [
+      "Isotérmica vs adiabática",
+      "En la isotérmica ΔU = 0 y Q = W; en la adiabática Q = 0 y W = −ΔU, por eso la curva cae más empinada en el plano PV."
+    ],
+    [
+      "Campo eléctrico vs magnético",
+      "E empuja cargas quietas o en movimiento y hace trabajo; B solo actúa sobre cargas en movimiento y nunca hace trabajo."
+    ],
+    [
+      "Capacitores vs resistencias",
+      "Se combinan al revés: los capacitores en paralelo se suman; las resistencias, en serie."
+    ],
+    [
+      "Circuito inductivo vs capacitivo",
+      "XL > XC: la tensión adelanta a la corriente. XC > XL: la atrasa. Iguales: resonancia."
+    ]
+  ]
+}

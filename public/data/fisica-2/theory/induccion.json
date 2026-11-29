@@ -1,0 +1,39 @@
+{
+  "thesis": "Cuando cambia el flujo magnético a través de un circuito aparece una fem inducida (Faraday), y el sentido de la corriente inducida es el que se opone al cambio que la produjo (Lenz). Una bobina se opone a los cambios de su propia corriente: eso es la inductancia.",
+  "examTip": "Para el sentido aplicá Lenz en dos pasos: ¿el flujo aumenta o disminuye? Si aumenta, el campo inducido se opone al original; si disminuye, lo acompaña. Después, la mano derecha te da el sentido de la corriente.",
+  "concepts": [
+    "Ley de Faraday",
+    "Ley de Lenz",
+    "fem de movimiento B·l·v",
+    "Carga inducida Q = ΔΦ/R",
+    "Autoinductancia L = N·Φ/i",
+    "fem = −L·di/dt",
+    "Inductancia mutua",
+    "Henry",
+    "Energía ½·L·i²"
+  ],
+  "sections": [
+    {
+      "h": "Faraday, Lenz y fem de movimiento",
+      "p": "fem = −N·dΦB/dt. Con flujos inicial y final: |fem| = |ΦF − ΦI| / Δt. La corriente inducida vale i = fem / R y la carga que circula, Q = ΔΦ / R (no depende de lo rápido que cambie el flujo). Fem de movimiento: fem = ∫(v × B)·dl; para una varilla de largo l que se mueve perpendicular a B, fem = B·l·v.",
+      "easy": "Sin cambio de flujo no hay fem; el signo menos es Lenz."
+    },
+    {
+      "h": "Inductancia y energía",
+      "p": "Autoinductancia: L = N·ΦB / i, en henry (Wb/A = V·s/A); fem = −L·di/dt. Inductancia mutua: M = N₂·Φ₂ / i₁. Energía almacenada en una bobina: U = ½·L·i².",
+      "easy": "La bobina es la «inercia» de la corriente.",
+      "steps": [
+        "Ejemplo propio: una bobina de 0,4 H con 2 A guarda U = ½ × 0,4 × 2² = 0,8 J."
+      ]
+    },
+    {
+      "h": "Del 1er parcial · varilla que acelera y espira que sale del campo",
+      "p": "Varilla de 0,4 m sobre rieles en B = 20 G (2 mT) que parte del reposo con a = 0,2 m/s², R = 2 Ω. Espira cuadrada de 10 cm en B = 1 mT con R = 1 Ω.",
+      "easy": "Si la velocidad crece con t, la fem también.",
+      "steps": [
+        "Varilla: v = a·t → fem = B·l·a·t = 2 × 10⁻³ × 0,4 × 0,2 · t = 1,6 × 10⁻⁴·t V, e i = fem/R = 8 × 10⁻⁵·t A. El sentido lo da Lenz: el área encerrada crece, así que la corriente genera un campo opuesto a B.",
+        "Espira: si el flujo pasa de B·a² a 0, Q = ΔΦ/R = 10⁻³ × 0,01 / 1 = 1 × 10⁻⁵ C. Si la espira se mueve sin que cambie el flujo que la atraviesa, Q = 0."
+      ]
+    }
+  ]
+}

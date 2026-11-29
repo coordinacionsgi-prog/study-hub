@@ -1,0 +1,94 @@
+{
+  "thesis": "La temperatura mide la agitación térmica; el calor es energía que pasa de un cuerpo a otro por diferencia de temperatura. En un calorímetro ideal todo el calor que cede uno lo absorbe otro: ΣQ = 0. Si hay cambio de fase, la temperatura se queda quieta mientras el calor latente funde o evapora.",
+  "examTip": "Antes de igualar calores, verificá si alcanza el calor para fundir todo el hielo. Si no alcanza, el equilibrio queda a 0 °C con mezcla de agua y hielo.",
+  "concepts": [
+    "Ley cero",
+    "Escalas Celsius, Kelvin",
+    "Dilatación lineal y volumétrica (β = 3α)",
+    "Calor específico",
+    "Capacidad calorífica",
+    "Equivalente en agua",
+    "Calor latente",
+    "Curva de calentamiento",
+    "Cp y Cv",
+    "Caloría y joule"
+  ],
+  "sections": [
+    {
+      "h": "Ley cero y temperatura",
+      "p": "Si A está en equilibrio térmico con C y B también lo está con C, entonces A y B están en equilibrio entre sí: eso permite usar termómetros. T[K] = T[°C] + 273,15; una diferencia de 1 °C es igual a 1 K. Dilatación: ΔL = α·L₀·ΔT, ΔS = 2α·S₀·ΔT y ΔV = β·V₀·ΔT con β = 3α.",
+      "easy": "Un termómetro funciona porque se pone en equilibrio con lo que mide (ley cero)."
+    },
+    {
+      "h": "Calor sensible y latente",
+      "p": "Q = m·c·ΔT cuando cambia la temperatura; Q = m·L cuando cambia de fase a temperatura constante. Agua: c = 1 cal/g°C, hielo 0,5 cal/g°C, Lf = 80 cal/g. 1 cal = 4,186 J. La capacidad calorífica de un recipiente se expresa como equivalente en agua: los gramos de agua que absorben el mismo calor (E = m·c / cagua).",
+      "easy": "Si cambia la temperatura usás m·c·ΔT; si cambia de estado, m·L.",
+      "tables": [
+        {
+          "title": "Datos típicos de la guía",
+          "head": [
+            "Sustancia",
+            "c [cal/g°C]",
+            "Dato extra"
+          ],
+          "rows": [
+            [
+              "Agua líquida",
+              "1",
+              "Lf = 80 cal/g"
+            ],
+            [
+              "Hielo",
+              "0,5",
+              "funde a 0 °C"
+            ],
+            [
+              "Zinc",
+              "0,1",
+              "—"
+            ],
+            [
+              "Hierro",
+              "0,113",
+              "—"
+            ]
+          ],
+          "strong": [
+            0
+          ],
+          "note": "1 cal = 4,186 J."
+        }
+      ]
+    },
+    {
+      "h": "Ejercicio 1 de la guía · calorímetro de zinc",
+      "p": "Calorímetro con equivalente en agua 20 g, 100 g de agua a 20 °C; se agregan 50 g de X a 90 °C y el equilibrio queda en 24 °C.",
+      "easy": "Lo que gana el agua (más el recipiente) lo pierde la sustancia.",
+      "steps": [
+        "Calor absorbido: (100 + 20) × 1 × (24 − 20) = 480 cal.",
+        "cX = 480 / (50 × 66) = 0,145 cal/g°C (guía: 0,145).",
+        "Masa del zinc: m = E / c = 20 / 0,1 = 200 g. De hierro: 20 / 0,113 = 177 g para que nada cambie."
+      ]
+    },
+    {
+      "h": "Ejercicio 4 · calor con una resistencia",
+      "p": "Calorímetro con equivalente 30 g y 200 g de sustancia; una potencia de 20 W durante 3 minutos la lleva de 17,6 °C a 22,5 °C.",
+      "easy": "Potencia × tiempo da la energía; pasala a calorías.",
+      "steps": [
+        "Q = 20 W × 180 s = 3.600 J = 860,0 cal.",
+        "(200·c + 30) × 4,9 = 860,0 → c = 0,73 cal/g°C."
+      ]
+    },
+    {
+      "h": "Ejercicio 6 · agua con hielo",
+      "p": "250 g de agua a 20 °C y 100 g de hielo a −10 °C en un recipiente ideal.",
+      "easy": "Primero mirá cuánto calor hay disponible antes de suponer que se funde todo.",
+      "steps": [
+        "Llevar el hielo a 0 °C: 100 × 0,5 × 10 = 500 cal.",
+        "El agua puede ceder hasta llegar a 0 °C: 250 × 1 × 20 = 5.000 cal.",
+        "Sobran 4.500 cal para fundir: 56,25 g < 100 g, así que no se funde todo.",
+        "Estado final a 0 °C: 306,25 g de agua líquida y 43,75 g de hielo."
+      ]
+    }
+  ]
+}

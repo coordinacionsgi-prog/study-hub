@@ -1,0 +1,79 @@
+{
+  "thesis": "En alterna la resistencia no desfasa, la bobina hace que la tensión adelante a la corriente y el capacitor que la atrase. Todo se resuelve con tres triángulos semejantes: de tensiones, de impedancias (dividiendo por I) y de potencias (multiplicando por I). En resonancia XL = XC, la impedancia es mínima y la potencia activa máxima.",
+  "examTip": "Con el factor de potencia cos φ = R/Z y una reactancia, sacás todo el triángulo: tg φ = X/R. Y para resonancia, C = 1/(ω²·L).",
+  "concepts": [
+    "Valor eficaz = máx/√2",
+    "Reactancia inductiva XL = ω·L",
+    "Reactancia capacitiva XC = 1/(ω·C)",
+    "Impedancia Z",
+    "Ángulo de desfase φ",
+    "Triángulos de tensiones, impedancias, potencias",
+    "Potencia activa P (W)",
+    "Reactiva Q (VAr)",
+    "Aparente S (VA)",
+    "Factor de potencia",
+    "Resonancia ω₀ = 1/√(L·C)"
+  ],
+  "sections": [
+    {
+      "h": "Circuitos RC, RL y RLC",
+      "p": "ω = 2π·f. XL = ω·L, XC = 1/(ω·C). RLC serie: Z = √(R² + (XL − XC)²), φ = arctg((XL − XC)/R). Si XL > XC el circuito es inductivo: la tensión adelanta a la corriente, i(t) = Imáx·sen(ωt − φ). Si XC > XL es capacitivo: la tensión atrasa, i(t) = Imáx·sen(ωt + φ). Triángulo de tensiones: V = √(VR² + (VL − VC)²); dividiendo por I sale el de impedancias.",
+      "easy": "Bobina: tensión adelante. Capacitor: tensión atrás."
+    },
+    {
+      "h": "Potencias",
+      "p": "Valores eficaces: Ief = Imáx/√2, Vef = Vmáx/√2 (son los que leen el amperímetro y el voltímetro).",
+      "easy": "S es la hipotenusa: S² = P² + Q².",
+      "tables": [
+        {
+          "title": "Triángulo de potencias",
+          "head": [
+            "Potencia",
+            "Fórmula",
+            "Unidad",
+            "Qué es"
+          ],
+          "rows": [
+            [
+              "Activa P",
+              "Vef·Ief·cos φ = Ief²·R",
+              "W",
+              "Se transforma en calor en la resistencia"
+            ],
+            [
+              "Reactiva Q",
+              "Vef·Ief·sen φ = Ief²·(XL − XC)",
+              "VAr",
+              "Va y viene entre el generador y la bobina o el capacitor"
+            ],
+            [
+              "Aparente S",
+              "Vef·Ief = Ief²·Z",
+              "VA",
+              "La total que llevan los conductores"
+            ]
+          ],
+          "strong": [
+            0
+          ],
+          "note": "Con valores máximos: P = ½·Vmáx·Imáx·cos φ."
+        }
+      ]
+    },
+    {
+      "h": "Resonancia",
+      "p": "Ocurre cuando XL = XC: ω₀ = 1/√(L·C), f₀ = ω₀/2π. Ahí Z = R (mínima), la corriente es máxima, φ = 0 y la potencia activa es máxima. Si f resonancia < f trabajo el circuito es inductivo; si f resonancia > f trabajo, capacitivo.",
+      "easy": "En resonancia la bobina y el capacitor se cancelan y queda solo R."
+    },
+    {
+      "h": "Del 1er parcial · RL y luego RLC en resonancia",
+      "p": "Bobina de L = 0,4 H y resistencia con ω = 200 s⁻¹ y cos φ = 0,6; después se agrega un capacitor para llevarlo a resonancia.",
+      "easy": "Con cos φ = 3/5, el triángulo es el 3-4-5.",
+      "steps": [
+        "XL = 200 × 0,4 = 80 Ω; cos φ = 0,6 → tg φ = 4/3 → R = XL / tg φ = 60 Ω y Z = 100 Ω.",
+        "Resonancia: XC = XL → C = 1/(ω²·L) = 1/(200² × 0,4) = 62,5 µF.",
+        "Ejemplo propio con Vef = 100 V (antes del capacitor): I = 1 A, P = 60 W, Q = 80 VAr, S = 100 VA. Con el capacitor en resonancia, Z = 60 Ω e I sube a 1,67 A."
+      ]
+    }
+  ]
+}

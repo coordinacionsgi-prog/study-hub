@@ -1,0 +1,58 @@
+{
+  "thesis": "El 1er parcial cubre electromagnetismo: fuerza sobre cargas (selector de velocidades), campo de corrientes (Biot-Savart en una espira), inducción (Faraday-Lenz con una varilla y una espira) y alterna (RL y resonancia). Acá están los cinco ejercicios resueltos.",
+  "examTip": "En casi todos los ejercicios te piden también el SENTIDO (de B, de la corriente o de la fuerza): dibujá los ejes y aplicá la regla de la mano derecha antes de escribir números.",
+  "concepts": [
+    "Selector de velocidades",
+    "Biot-Savart en semicircunferencias",
+    "fem de movimiento",
+    "Q = ΔΦ/R",
+    "Factor de potencia",
+    "Resonancia"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 1 · selector de velocidades",
+      "p": "Una partícula positiva se mueve en +x; E = 2 kV/m apunta en −y y B = 0,4 T.",
+      "easy": "Para que pase sin desviarse, la fuerza magnética tiene que anular a la eléctrica.",
+      "steps": [
+        "q·E = q·v·B → v = E/B = 5.000 m/s.",
+        "La fuerza eléctrica apunta en −y; la magnética debe apuntar en +y. Con v en +x, v × B apunta a +y si B apunta en −z (entrante, ⊗)."
+      ]
+    },
+    {
+      "h": "Ejercicio 2 · espira con corriente repartida",
+      "p": "Espira de radio 1 m; entra i = 100 mA que se reparte 0,7·i por la mitad de arriba y 0,3·i por la de abajo; los cables rectos están alineados con el centro.",
+      "easy": "Cada semicircunferencia aporta µ₀·I/(4R), en sentidos opuestos.",
+      "steps": [
+        "Los cables rectos no aportan: el centro está sobre su misma línea (dl × r = 0).",
+        "B = µ₀·(0,7 − 0,3)·i / (4R) = 4π × 10⁻⁷ × 0,04 / 4 = 1,26 × 10⁻⁸ T, con el sentido que impone la mitad de arriba (en el parcial, entrante, −z)."
+      ]
+    },
+    {
+      "h": "Ejercicio 3 · varilla con aceleración",
+      "p": "B₀ = 20 G, l = 0,4 m, R = 2 Ω, a = 0,2 m/s² desde el reposo.",
+      "easy": "La fem crece linealmente con el tiempo.",
+      "steps": [
+        "fem(t) = B·l·a·t = 1,6 × 10⁻⁴·t V; i(t) = 8 × 10⁻⁵·t A, con el sentido dado por Lenz."
+      ]
+    },
+    {
+      "h": "Ejercicio 4 · carga inducida en una espira",
+      "p": "Espira cuadrada de 0,1 m de lado, B = 1 mT, R = 1 Ω.",
+      "easy": "La carga depende solo de cuánto cambió el flujo.",
+      "steps": [
+        "(a) El flujo pasa de B·a² a 0: Q = 1 × 10⁻⁵ C.",
+        "(b) El flujo no cambia: Q = 0."
+      ]
+    },
+    {
+      "h": "Ejercicio 5 · RL y resonancia",
+      "p": "L = 0,4 H, ω = 200 s⁻¹, cos φ = 0,6.",
+      "easy": "Triángulo 3-4-5.",
+      "steps": [
+        "XL = 80 Ω → R = 60 Ω.",
+        "C de resonancia = 62,5 µF."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "thesis": "Una máquina térmica toma calor de una fuente caliente, convierte una parte en trabajo y cede el resto a una fuente fría. El segundo principio impide convertir todo el calor en trabajo: ninguna máquina entre dos fuentes rinde más que la de Carnot, η = 1 − TF / TC (en kelvin).",
+  "examTip": "η = W / Q absorbido, y W = |QC| − |QF|. En Carnot las temperaturas SIEMPRE en kelvin: 100 °C y 0 °C dan 26,8 %, no 100 %.",
+  "concepts": [
+    "Fuente caliente y fría",
+    "Rendimiento η = W/QC",
+    "Ciclo de Carnot",
+    "Enunciado de Kelvin-Planck",
+    "Enunciado de Clausius",
+    "Refrigerador y eficiencia",
+    "Adiabática P·V^γ",
+    "Ciclo reversible"
+  ],
+  "sections": [
+    {
+      "h": "Máquina, refrigerador y Carnot",
+      "p": "Máquina: absorbe QC, entrega W y cede QF; η = W/QC = 1 − |QF|/QC. Refrigerador: recibe W para sacar QF de la fuente fría; eficiencia ε = QF / W. Carnot (dos isotermas + dos adiabáticas, reversible): η = 1 − TF/TC, el máximo posible entre esas fuentes. Kelvin-Planck: no hay máquina que convierta todo el calor en trabajo. Clausius: el calor no pasa solo de lo frío a lo caliente.",
+      "easy": "Siempre se pierde calor hacia la fuente fría; Carnot marca el techo."
+    },
+    {
+      "h": "Ejercicios 31 y 32",
+      "p": "Ej. 31: Carnot entre 100 °C y 0 °C que absorbe 100 J por ciclo. Ej. 32: entre 800 K y 400 K, una máquina real rinde el 80 % de la de Carnot y entrega 5.000 J por ciclo.",
+      "easy": "Pasá a kelvin, sacá η y repartí el calor.",
+      "steps": [
+        "Ej. 31: η = 1 − 273,15/373,15 = 0,268 → W = 26,8 J y |QF| = 73,2 J.",
+        "Ej. 32: η Carnot = 0,5 → ηreal = 0,4. QC = 5.000 / 0,4 = 12.500 J → |QF| = 7.500 J."
+      ]
+    },
+    {
+      "h": "Ejercicio 34 · ciclo isotérmica-adiabática-isobárica-isocórica",
+      "p": "Gas monoatómico: A (600 K, 2 ℓ, 500 kPa) se expande isotérmicamente a 4 ℓ (B), adiabáticamente a 6 ℓ (C), se comprime a presión constante a 2 ℓ (D) y se calienta a volumen constante hasta A.",
+      "easy": "En la adiabática usá T·V^(γ−1) = cte con γ = 5/3; después todo sale de P·V.",
+      "steps": [
+        "n = P·V / (R·T) = 0,200 mol. QAB = PA·VA·ln 2 = 693,1 J (la guía, con n = 0,2, da 691,5 J).",
+        "TC = 600 × (4/6)^(2/3) = 457,9 K; PC = 250 kPa × (4/6)^(5/3) = 127,2 kPa; TD = TC/3 = 152,6 K.",
+        "WBC = −ΔU = 355,3 J; QCD = n·cp·ΔT = -1.271,9 J; WCD = -508,8 J; QDA = n·cv·ΔT = 1.118,4 J.",
+        "W ciclo = 539,7 J; Qabs = QAB + QDA = 1.811,6 J → η = 0,30."
+      ]
+    }
+  ]
+}

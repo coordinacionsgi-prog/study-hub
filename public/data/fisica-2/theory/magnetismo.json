@@ -1,0 +1,83 @@
+{
+  "thesis": "Una carga en movimiento dentro de un campo magnético siente F = q·v × B, perpendicular a la velocidad: la desvía pero no le cambia la rapidez. Las corrientes generan campo magnético (Biot-Savart, Ampère), y las líneas de B siempre se cierran: el flujo por una superficie cerrada es cero.",
+  "examTip": "Para el sentido de F usá la regla de la mano derecha con v × B; si la carga es negativa, invertí. Recordá la notación: ⊙ saliente del papel, ⊗ entrante.",
+  "concepts": [
+    "F = q·v × B",
+    "Tesla y gauss (1 G = 10⁻⁴ T)",
+    "Trayectoria circular r = m·v/(q·B)",
+    "Movimiento helicoidal",
+    "Selector de velocidades",
+    "Fuerza sobre conductor i·L × B",
+    "Biot-Savart",
+    "Ley de Ampère",
+    "Flujo magnético",
+    "Gauss del magnetismo"
+  ],
+  "sections": [
+    {
+      "h": "Fuerza sobre cargas y conductores",
+      "p": "F = q·v × B, módulo |q|·v·B·sen φ: nula si v es paralela a B, máxima si es perpendicular. Como F ⊥ v no hace trabajo: la energía cinética no cambia. En un B uniforme la carga gira: r = m·v / (|q|·B); si v tiene componente paralela a B, describe una hélice. Sobre un conductor: F = i·L × B, |F| = i·L·B·sen θ. Varilla que se mueve a v constante: P = i·L·B·v. Flujo: ΦB = ∫B·dS en weber (T·m²); por una superficie cerrada ∮B·dS = 0.",
+      "easy": "El campo magnético dobla la trayectoria sin acelerar ni frenar la carga."
+    },
+    {
+      "h": "Campos generados por corrientes",
+      "p": "Biot-Savart: dB = (µ₀/4π)·i·dl × r̂ / r², con µ₀ = 4π × 10⁻⁷ T·m/A. Ampère: ∮B·dl = µ₀·I encerrada, útil con simetría (hilo, solenoide, toroide).",
+      "easy": "Cerca de la corriente, más campo; la regla de la mano derecha da el sentido.",
+      "tables": [
+        {
+          "title": "Campos para recordar",
+          "head": [
+            "Fuente",
+            "B"
+          ],
+          "rows": [
+            [
+              "Hilo infinito, a distancia R",
+              "µ₀·i / (2π·R)"
+            ],
+            [
+              "Hilo finito",
+              "(µ₀/4π)·(i/R)·(sen α₁ + sen α₂)"
+            ],
+            [
+              "Centro de una espira circular",
+              "µ₀·i / (2R)"
+            ],
+            [
+              "Eje de la espira, a distancia x",
+              "µ₀·i·R² / [2·(x² + R²)^(3/2)]"
+            ],
+            [
+              "Centro de una espira cuadrada de lado L",
+              "2√2·µ₀·i / (π·L)"
+            ],
+            [
+              "Solenoide largo (n vueltas/m)",
+              "µ₀·n·i"
+            ],
+            [
+              "Toroide de N vueltas, radio R",
+              "µ₀·N·i / (2π·R)"
+            ]
+          ],
+          "strong": [
+            0,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejemplos con números",
+      "p": "Selector de velocidades (E = 2 kV/m, B = 0,4 T), un protón que sale de él, un solenoide y un hilo.",
+      "easy": "En el selector las fuerzas eléctrica y magnética se cancelan: q·E = q·v·B.",
+      "steps": [
+        "Selector: v = E/B = 2.000 / 0,4 = 5.000 m/s (independiente de la carga y de la masa).",
+        "Ejemplo propio: un protón a esa velocidad en B = 0,4 T describe r = m·v/(q·B) ≈ 0,13 mm.",
+        "Ejemplo propio: solenoide de 1.000 vueltas/m con 2 A → B = 2,51 mT.",
+        "Ejemplo propio: hilo con 10 A a 5 cm → B = 4 × 10⁻⁵ T."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "thesis": "Un gas ideal cumple P·V = n·R·T. El primer principio dice que la energía se conserva: ΔU = Q − W, con Q positivo si el gas recibe calor y W positivo si el gas hace trabajo (se expande). En un gas ideal U depende solo de T, así que ΔU = n·cv·ΔT en cualquier proceso.",
+  "examTip": "ΔU depende solo de los estados inicial y final; Q y W dependen del camino. En un ciclo ΔU = 0, así que Q ciclo = W ciclo = área encerrada en el plano PV (positiva si se recorre en sentido horario).",
+  "concepts": [
+    "P·V = n·R·T",
+    "R = 8,314 J/mol·K",
+    "Trabajo = área bajo la curva PV",
+    "Convención de signos",
+    "ΔU = Q − W",
+    "cv y cp (cp − cv = R)",
+    "Monoatómico 3/2R, diatómico 5/2R",
+    "Isocórica, isobárica, isotérmica, adiabática",
+    "γ = cp/cv",
+    "Ciclos horario y antihorario"
+  ],
+  "sections": [
+    {
+      "h": "Ecuación de estado y trabajo",
+      "p": "P·V = n·R·T con R = 8,314 J/mol·K = 0,082 ℓ·atm/mol·K. Trabajo del gas: W = ∫P·dV, el área bajo la curva en el plano PV. Si el gas se expande, W > 0 (entrega trabajo); si se comprime, W < 0 (recibe). Monoatómico: cv = 3/2 R, cp = 5/2 R; diatómico: cv = 5/2 R, cp = 7/2 R; siempre cp − cv = R y γ = cp/cv.",
+      "easy": "Expandirse es hacer trabajo; el trabajo es el área bajo la curva."
+    },
+    {
+      "h": "Las cuatro transformaciones",
+      "p": "Con ΔU = n·cv·ΔT siempre, en cada proceso cambia cuánto es Q y cuánto es W.",
+      "easy": "Isotérmica: no cambia U. Adiabática: no hay calor. Isocórica: no hay trabajo.",
+      "tables": [
+        {
+          "title": "Resumen por proceso (gas ideal)",
+          "head": [
+            "Proceso",
+            "Condición",
+            "W",
+            "Q",
+            "ΔU"
+          ],
+          "rows": [
+            [
+              "Isocórico",
+              "V = cte",
+              "0",
+              "n·cv·ΔT",
+              "n·cv·ΔT"
+            ],
+            [
+              "Isobárico",
+              "P = cte",
+              "P·ΔV",
+              "n·cp·ΔT",
+              "n·cv·ΔT"
+            ],
+            [
+              "Isotérmico",
+              "T = cte",
+              "n·R·T·ln(V₂/V₁)",
+              "= W",
+              "0"
+            ],
+            [
+              "Adiabático",
+              "P·V^γ = cte",
+              "−ΔU",
+              "0",
+              "n·cv·ΔT"
+            ]
+          ],
+          "strong": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Ejercicio 20 · temperaturas en un diagrama PV",
+      "p": "4 mol de gas ideal; A (10⁶ Pa, 10 ℓ) arriba a la izquierda, B arriba a la derecha, D (4 × 10⁵ Pa) abajo a la izquierda y C abajo a la derecha; A y C están en la misma isoterma.",
+      "easy": "Con P·V = n·R·T sacás cada temperatura; la isoterma te da el volumen de C (y de B).",
+      "steps": [
+        "TA = 10⁶ × 0,01 / (4 × 8,314) = 300,7 K; TD = 4 × 10⁵ × 0,01 / 33,256 = 120,3 K.",
+        "Isoterma AC: PA·VA = PC·VC → VC = VB = 10⁶ × 10 / (4 × 10⁵) = 25 ℓ.",
+        "TB = 10⁶ × 0,025 / 33,256 = 752 K. El ciclo ABCDA es horario → W > 0."
+      ]
+    },
+    {
+      "h": "Ejercicio 22 · caminos distintos, mismo ΔU",
+      "p": "Por ACB el sistema recibe 80 J de calor y entrega 30 J de trabajo.",
+      "easy": "ΔU entre A y B es siempre el mismo, vayas por donde vayas.",
+      "steps": [
+        "ΔUAB = 80 − 30 = 50 J.",
+        "Por ADB con W = 10 J: Q = 50 + 10 = 60 J.",
+        "De B a A recibiendo 20 J de trabajo (W = −20 J): Q = −50 − 20 = -70 J (cede 70 J)."
+      ]
+    },
+    {
+      "h": "Ejercicio 23 · ciclo isocórica-isotérmica-isobárica",
+      "p": "PA = 101 kPa, VA = 15 ℓ; se calienta isocóricamente hasta 202 kPa (B), se expande isotérmicamente hasta 101 kPa (C, 30 ℓ) y vuelve isobáricamente a A.",
+      "easy": "Trabajo del ciclo = trabajo isotérmico − trabajo isobárico de vuelta.",
+      "steps": [
+        "WBC = PB·VB·ln 2 = 3.030 J × 0,693 = 2.100,2 J; WCA = 101 kPa × (−15 ℓ) = −1.515 J.",
+        "W ciclo = 585,2 J (el ciclo ABCA es horario). Recorrido al revés (ACBA), el gas recibe esos 585,2 J.",
+        "Monoatómico, camino CBA: QCB = −2.100,2 J (isotérmica) y QBA = 3/2·(PA·VA − PB·VB) = -2.272,5 J → QCBA = -4.372,7 J (la guía da 4.372,2 J cedidos)."
+      ]
+    }
+  ]
+}
