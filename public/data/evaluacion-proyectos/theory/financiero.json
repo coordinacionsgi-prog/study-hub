@@ -1,0 +1,70 @@
+{
+  "thesis": "El dimensionamiento financiero levanta la condición de «valores contado»: define la estructura de financiación (aporte de capital, créditos no renovables y renovables) y mide la rentabilidad del inversor. Con deuda barata, el inversor pone menos plata y su rentabilidad sube aunque su beneficio neto baje.",
+  "examTip": "Las 14 incidencias de la financiación se preguntan siempre. Regla mnemotécnica: el proyecto gana (más BN, TIR y TOR) porque paga menos IG, pero el inversor se lleva menos BN porque paga intereses, y el punto de equilibrio se corre a la derecha.",
+  "concepts": [
+    "Aporte de capital (≥ 50 %)",
+    "CNR y CR",
+    "Cuota = interés + amortización",
+    "Intereses y gastos preoperativos",
+    "Planilla resumen y Kd",
+    "Gasto financiero",
+    "Cuadro de fuentes y usos",
+    "BN inversor",
+    "BN modificado y puro",
+    "TIR modificada",
+    "TOR",
+    "WACC",
+    "CAPM",
+    "ROE y ROA"
+  ],
+  "sections": [
+    {
+      "h": "Por qué financiar (efecto palanca)",
+      "p": "Si la tasa del crédito es menor que la rentabilidad del proyecto, financiar parte de la inversión aumenta la rentabilidad sobre la plata que pone el inversor. Relación: ROE = ROA + (ROA − i) · (P / PN). Si ROA > i, endeudarse mejora el ROE; si ROA < i, lo empeora. Las instituciones rara vez financian más del 50 % (el aporte de capital no puede ser menor al 50 %).",
+      "easy": "Si el banco te cobra menos de lo que rinde el proyecto, ganás con su plata.",
+      "steps": [
+        "Ejemplo propio: inversión $1.000.000 y utilidad antes de intereses $150.000 → rentabilidad sin deuda 15 %.",
+        "Con $500.000 de crédito al 10 % (intereses $50.000): (150.000 − 50.000) / 500.000 = 20 %.",
+        "Con la fórmula: ROE = 15 % + (15 % − 10 %) × 1 = 20 %."
+      ]
+    },
+    {
+      "h": "Las 14 incidencias de la financiación",
+      "p": "1) Disminuye el aporte de capital. 2) Aumenta el CTV (gasto financiero). 3) Aumenta el activo fijo (se activan intereses y gastos preoperativos con su IVA). 4) Aumentan las amortizaciones. 5) Disminuyen las utilidades. 6) Disminuye el IIGG. 7) Aumenta la inversión en AT (solo en créditos por ventas; el valor contable del AT no cambia). 8) Aumenta el IVA inversión. 9) Se tarda más en recuperar el IVA. 10) El punto de equilibrio es más alto (el gasto financiero es fijo). 11) Aumentan los beneficios del proyecto (BN modificado). 12) Aumenta la TIR (TIR modificada > TIR pura). 13) Aumenta la tasa de rentabilidad del inversor (TOR). 14) El BN del inversor es menor que el del proyecto. Si la columna de activos supera a pasivo + PN, el inversor tiene que aumentar el aporte. El gasto de puesta en marcha no cambia.",
+      "easy": "Con deuda el proyecto paga menos impuesto y rinde más, pero al inversor le queda menos plata en total, aunque sobre menos aporte."
+    },
+    {
+      "h": "Créditos no renovables y renovables",
+      "p": "No renovables (CNR): se amortizan y devengan intereses; mediano y largo plazo, de instituciones financieras, para bienes de uso; contrato de mutuo con encabezado (otorgante, destino, monto, cuotas, gracia, sistema, tasa, garantía, comisiones, momento de liquidación) y tabla de marcha. Los intereses y gastos anteriores al momento 0 son preoperativos y se activan al AF. Renovables (CR): no se amortizan, solo pagan intereses; corto plazo, de proveedores, se generan en el año 1. La única diferencia excluyente: el CNR se amortiza, el CR no. Cuota = interés + amortización. Período de gracia: tiempo sin amortizar capital.",
+      "easy": "El préstamo del banco lo vas devolviendo; el plazo del proveedor queda siempre «rodando» y solo pagás el recargo.",
+      "steps": [
+        "Crédito renovable (ejemplo de la cátedra): 100 u/mes a $10 contado o $10,20 a 60 días → monto = 100 × 2 × 10 = $2.000; interés implícito 0,20 / 10 = 2 % en 60 días → 12 % anual → $240 de intereses por año."
+      ]
+    },
+    {
+      "h": "Planilla resumen, Kd y gasto financiero",
+      "p": "La planilla resumen junta deuda, amortizaciones, intereses y gastos bancarios de todos los créditos, por período y por año. Los intereses y gastos preoperativos son los que se activan al AF. Kd = intereses / deuda de cada año (tasa ponderada de las deudas); suele interesar el del año 1, y hacia el año N tiende a la tasa del crédito renovable (el CNR ya se canceló). Gasto financiero (va al CTV): intereses devengados año a año + amortización de intereses y gastos preoperativos + gastos bancarios + gastos de la oficina financiera. Cuadro de resultados: ventas − costo de producción de lo vendido − administración − comercialización (del económico) − gastos financieros = utilidad antes de HD e IG; se recalculan HD e IG.",
+      "easy": "Kd es lo que te cuesta, en promedio, la deuda que tenés."
+    },
+    {
+      "h": "Cuadro de fuentes y usos",
+      "p": "Muestra todos los orígenes y aplicaciones de fondos, a valores devengados y contables, y prueba la capacidad de pago. Fuentes: saldo del ejercicio anterior, aporte de capital, CNR, CR, ventas, recupero del crédito fiscal, otros ingresos. Usos: AF, AT, costo de lo vendido, IG, cancelación de deudas, HD, dividendos, IVA inversión, otros egresos. Fuentes − usos + amortizaciones = saldo al ejercicio siguiente (acumulado); saldo propio = diferencia entre acumulados. Fuentes − usos puede ser negativo si lo cubren las amortizaciones; el saldo anual puede ser negativo si lo cubren ejercicios anteriores; el acumulado siempre debe ser positivo (si no, más aporte). Planes que muestra: inversiones, financiación, explotación, fiscal y aplicación de la utilidad. BN del inversor = saldo acumulado del año N + valor residual del AF + total del AT − aporte de capital − créditos renovables.",
+      "easy": "Es la caja del proyecto año por año: de dónde sale la plata y en qué se usa."
+    },
+    {
+      "h": "Cuadro de ingresos y egresos vs fuentes y usos",
+      "p": "Fuentes y usos: muestra de dónde vienen los fondos y en qué se aplican, para demostrar capacidad de pago (financiero). Ingresos y egresos: solo los movimientos que importan para calcular indicadores; para el inversor, egresos = aportes de capital (y en el año N, el recupero de AF residual + AT − CR va con signo contrario) e ingresos = dividendos y saldos propios. De ahí salen el BN del inversor, su PRI, el VAN a Kcap y la TOR. El balance proforma muestra el proyecto desde lo contable (activo = pasivo + PN todos los años; el pasivo corriente del año 0 es la cancelación del CNR del año 1, y el del año N, el crédito renovable).",
+      "easy": "Fuentes y usos responde «¿alcanza la plata?»; ingresos y egresos, «¿cuánto rinde?»."
+    },
+    {
+      "h": "Indicadores financieros",
+      "p": "Para el proyecto (modificados): IBN mod, PRI mod, TIR mod, BN mod, VAN mod, VFN mod. BN modificado = BN del inversor + BN de los bancos (intereses y gastos cobrados). BN puro = BN modificado − ahorro impositivo (alícuota de IG × gasto financiero). TIR modificada > TIR pura; Peq mod > Peq puro; VAN mod > VAN puro. Para el inversor: BN del inversor, PRI del inversor y TOR (tasa de retorno del inversor: la TIR del flujo aportes vs saldos propios). La rentabilidad del inversor no es la del proyecto: cambia con la financiación.",
+      "easy": "El proyecto se mide con todo su flujo; el inversor, solo con lo que pone y lo que se lleva."
+    },
+    {
+      "h": "Tasas: WACC, CAPM y tasa agregada",
+      "p": "WACC o K0 = Kd · (P / A) + Kcap · (PN / A): costo promedio ponderado del capital, la tasa para descontar el flujo del proyecto financiado. Kcap por CAPM: Kcap = Kn + Kp + β · (Km − Kn), con Kn = tasa libre de riesgo (bonos del Tesoro de EE.UU.), Kp = riesgo país, β = volatilidad del sector respecto del mercado (beta, de tablas como las de Damodaran), Km = rentabilidad del mercado. Es la rentabilidad mínima que pide el accionista y la tasa para descontar el flujo del patrimonio neto. Tasa agregada: libre de riesgo + riesgo país + riesgo de actividad, empresa, tiempo y desconocimiento empresario. Que el CNR tenga una tasa menor que Kcap es razonable: el banco tiene garantías y cobra antes, el accionista asume el riesgo residual.",
+      "easy": "El WACC mezcla lo que te cuesta la deuda y lo que te exige el socio, según cuánto pone cada uno."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "thesis": "El dimensionamiento económico evalúa el proyecto «puro»: al contado, sin financiación. Tiene cinco objetivos: determinar las inversiones (activo fijo y de trabajo), presupuestar gastos e ingresos, valuar los activos al final del período de análisis, formular (cuadro de formulación) y evaluar con indicadores.",
+  "examTip": "En el cuadro de formulación: Σ inversión en AF = Σ amortizaciones; Σ crédito fiscal = Σ recupero; Σ inversión en AT = 0. El BN es la suma de las utilidades después de HD e IG, y también el saldo acumulado del año N.",
+  "concepts": [
+    "Bienes de uso",
+    "Gastos asimilables (cargos diferidos)",
+    "IVA inversión",
+    "Activo de trabajo",
+    "Amortizaciones",
+    "Valor residual",
+    "CTV",
+    "Punto de equilibrio",
+    "Cuadro de formulación",
+    "BN, PRI, VAN, VFN, TIR",
+    "VAN(Kc)"
+  ],
+  "sections": [
+    {
+      "h": "Inversiones en activo fijo",
+      "p": "Bienes de uso (tangibles): terreno y mejoras, edificios, instalaciones industriales, máquinas, gastos conexos a la importación, transporte y montaje, rodados, muebles y útiles, infraestructura en predio propio, imprevistos. Gastos asimilables o cargos diferidos (no son bienes de uso ni de cambio): investigaciones y estudios, constitución y organización de la empresa, administración e ingeniería durante la instalación, infraestructura en predio ajeno, patentes y licencias, gastos de puesta en marcha (siempre en el año 1) e imprevistos. Más el IVA de los rubros que lo lleven. Los bienes de uso se piensan de afuera hacia adentro; los asimilables, según el momento en que se hacen.",
+      "easy": "Lo que se toca es bien de uso; lo que se paga para poder arrancar (estudios, constitución, puesta en marcha) es gasto asimilable."
+    },
+    {
+      "h": "Activo de trabajo e IVA",
+      "p": "Rubros: mínimo en caja y banco (porcentaje de las ventas), bienes de cambio (stocks de MP y materiales a precio de compra; de MCySE y PT a costo de producción), créditos por ventas (días en la calle) e IVA. Valor contable de AT ≠ inversión en AT: la diferencia aparece en MCySE, stock de PT (que tienen amortizaciones) y créditos por ventas (amortizaciones y utilidades), porque esas partes las financian los fondos autogenerados. El IVA inversión es una inversión transitoria: se recupera con el IVA del plan de explotación (diferencia entre débito y crédito), no desde el año 0. Después de eso, el IVA se cobra y paga por cuenta de la AFIP.",
+      "easy": "El AT es la plata que queda «atada» para operar; el IVA de la inversión lo vas recuperando con lo que facturás."
+    },
+    {
+      "h": "Amortizaciones y valores finales",
+      "p": "Expresión contable de la depreciación; hoy su función es reducir el impuesto a las ganancias. Valor original sin IVA. Métodos: lineal R = (VO − VR) / períodos; suma de dígitos; en función del uso (horas del año / horas de vida útil). Valor residual al final del período: valor contable en libros, valor actual de los beneficios futuros o valor de mercado (técnico estimado). En términos de BN conviene un método decreciente (adelanta el ahorro impositivo).",
+      "easy": "Repartís el costo de la máquina en los años; un método que amortiza más al principio te deja pagar menos impuesto antes.",
+      "steps": [
+        "Ejemplo propio: VO $1.000.000, VR $100.000, 5 años. Lineal: (1.000.000 − 100.000) / 5 = $180.000 por año.",
+        "Suma de dígitos (5 + 4 + 3 + 2 + 1 = 15), decreciente: $300.000; $240.000; $180.000; $120.000; $60.000 (total $900.000)."
+      ]
+    },
+    {
+      "h": "Costo total de lo vendido y punto de equilibrio",
+      "p": "Ingresos: ventas de productos y subproductos, capacidad tercerizada, subsidios. Estructura: gasto de MP + MOD + gastos indirectos = gastos de producción; − incremento de MCySE − gasto de puesta en marcha = costo de producción; − incremento de stock de PT = costo de producción de lo vendido; + gastos de comercialización + administración = CTV. Se separan gastos variables y fijos para el punto de equilibrio: Peq (en % de la capacidad o de las ventas) = gastos fijos / (ventas − gastos variables).",
+      "easy": "Separás lo que crece con la producción de lo que pagás igual, y ves desde qué volumen empezás a ganar."
+    },
+    {
+      "h": "Cuadro de formulación",
+      "p": "Columnas: inversión en AF, inversión en AT, crédito fiscal (IVA inversión), ventas, CTV, utilidades antes y después de HD e IG, amortizaciones, recupero del crédito fiscal, saldo anual y saldo acumulado. Año 0 (preinversión e instalación): sin ventas, así que HD, IG, utilidades, amortizaciones y recupero son cero. En el año 1 aparece el gasto de puesta en marcha. En el año N ingresan el valor residual del AF y el total del AT. Del saldo anual sale el flujo neto de caja; del saldo acumulado, el PRI y el BN. El saldo del año 1 es menor por la puesta en marcha y la formación de stocks.",
+      "easy": "Es la planilla madre: con ella sacás todos los indicadores."
+    },
+    {
+      "h": "Indicadores",
+      "p": "IBN (incremento de beneficio neto), PRI (período de recupero: cuándo el saldo acumulado pasa a positivo), BN (beneficio neto = VAN a tasa 0), VAN(i) = Σ It / (1 + i)^t − E0, VFN(i), inversión total y TIR. VAN(Kc), con la tasa de costo de capital, es el beneficio extraordinario por invertir en este proyecto y no en otro. Tres definiciones de TIR: la tasa que hace VAN = 0; según Keynes, la tasa que aplicada a los saldos remanentes de la inversión genera los ingresos; y por saldos acumulados, la que aplicada a esos saldos permite recuperar la inversión en el año N.",
+      "easy": "El BN es cuánto ganás en total; el VAN, cuánto vale hoy; la TIR, qué tasa rinde."
+    }
+  ]
+}

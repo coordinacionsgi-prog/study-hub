@@ -1,0 +1,38 @@
+{
+  "thesis": "En la realidad los valores no son ciertos: hay inflación, coyunturas y variables probabilísticas. El dimensionamiento de riesgo identifica los peligros y mide cuánto se mueven los indicadores, siguiendo el proceso de gestión de riesgos de la ISO 31000.",
+  "examTip": "Pregunta típica: proponer una metodología para manejar la incertidumbre. Respondé con las etapas (alcance, identificación, análisis, evaluación y tratamiento) y elegí la herramienta según el factor: controlable (sensibilidad, alternativas) o no controlable (escenarios, Montecarlo, FMEA).",
+  "concepts": [
+    "ISO 31000",
+    "Imprevistos",
+    "Seguros",
+    "Futuros y opciones",
+    "Sensibilidad",
+    "Alternativas",
+    "Escenarios",
+    "Montecarlo",
+    "FMEA",
+    "Planificación impulsada por descubrimientos"
+  ],
+  "sections": [
+    {
+      "h": "De las condiciones de trabajo a la realidad",
+      "p": "Certeza → la realidad es probabilística; valores constantes → existe la inflación; contado → se ve en el financiero; normales → las coyunturas existen; reales → es ineludible (si no se consiguen, se validan a posteriori). En la etapa de preinversión: imprevistos (en inversiones y costos, según la precisión de los cálculos), seguros obligatorios y opcionales, futuros y opciones para asegurar precios.",
+      "easy": "Primero trabajaste en un mundo ideal; ahora medís qué pasa en el real."
+    },
+    {
+      "h": "Proceso de gestión del riesgo (ISO 31000)",
+      "p": "1) Establecer alcance, contexto y criterios: dimensionamiento, momento (preinversión, instalación, explotación), área, nivel (estratégico, táctico, operativo) y objeto (proceso, producto, persona, ambiente, métodos). 2) Identificar peligros: personas, productos (mal uso), proceso (seguridad, obsolescencia, calidad), información (errónea o faltante) y factores ambientales. 3) Analizar: factores controlables (sensibilidad, alternativas); no controlables de comportamiento conocido (escenarios, riesgo de la tasa, Montecarlo) o desconocido (FMEA, planificación impulsada por descubrimientos). 4) Evaluar y tratar. Hay egresos fuertes en poco tiempo al principio y se retroalimenta con información real después.",
+      "easy": "Definís qué mirás, buscás qué puede salir mal, lo medís y decidís qué hacer."
+    },
+    {
+      "h": "Sensibilidad, alternativas y escenarios",
+      "p": "Sensibilidad: variabilidad de un indicador ante variaciones razonables de un factor; se identifica el que más impacta (y el límite de variación o stress). Ejemplo de la cátedra: precio ±10 % → TIR 25,44 % / 23,54 % / 21,76 %; plazo de cobro contado / 60 / 120 días → TIR 35,05 % / 23,54 % / 15,47 % (el plazo de cobro pesa más que el precio). Alternativas: retomar opciones descartadas (una máquina alternativa dio TIR 28,12 %, un proceso manual 33,77 %), recordando que un cambio afecta a todo el proyecto. Escenarios: se describe un escenario (por ejemplo, reducción del IVA al turismo), sus efectos y los indicadores resultantes.",
+      "easy": "Movés una variable por vez y ves cuál te hace temblar la TIR."
+    },
+    {
+      "h": "Montecarlo y FMEA",
+      "p": "Montecarlo: para variables aleatorias; se arma la distribución de probabilidad de cada variable (probabilidad acumulada y rangos de números aleatorios), se simula muchas veces y se obtiene la distribución del indicador. FMEA: análisis de modos de falla y efectos, para riesgos de comportamiento desconocido; prioriza por severidad, ocurrencia y detección. Planificación impulsada por descubrimientos: se ajusta el plan a medida que se valida información.",
+      "easy": "Montecarlo tira dados miles de veces; FMEA lista qué puede fallar y qué tan grave es."
+    }
+  ]
+}

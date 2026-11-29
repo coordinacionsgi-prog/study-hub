@@ -1,0 +1,47 @@
+{
+  "thesis": "Un proyecto de inversión es un emprendimiento acotado en el tiempo, con objetivos específicos y una evaluación económica. Se estudia por dimensionamientos (comercial, técnico, organizacional, económico, financiero y de riesgo), y cada uno se elabora, se formula y se evalúa. El comercial responde la pregunta base: cuánto y a qué precio voy a vender (plan de ventas P, Q).",
+  "examTip": "Las condiciones de trabajo salen en todos lados: valores constantes (sin inflación), contado (sin financiación, que se levanta en el financiero), reales, normales (sin coyunturas) y de certeza.",
+  "concepts": [
+    "Proyecto de inversión",
+    "Generativo, reingeniería, retirada",
+    "Preinversión, instalación, explotación",
+    "Elaboración, formulación, evaluación",
+    "Condiciones de trabajo",
+    "Plan de ventas (P, Q)",
+    "Mercado potencial, disponible, calificado",
+    "Estrategias de inserción y crecimiento",
+    "4P"
+  ],
+  "sections": [
+    {
+      "h": "Proyecto, tipos y etapas",
+      "p": "Proyecto: emprendimiento acotado en el tiempo, con un solo producto o servicio como resultado, objetivos específicos y una serie de tareas. Proyecto de inversión: además tiene evaluación económica y etapas bien definidas. Tipos: de creación o generativos, de transformación o reingeniería, de retirada y combinaciones. Etapas en el tiempo: preinversión (estudios), instalación (momento 0: se decide ejecutar e inicia la instalación) y explotación (desde el año 1, con período de puesta en marcha). Hay que distinguir quién es quién: patrocinador, elaborador, administración, inversor y socios.",
+      "easy": "Un proyecto tiene principio y fin; si además se evalúa con números, es de inversión."
+    },
+    {
+      "h": "Dimensionamientos y condiciones de trabajo",
+      "p": "Dimensionamientos: comercial, técnico (con el físico), organizacional, económico, financiero y de riesgo e incertidumbre; en cada uno se elabora, se formula y se evalúa. Condiciones de trabajo: valores constantes (sin inflación), valores contado (sin financiación; se analiza recién en el financiero), valores reales (sin sobre ni subvaluaciones), normales (sin coyunturas) y de certeza (valores únicos no variables). En riesgo se revisan: la realidad es probabilística, existe la inflación y las coyunturas.",
+      "easy": "Para poder comparar, primero se trabaja en un mundo ideal: sin inflación, al contado, sin crisis y con datos seguros."
+    },
+    {
+      "h": "Vida útil y período de análisis",
+      "p": "Vida útil del proyecto: tiempo durante el cual se mantienen la vigencia y eficiencia de los factores originales de la instalación y funcionamiento. Período de análisis: lo fija el analista; conviene que coincida con la vida útil, porque al final se supone que el proyecto «vende» sus activos (valor residual del AF y recupero total del AT). Puesta en marcha: tiempo del período de explotación que se tarda en alcanzar el estado de régimen (diseño de producto y proceso); la cátedra usa 3 meses en los ejercicios.",
+      "easy": "La vida útil la marca el proyecto; el período de análisis lo elegís vos, y lo ideal es que coincidan."
+    },
+    {
+      "h": "Dimensionamiento comercial: objetivos y mercados",
+      "p": "Objetivos: asegurarse de que no haya restricciones, buscar oportunidades para diferenciarse y definir el plan de ventas (precio y cantidad). Fuentes primarias y secundarias. Investigación del mercado consumidor (comprador, pagador y decisor; consumo masivo por impulso o industrial con decisión racional y varios decisores), del mercado proveedor (proveedores críticos de servicios, MP, logística, tecnología, RRHH capacitados, repuestos y contratos) y del mercado competidor (segmentación, tipo de empresas, estrategias, ubicación, participación y volúmenes). Conflictos: la investigación implica crítica, cuesta dinero y tiempo, y puede haber datos poco confiables. El FODA sirve para diferenciarse, mitigar debilidades, aprovechar oportunidades y armar planes de contingencia.",
+      "easy": "Antes de fabricar, mirás quién compra, quién te provee y contra quién competís."
+    },
+    {
+      "h": "Estrategias y 4P",
+      "p": "Estrategias de inserción (entrar al mercado, corto plazo, no sostenibles) y de crecimiento (con fondos autogenerados del proyecto). Plaza: funciones del canal (información, promoción, contacto, negociación, distribución física, financiamiento, reducción de riesgo) y niveles 0 directo, 1 minorista, 2 mayorista. Promoción: canales personales e impersonales; en consumo masivo prima la publicidad y en bienes industriales la venta personal. Precio: la diferenciación por precio es la última opción, sobre todo en inserción; antes se puede achicar el producto, abaratar materiales o empaque, sacar características o servicios, u ofrecer menos modelos. Producto: niveles básico, real y aumentado; decisiones de atributos, marca, empaque, etiqueta, servicios de respaldo y línea.",
+      "easy": "Bajar el precio es lo último: primero buscás otra manera de ser competitivo."
+    },
+    {
+      "h": "Plan de ventas",
+      "p": "Se llega por acotamientos sucesivos: mercado potencial (los interesados, 100 %), disponible (con interés, ingresos y acceso), disponible calificado (además con las cualidades) y la porción que el proyecto puede captar. El plan de ventas (P, Q) es la base del plan de producción en el técnico y de los ingresos en el económico (el precio sale del comercial).",
+      "easy": "Del total de interesados vas recortando hasta llegar a lo que vas a vender vos."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "thesis": "El final (y la mesa especial) es individual, de unos 90 minutos y se puntúa de 1 a 100: mezcla preguntas teóricas para desarrollar (objetivos del financiero, incidencias, fuentes, CAPM, fuentes y usos contra ingresos y egresos, TIR modificada, Kd, ROE) con ejercicios sobre un cuadro de fuentes y usos (beneficios netos, PRI, VAN, TOR) y preguntas de «sube, baja o no cambia».",
+  "examTip": "Fórmula que más se usa: BN del inversor = saldo acumulado del año N − aportes de capital + total del AT + valor residual del AF − créditos renovables. Si algo no se puede calcular (por ejemplo, el punto de equilibrio sin separar fijos y variables, o el WACC sin Kcap), decilo y explicá por qué: también suma.",
+  "concepts": [
+    "BN inversor",
+    "BN modificado",
+    "BN puro",
+    "TOR",
+    "PRI del inversor",
+    "VAN a Kcap",
+    "Sube / baja / no cambia"
+  ],
+  "sections": [
+    {
+      "h": "Final con resolución oficial · Beneficios netos",
+      "p": "Cuadro de fuentes y usos de 3 años: aportes 300.000 + 300.000; CNR 120.000 al 10 % con cancelaciones de 40.000; CR 50.000 al 20 %; AT total 300.000; AF 470.000 con valor residual 50.000; saldo acumulado del año 3: 1.080.000. Alícuota de IG 35 %.",
+      "easy": "Calculás primero el BN del inversor con la fórmula; sumándole lo que se llevaron los bancos tenés el modificado, y sacándole el ahorro impositivo, el puro.",
+      "steps": [
+        "Comprobación del cuadro: saldos acumulados 0 → 300.000 → 710.000 → 1.080.000.",
+        "BN inversor = 1.080.000 − 600.000 + 300.000 + 50.000 − 50.000 = $780.000.",
+        "Gasto financiero: intereses del CNR 12.000 + 8.000 + 4.000 = 24.000; CR 50.000 × 20 % × 3 = 30.000 → GF = $54.000.",
+        "BN modificado = BN inversor + BN de los bancos = 780.000 + 54.000 = $834.000.",
+        "BN puro = BN mod − GF × 35 % = 834.000 − 18.900 = $815.100.",
+        "No se puede calcular el punto de equilibrio modificado (no se separa el CTV en fijos y variables) ni el WACC (falta Kcap, que saldría por CAPM conociendo la industria).",
+        "La TOR sale de un cuadro con los aportes como egresos y los saldos propios como ingresos; la TIR mod, de un cuadro de ingresos y egresos con AF, AT, IVA inversión, HD e IG como egresos y utilidad antes de HD e IG, intereses, amortizaciones y recupero de IVA como ingresos."
+      ]
+    },
+    {
+      "h": "Final 24/02/2025 · Indicadores del inversor",
+      "p": "Cuadro de fuentes y usos de 4 años: aportes 3.000 (año 0) y 500 (año 1); saldos propios 0, 820, 1.650, 1.150 y 2.100; AF total 3.800 con amortizaciones acumuladas 2.200; AT total 930; CR 250; los bancos cobraron 500.",
+      "easy": "En el año 4 recuperás lo que queda: valor residual + AT − CR.",
+      "tables": [
+        {
+          "title": "Cuadro de ingresos y egresos del inversor",
+          "head": [
+            "Año",
+            "Egresos (aportes / recupero)",
+            "Ingresos (saldo propio)",
+            "Saldo anual",
+            "Saldo acumulado",
+            "Actualizado al 15 %"
+          ],
+          "rows": [
+            [
+              "Año 0",
+              "3.000",
+              "0",
+              "-3.000",
+              "-3.000",
+              "-3.000,0"
+            ],
+            [
+              "Año 1",
+              "500",
+              "820",
+              "320",
+              "-2.680",
+              "278,3"
+            ],
+            [
+              "Año 2",
+              "0",
+              "1.650",
+              "1.650",
+              "-1.030",
+              "1.247,6"
+            ],
+            [
+              "Año 3",
+              "0",
+              "1.150",
+              "1.150",
+              "120",
+              "756,1"
+            ],
+            [
+              "Año 4",
+              "-2.280",
+              "2.100",
+              "4.380",
+              "4.500",
+              "2.504,3"
+            ]
+          ],
+          "note": "Recupero en el año 4: VR del AF (3.800 − 2.200 = 1.600) + AT 930 − CR 250 = 2.280, como egreso negativo."
+        }
+      ],
+      "steps": [
+        "BN inversor = 4.500; BN modificado = 4.500 + 500 = 5.000.",
+        "VAN al 15 % = 1.786,3; TOR ≈ 33,9 % (la tasa que anula el VAN).",
+        "PRI del inversor: el acumulado pasa de −1.030 a +120 en el año 3 → 2 + 1.030 / 1.150 = 2,90 años.",
+        "Si se vende una maquinaria en el año 3: baja el activo fijo, sube «otros ingresos» y no cambian el AT ni «otros egresos»."
+      ]
+    },
+    {
+      "h": "Mesa especial 2021 · Beneficio neto del inversor (punto 13)",
+      "p": "Saldo acumulado del año 4: 5.050; aportes de capital 2.380; AT total 1.000; AF 2.630 con amortizaciones 2.120; créditos renovables 480.",
+      "easy": "Misma fórmula: el resultado coincide con el que figura al pie del cuadro.",
+      "steps": [
+        "VR del AF = 2.630 − 2.120 = 510 → BN inversor = 5.050 − 2.380 + 1.000 + 510 − 480 = 3.700."
+      ]
+    },
+    {
+      "h": "Mesa especial 2021 · Elegir entre dos proyectos (punto 12)",
+      "p": "A y B: TIR 19 %, TIR m 41 %, inversión 80, Kd 11 %, Kcap 20 %, riesgo país 2.200 pb, bono del Tesoro 1,74 %; A: PRI 3, β 1,16, 40 % financiado, WACC 16,4 %; B: PRI 2, β 1,08, 35 % financiado, WACC 16,9 %.",
+      "easy": "Rinden lo mismo: elegís el de menos riesgo y recupero más rápido.",
+      "steps": [
+        "Los WACC cierran sin escudo fiscal: A = 11 % × 0,40 + 20 % × 0,60 = 16,4 %; B = 11 % × 0,35 + 20 % × 0,65 = 16,9 %.",
+        "Ambos son viables: TIR 19 % > WACC, y para el inversor TIR m 41 % > Kcap 20 %.",
+        "Resolución propuesta (no oficial): B. Con igual rentabilidad, recupera la inversión un año antes, tiene menor β (menos riesgo sistemático) y menos deuda, algo valioso con riesgo país de 2.200 pb. Además, con betas distintas el Kcap no debería ser igual para los dos: el de A debería ser mayor."
+      ]
+    },
+    {
+      "h": "Teórica · Objetivos del dimensionamiento financiero",
+      "p": "Determinar la estructura de financiación total del proyecto (cuánto aporte de capital y cuánto crédito renovable y no renovable, en qué condiciones) y determinar la rentabilidad del inversor (BN del inversor, PRI, TOR), además de recalcular los indicadores del proyecto (modificados).",
+      "easy": "Decidir cómo se financia y cuánto gana el que pone la plata."
+    },
+    {
+      "h": "Teórica · Fuentes de financiamiento",
+      "p": "Aporte de capital propio de los inversores (como mínimo el 50 %; capital inmovilizado si financia AF y circulante si financia AT); créditos no renovables de instituciones financieras, a mediano y largo plazo, para bienes de uso; créditos renovables de proveedores, a corto plazo, para MP y bienes de cambio. Los fondos autogenerados (utilidades + amortizaciones) financian el crecimiento.",
+      "easy": "Socios, bancos y proveedores."
+    },
+    {
+      "h": "Teórica · Fondos autogenerados",
+      "p": "Se forman con las utilidades económicas (después de HD e IG) y las amortizaciones (que son gasto pero no salida de caja). Le importan al inversor porque permiten reinvertir o crecer sin nuevos aportes. En el cuadro de resultados se ven solo en parte (la utilidad y la amortización por separado); se identifican mejor en el cuadro de fuentes y usos (fuentes − usos + amortizaciones).",
+      "easy": "La plata que el propio proyecto genera para seguir creciendo."
+    },
+    {
+      "h": "Teórica · ¿Por qué el punto de equilibrio financiero está más a la derecha?",
+      "p": "Porque el gasto financiero (intereses, gastos bancarios y amortización de preoperativos) se suma a los costos fijos: hace falta vender más para cubrirlos.",
+      "easy": "Más costos fijos, más ventas para empatar."
+    },
+    {
+      "h": "Teórica · ¿La rentabilidad del inversor es la del proyecto?",
+      "p": "No. En el económico coinciden porque el inversor pone todo; con financiación, el inversor aporta menos y paga intereses: su BN es menor que el del proyecto, pero su tasa de retorno (TOR) puede ser mayor si la tasa del crédito es menor que la rentabilidad del proyecto (efecto palanca).",
+      "easy": "Con deuda, el inversor gana menos en total pero más por cada peso que puso."
+    },
+    {
+      "h": "Teórica · IVA de intereses y gastos bancarios",
+      "p": "Los intereses y gastos preoperativos (año 0) se activan al AF con su IVA, que aumenta el IVA inversión; ese IVA se recupera después con el IVA del plan de explotación, que es más bajo porque crecen los costos con IVA; por eso el recupero tarda más.",
+      "easy": "El IVA de los intereses iniciales va a la inversión y se recupera más lento."
+    },
+    {
+      "h": "Choice · Respuestas que se repiten",
+      "p": "Máquinas por sección: programa / capacidad real por máquina, redondeando al entero mayor. Grado de aprovechamiento: programa / capacidad real de la sección. Ciclo de elaboración: desde el ingreso de la MP al área productiva hasta la salida del producto al depósito. Cargos diferidos: constitución de la empresa, puesta en marcha, investigaciones y estudios, patentes, intereses y gastos preoperativos. Columnas que se compensan en la formulación: inversión en AF y amortizaciones. MP a comprar: desde el plan de ventas, con la política de stocks y los desperdicios. Amortización más conveniente: decreciente. Rubros de AT: mínimo en caja y banco, créditos por ventas, bienes de cambio e IVA. El recupero de IVA no empieza en el año 0. Momento 0: inicio de la instalación. Al tomar financiación aumentan el CTV y la inversión en AT; el gasto de puesta en marcha no cambia. El VAN a tasa 0 (BN) está en el saldo acumulado del año N. Planes del cuadro de fuentes y usos: inversiones, financiación, explotación, fiscal y aplicación de la utilidad.",
+      "easy": "Repasá estas definiciones cortas: son la mitad del choice."
+    },
+    {
+      "h": "Sube, baja o no cambia · Más plazo de cobro o más tasa del CNR",
+      "p": "Más plazo de cobro: sube la inversión en AT (créditos por ventas), bajan la TIR pura y modificada, el VAN y la TOR; sube el PRI. Más tasa del CNR: sube el gasto financiero, sube el punto de equilibrio y el Kd; baja el BN del inversor y la TOR; la TIR pura y el BN puro no cambian (son sin financiación); el apalancamiento empeora.",
+      "easy": "Lo que tarda en entrar o cuesta más financiar siempre empeora al inversor; lo «puro» no se toca con la financiación."
+    }
+  ]
+}

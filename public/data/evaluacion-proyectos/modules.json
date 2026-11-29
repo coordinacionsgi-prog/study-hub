@@ -1,0 +1,38 @@
+[
+  {
+    "id": "proyecto-comercial",
+    "title": "El proyecto y el dimensionamiento comercial",
+    "unidad": "1er parcial",
+    "description": "Qué es un proyecto de inversión, etapas, actores, condiciones de trabajo y el dimensionamiento comercial: mercados, estrategias, las 4P y el plan de ventas."
+  },
+  {
+    "id": "tecnico-organizacional",
+    "title": "Dimensionamiento técnico y organizacional",
+    "unidad": "1er parcial",
+    "description": "Localización, definición técnica, balance de materiales y de línea (máquinas, aprovechamiento, cuello de botella), puesta en marcha, evolución de las mercaderías y lo organizacional, legal y ambiental, con ejemplos resueltos."
+  },
+  {
+    "id": "economico",
+    "title": "Dimensionamiento económico",
+    "unidad": "1er parcial",
+    "description": "Inversiones en activo fijo y de trabajo, amortizaciones, costo total de lo vendido, punto de equilibrio, cuadro de formulación e indicadores (BN, PRI, VAN, VFN, TIR)."
+  },
+  {
+    "id": "financiero",
+    "title": "Dimensionamiento financiero",
+    "unidad": "2do parcial",
+    "description": "Por qué financiar, los 14 impactos, créditos renovables y no renovables, planilla resumen y Kd, gasto financiero, cuadro de fuentes y usos, beneficio neto del inversor, TIR modificada, TOR, WACC, CAPM y apalancamiento."
+  },
+  {
+    "id": "riesgo",
+    "title": "Riesgo e incertidumbre",
+    "unidad": "2do parcial",
+    "description": "Gestión del riesgo (ISO 31000), sensibilidad, alternativas, escenarios, tasa agregada y CAPM, Montecarlo y FMEA."
+  },
+  {
+    "id": "final",
+    "title": "El final: ejercicios resueltos y preguntas",
+    "unidad": "Final",
+    "description": "Formato del examen, dos finales con su resolución (fuentes y usos, beneficios netos, VAN, TOR, PRI), la mesa especial 2021 resuelta y las preguntas teóricas y de opción múltiple que se repiten."
+  }
+]

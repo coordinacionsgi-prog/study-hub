@@ -1,0 +1,109 @@
+{
+  "intro": "El proyecto se arma por dimensionamientos encadenados: el comercial define cuánto y a qué precio vender; el técnico convierte eso en una planta (balance de línea) y el organizacional en una estructura; el económico calcula inversiones, costos e indicadores del proyecto puro; el financiero agrega la deuda y mide al inversor; y el de riesgo prueba qué tan firmes son los resultados.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Comercial",
+      "subtitle": "Plan de ventas (P, Q)",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 290,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Técnico",
+      "subtitle": "Balance de línea, CEM",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 540,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Organizacional",
+      "subtitle": "RRHH, legal, ambiental",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 160,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Económico",
+      "subtitle": "Inversiones, BN, VAN, TIR",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 420,
+      "y": 260,
+      "w": 210,
+      "h": 90,
+      "title": "Financiero",
+      "subtitle": "Fuentes y usos, TOR, WACC",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n6",
+      "x": 680,
+      "y": 260,
+      "w": 200,
+      "h": 90,
+      "title": "Riesgo",
+      "subtitle": "Sensibilidad, escenarios",
+      "color": "#4bb3c7"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n5",
+      "n6"
+    ]
+  ],
+  "comparisons": [
+    [
+      "CNR vs CR",
+      "El no renovable se amortiza (banco, largo plazo, bienes de uso); el renovable solo paga intereses (proveedor, corto plazo)."
+    ],
+    [
+      "Valor contable vs inversión en AT",
+      "El valor contable es el saldo del rubro; la inversión es solo la parte desembolsada, porque amortizaciones y utilidades financian MCySE, stock de PT y créditos por ventas."
+    ],
+    [
+      "Fuentes y usos vs ingresos y egresos",
+      "Uno prueba la capacidad de pago con todos los fondos; el otro arma los flujos para calcular indicadores."
+    ],
+    [
+      "BN modificado vs BN puro vs BN inversor",
+      "Modificado = inversor + bancos; puro = modificado − ahorro impositivo; inversor = lo que le queda a quien aportó."
+    ],
+    [
+      "WACC vs Kcap",
+      "El costo promedio de toda la financiación contra el costo del capital propio (CAPM)."
+    ]
+  ]
+}

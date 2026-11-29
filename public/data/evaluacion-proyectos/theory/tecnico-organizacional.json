@@ -1,0 +1,151 @@
+{
+  "thesis": "El dimensionamiento técnico traduce el plan de ventas en una planta: dónde (localización), qué (definición técnica), cuánto procesa cada etapa (balance de materiales) y cuántas máquinas hacen falta (balance de línea). De acá salen la capacidad instalada y las inversiones en activo fijo del económico.",
+  "examTip": "Máquinas = programa / capacidad real por máquina, redondeado SIEMPRE hacia arriba. Aprovechamiento = programa / capacidad real de la sección. El cuello de botella es la sección con mayor aprovechamiento.",
+  "concepts": [
+    "Matriz de localización",
+    "Balance de materiales",
+    "Mermas y desperdicios",
+    "Ritmo de trabajo",
+    "Capacidad real",
+    "Cantidad de máquinas",
+    "Aprovechamiento seccional",
+    "Cuello de botella",
+    "Puesta en marcha",
+    "Cuadro de evolución de las mercaderías",
+    "SA y SRL"
+  ],
+  "sections": [
+    {
+      "h": "Localización y definición técnica",
+      "p": "Macro y microlocalización, por elección subjetiva o racional con la matriz de localización: cada factor (transporte, mano de obra, abastecimiento, mercado, clima, terrenos, energía, legales…) tiene un peso (IRFP) y cada alternativa una calificación (DRFA); se suman los productos y gana el mayor total (en el ejemplo de la cátedra, 120 contra 90 y 101). Definición técnica: planos, listado de materiales, especificaciones, normas, plan de ensayos y acondicionamiento.",
+      "easy": "Ponderás cada factor por su importancia y te quedás con la ciudad de mayor puntaje."
+    },
+    {
+      "h": "Del plan de ventas al balance de línea",
+      "p": "Plan de ventas → plan de producción → programa de producción (según ciclos de venta y compra). Proceso: tecnologías, diagrama de flujo de fabricación y control, medios, calificación de operadores, mantenimiento; plantas monoproducto, multiproducto o multipropósito; etapas paralelas para balancear equipos discontinuos con continuos. Balance de materiales: producción por unidad de tiempo en cada etapa, considerando mermas (lo que entra a una etapa = lo que sale / (1 − merma)). Balance de línea: cantidad de máquinas, capacidad real, aprovechamientos seccionales, cuello de botella y capacidad máxima de la línea. Cuidado con los redondeos; analizar tercerizar o vender capacidad ociosa.",
+      "easy": "Vas de atrás para adelante: si querés 60 t de producto y hay mermas, tenés que meter más de 60 t de materia prima."
+    },
+    {
+      "h": "Ejemplo resuelto (propio) · Balance de materiales y de línea",
+      "p": "Producción final 60.000 kg/año. Mermas no recuperables: corte 5 %, mecanizado 20 %, terminación 5 %, envasado 0 %. Ritmo: 365 − 15 vacaciones − 10 feriados − 104 fines de semana = 236 días × 8 h = 1.888 h; menos 96 h de paro = 1.792 h activas. Capacidad teórica por máquina (kg/h) y rendimiento: corte 600 y 0,8; mecanizado 40 y 0,8; terminación 62 y 0,9; envasado 46 y 0,95.",
+      "easy": "Primero cuánta materia prima entra en cada etapa; después cuántas máquinas hacen falta y cuál queda más justa.",
+      "tables": [
+        {
+          "title": "Balance de materiales (kg/año)",
+          "head": [
+            "Sección",
+            "Merma",
+            "Alimentación",
+            "Desperdicio",
+            "Producción"
+          ],
+          "rows": [
+            [
+              "Corte",
+              "5 %",
+              "83.102",
+              "4.155",
+              "78.947"
+            ],
+            [
+              "Mecanizado",
+              "20 %",
+              "78.947",
+              "15.789",
+              "63.158"
+            ],
+            [
+              "Terminación",
+              "5 %",
+              "63.158",
+              "3.158",
+              "60.000"
+            ],
+            [
+              "Envasado",
+              "0 %",
+              "60.000",
+              "0",
+              "60.000"
+            ]
+          ],
+          "note": "Consumo de MP: 83.102 kg; desperdicio total 27,8 %."
+        },
+        {
+          "title": "Balance de línea",
+          "head": [
+            "Sección",
+            "Programa (kg)",
+            "Cap. real por máquina",
+            "Máquinas",
+            "Cap. de la sección",
+            "Aprovechamiento"
+          ],
+          "rows": [
+            [
+              "Corte",
+              "78.947",
+              "860.160",
+              "1",
+              "860.160",
+              "9,2 %"
+            ],
+            [
+              "Mecanizado",
+              "63.158",
+              "57.344",
+              "2",
+              "114.688",
+              "55,1 %"
+            ],
+            [
+              "Terminación",
+              "60.000",
+              "99.994",
+              "1",
+              "99.994",
+              "60,0 %"
+            ],
+            [
+              "Envasado",
+              "60.000",
+              "78.310",
+              "1",
+              "78.310",
+              "76,6 %"
+            ]
+          ],
+          "strong": [
+            3
+          ],
+          "note": "Cuello de botella: Envasado (76,6 %). Capacidad máxima de la línea ≈ 78.310 kg/año de producto final."
+        }
+      ]
+    },
+    {
+      "h": "Mesa especial 2021 · Tabla de capacidad (punto 10)",
+      "p": "Datos: SO 02 con programa 9.000, 4 máquinas, aprovechamiento 75 %, se piden A (capacidad real por máquina) y B (capacidad de la sección); SO 03 con programa 12.000, 5.500 por máquina y 2 máquinas (11.000), se pide D (aprovechamiento). La SO 01 depende del legajo (X).",
+      "easy": "Aprovechamiento = programa / capacidad de la sección; despejás lo que falta.",
+      "steps": [
+        "B = 9.000 / 0,75 = 12.000; A = 12.000 / 4 = 3.000 por máquina.",
+        "D = 12.000 / 11.000 = 109,1 %: supera el 100 %, la SO 03 no llega al programa y es el cuello de botella.",
+        "Recomendación: agregar una tercera máquina en la SO 03 (16.500 de capacidad, aprovechamiento 72,7 %), o tercerizar el faltante; recalcular la capacidad de la línea con la nueva sección más cargada."
+      ]
+    },
+    {
+      "h": "Puesta en marcha y evolución de las mercaderías",
+      "p": "Durante la puesta en marcha (3 meses en la cátedra) la producción sube en rampa (por ejemplo 0→5 %, 5→25 %, 25→100 %; se toma el promedio de cada mes) y los desperdicios son mayores. Producción del año 1 = producción de la puesta en marcha + resto del año a ritmo normal. Cuadro de evolución de las mercaderías: ventas, Δ stock de PT, producción, mercadería en curso y semielaborada, desperdicio no recuperable, consumo de MP, Δ stock de MP y compras de MP. MCySE = (programa anual / días por año) × días del ciclo de elaboración (desde que entra la MP hasta que sale el producto). Stock promedio de PT = producción del período entre entregas / 2 (+ stock de seguridad). Ventas del año 1 = producción − stock de PT formado.",
+      "easy": "El primer año producís menos y además tenés que llenar los stocks, por eso vendés menos."
+    },
+    {
+      "h": "Organizacional, legal y ambiental",
+      "p": "Se hace en paralelo al técnico. RRHH (descripción de puestos, plan de carrera y capacitación, evaluación de desempeño, resolución de conflictos), sistemas de organización y control, comunicaciones con los stakeholders, tecnologías de información (hardware, ERP). Legal: constitución de la empresa, leyes, convenio colectivo, contratos con clientes y proveedores, garantías. Ambiental: RSE obligatoria y recomendable; estudio de impacto ambiental (línea base, identificación, evaluación, plan de manejo, monitoreo y cierre). Formulación: manual de normas y procedimientos, plan comunicacional, carpeta de contratos e informe de vinculación ambiental. Sus inversiones suelen menospreciarse.",
+      "easy": "La parte «blanda» también cuesta plata y hay que presupuestarla."
+    },
+    {
+      "h": "SA o SRL",
+      "p": "SRL: entre 2 y 50 socios, capital en cuotas sociales, más simple y económica de constituir, sin presentar balances ante la IGJ; conviene en emprendimientos chicos o familiares. SA: capital en acciones, admite muchos socios y transferencia de acciones; conviene cuando hace falta conseguir capital externo o crecer con nuevos inversores.",
+      "easy": "SRL para lo chico y entre pocos; SA si vas a salir a buscar inversores."
+    }
+  ]
+}
