@@ -1,0 +1,32 @@
+{
+  "thesis": "La medición del trabajo fija cuánto debe tardar un operario calificado a ritmo normal. Se cronometra (tiempo observado), se valora el ritmo para pasarlo a tiempo normal o básico, y se le suman los suplementos para llegar al tiempo tipo o asignado.",
+  "examTip": "TN = TO × V/100; TTA = Σ TN × (1 + suplementos), y los elementos automáticos (máquina) van sin suplementos. Fijos según OIT: necesidades personales 5 % hombres / 7 % mujeres + fatiga básica 4 % → 9 % o 11 %.",
+  "concepts": [
+    "Tiempo observado TO",
+    "Valoración del ritmo V",
+    "Tiempo normal o básico",
+    "Suplementos fijos",
+    "Suplementos variables",
+    "Suplementos de aplicación selectiva",
+    "Tiempo tipo (TTA)",
+    "Tamaño de muestra",
+    "Muestreo del trabajo"
+  ],
+  "sections": [
+    {
+      "h": "Cronometraje y valoración",
+      "p": "Se divide la tarea en elementos (con un inicio y un fin claros), se toman lecturas en varios ciclos y se valora el ritmo de cada lectura comparándolo con el ritmo normal (100). Tiempo normal = TO × V/100. Tamaño de muestra (método de la fórmula): n = [40·√(n'·ΣT² − (ΣT)²)/ΣT]², con n' las observaciones tomadas; si n ≤ n', la muestra alcanza.",
+      "easy": "La valoración corrige el reloj: si el operario va más rápido que lo normal, el tiempo normal es mayor que el observado."
+    },
+    {
+      "h": "Suplementos",
+      "p": "Fijos (siempre): necesidades personales (5 % hombres, 7 % mujeres) y fatiga básica (4 %). Variables (solo si las condiciones lo justifican, tabla OIT): trabajar de pie (2 %), postura anormal, uso de fuerza, iluminación deficiente, condiciones atmosféricas, concentración o precisión, ruido, tensión mental, monotonía, tedio. De aplicación selectiva: contingencias (no más del 5 %), especiales (afilar, limpiar, preparar máquinas), por características del proceso, por interrupciones de máquina y discrecionales (estos últimos no van en el tiempo asignado).",
+      "easy": "Los suplementos dan tiempo para descansar e ir al baño; los variables premian condiciones más duras."
+    },
+    {
+      "h": "Muestreo del trabajo",
+      "p": "Técnica estadística: se hacen observaciones instantáneas a intervalos aleatorios y se registra qué se está haciendo (máquina funcionando, parada y por qué). El porcentaje de observaciones de cada actividad estima el porcentaje de tiempo que ocupa. Sirve para medir tiempos improductivos y fijar suplementos con muchos operarios o máquinas a la vez.",
+      "easy": "Con muchas «fotos» al azar sabés qué porcentaje del tiempo se trabaja y cuánto se espera."
+    }
+  ]
+}

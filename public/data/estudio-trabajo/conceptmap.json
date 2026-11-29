@@ -1,0 +1,105 @@
+{
+  "intro": "La empresa como sistema que transforma recursos; el producto que se diseña; el método con que se hace (ingeniería de métodos); cuánto tiempo debe llevar (medición del trabajo); y cuánto se produce con los recursos usados (productividad y TOC), en condiciones seguras y ergonómicas.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Sistema empresario",
+      "subtitle": "Recursos, UEA",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 290,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Producto",
+      "subtitle": "Diseño y calidad",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 540,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Métodos",
+      "subtitle": "Diagramas, mejoras",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 540,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Medición",
+      "subtitle": "TO, V, suplementos, TTA",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 290,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Productividad",
+      "subtitle": "TOC, capacidades",
+      "color": "#b06ad9"
+    },
+    {
+      "id": "n6",
+      "x": 40,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Seguridad y ergonomía",
+      "subtitle": "CyMAT",
+      "color": "#4bb3c7"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n3"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n4",
+      "n5"
+    ],
+    [
+      "n1",
+      "n6"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Estudio de métodos vs medición",
+      "Uno mejora cómo se hace; el otro fija cuánto debe tardar."
+    ],
+    [
+      "Tiempo observado vs normal vs tipo",
+      "El cronometrado; corregido por valoración; y con suplementos."
+    ],
+    [
+      "Suplementos fijos vs variables",
+      "Los fijos siempre (necesidades y fatiga básica); los variables solo si las condiciones lo justifican."
+    ],
+    [
+      "UEA en serie vs en paralelo",
+      "En serie manda la más lenta; en paralelo las capacidades se suman."
+    ]
+  ]
+}

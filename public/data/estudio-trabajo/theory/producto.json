@@ -1,0 +1,20 @@
+{
+  "thesis": "La ingeniería de producto define qué se fabrica: el producto no es solo el bien en sí, sino también el know-how, el envase, la calidad, la logística, la marca, la garantía, la financiación, los repuestos y la disposición final. Los errores de diseño se pagan después en productividad.",
+  "examTip": "Calidad: conformidad con requisitos (Crosby) o adecuación al uso (Juran). Se define con características estructurales, sensoriales, temporales y éticas.",
+  "concepts": [
+    "Producto ampliado",
+    "Proceso creativo",
+    "Calidad (Crosby, Juran)",
+    "Características de calidad",
+    "Taguchi",
+    "Errores de diseño",
+    "Etapas: mercado, diseño, fabricación"
+  ],
+  "sections": [
+    {
+      "h": "Del mercado a la fabricación",
+      "p": "Etapas: recabar información del mercado, investigación y desarrollo, boceto, diseño preliminar, ingeniería de detalle, cálculos, ensayos y prototipos. Errores típicos: interpretar mal el mercado, errores antropométricos o ergonómicos, poca estandarización de componentes, normas de calidad incorrectas, sub o sobredimensionamiento, tolerancias exageradas o escasas, no adaptar el diseño al proceso productivo y materiales inadecuados. Taguchi: diseño robusto, que el producto funcione bien aunque varíen las condiciones (función de pérdida de calidad).",
+      "easy": "Lo que se diseña mal se fabrica caro."
+    }
+  ]
+}

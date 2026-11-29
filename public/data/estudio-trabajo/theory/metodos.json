@@ -1,0 +1,21 @@
+{
+  "thesis": "La Ingeniería de Métodos estudia cómo se hace el trabajo para hacerlo más fácil, seguro y productivo: identifica lo que perturba el proceso, registra, examina críticamente, propone mejoras, las implanta y las mantiene.",
+  "examTip": "Para el examen crítico usá las preguntas: qué se hace, por qué, dónde, cuándo, quién y cómo; con eso decidís eliminar, combinar, reordenar o simplificar.",
+  "concepts": [
+    "Seleccionar, registrar, examinar, idear, definir, implantar, mantener",
+    "Símbolos: operación, inspección, transporte, demora, almacenamiento",
+    "Cursograma sinóptico y analítico",
+    "Diagrama de recorrido",
+    "Diagrama de hilos",
+    "Hombre-máquina",
+    "Bimanual",
+    "Eliminar, combinar, reordenar, simplificar"
+  ],
+  "sections": [
+    {
+      "h": "Metodología y diagramas",
+      "p": "Pasos: seleccionar el trabajo a estudiar, registrar los hechos, examinarlos críticamente, idear el método mejorado, definirlo, implantarlo y mantenerlo. Diagramas: cursograma sinóptico (solo operaciones e inspecciones), analítico (todas las actividades de un operario, material o equipo), de recorrido (sobre el plano), de hilos (longitudes de los recorridos), hombre-máquina (tiempos de cada uno para ver esperas) y bimanual (qué hace cada mano). Símbolos: operación (modifica, monta, informa o planifica), inspección (verifica cantidad o calidad), transporte, demora y almacenamiento (controlado y a la espera de ser pedido).",
+      "easy": "Antes de mejorar hay que dibujar cómo se hace hoy."
+    }
+  ]
+}

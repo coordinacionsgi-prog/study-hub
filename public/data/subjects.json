@@ -83,5 +83,10 @@
     "id": "mecanica-mecanismos",
     "title": "Mecánica y Mecanismos",
     "description": "Final: cinemática del cuerpo rígido (CIR, planetarios), mecanismos, correas, engranajes, levas, vibraciones y juntas, con finales resueltos y la teoría tomada por fecha."
+  },
+  {
+    "id": "estudio-trabajo",
+    "title": "Estudio del Trabajo",
+    "description": "Final: sistema empresario, ingeniería de producto y de métodos, medición del trabajo (suplementos, TTA), productividad y TOC, seguridad y ergonomía, con finales 2025 resueltos."
   }
 ]

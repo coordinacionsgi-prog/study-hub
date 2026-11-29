@@ -1,0 +1,26 @@
+{
+  "thesis": "La productividad es lo que se produce dividido los recursos usados. Puede ser total o específica de un recurso (mano de obra, tecnología, materiales). En un sistema que funciona con la teoría de restricciones, la producción la fija el cuello de botella (la UEA de menor capacidad), con el sistema lleno.",
+  "examTip": "Capacidad de una UEA = 60/TTA (unid/h). Si hay UEA en paralelo, se suman; el sistema produce lo que permite la menor. La productividad de la mano de obra real usa las horas reales: horas estándar / eficiencia.",
+  "concepts": [
+    "Productividad total y específica",
+    "Capacidad = 1/tiempo tipo",
+    "Teoría de restricciones (TOC)",
+    "Cuello de botella",
+    "Sistema lleno",
+    "Eficiencia de mano de obra",
+    "Costo horario de recursos",
+    "Aprovechamiento de materiales"
+  ],
+  "sections": [
+    {
+      "h": "Capacidad, cuello de botella y productividad",
+      "p": "Capacidad de una UEA = 60/TTA (unidades por hora). En TOC el ritmo del sistema lo da la restricción y no conviene producir de más en las demás. Productividad específica de un recurso = producción / costo del recurso (por ejemplo piezas por $ de mano de obra). Horas reales = horas estándar / eficiencia. Productividad estándar de la tecnología: se suman los costos horarios de las máquinas (valor amortizable / vida útil) y se divide la producción estándar del turno por ese costo.",
+      "easy": "La cadena va tan rápido como su eslabón más lento."
+    },
+    {
+      "h": "Aprovechamiento de materiales",
+      "p": "Aprovechamiento = peso útil de producto terminado / peso de materia prima comprada. Se reconstruye hacia atrás: si una operación saca un x % del peso, el peso antes era P/(1 − x). Se suman los desperdicios de corte y las piezas descartadas.",
+      "easy": "Se camina del producto terminado hacia la barra, deshaciendo cada pérdida."
+    }
+  ]
+}

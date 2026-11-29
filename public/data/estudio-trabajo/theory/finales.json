@@ -1,0 +1,49 @@
+{
+  "thesis": "El final práctico es un caso con datos: un estudio de tiempos (consistencia de la muestra, tiempo tipo con suplementos) o un sistema de UEA bajo teoría de restricciones (capacidades, producción por turno y productividad), a veces con aprovechamiento de materiales o costos de tecnología. La teoría se toma aparte.",
+  "examTip": "Mostrá todos los pasos: el enunciado lo exige y se corrige así. Una resolución con el resultado bien pero sin pasos se marcó con 0.",
+  "concepts": [
+    "Consistencia de la muestra",
+    "TTA",
+    "Aprovechamiento",
+    "Capacidades por sector",
+    "Producción por turno",
+    "Productividad de mano de obra"
+  ],
+  "sections": [
+    {
+      "h": "Final 12/02/2025 · fresado de la segunda cara",
+      "p": "Estudio de 10 ciclos con 5 elementos: A (asir y fijar, poner en marcha), B (fresado automático, 75 s), C (detener, sacar y apoyar la pieza), D (verificar con calibre: precisión moderada y poca iluminación) y E (dejar la pieza y tomar la siguiente); los manuales se hacen de pie. 1) Consistencia de la muestra con los tiempos de ciclo (n' = 10). 2) TTA con suplementos. 3) Aprovechamiento: pieza terminada de 500 g; la segunda cara saca el 18 %, la primera el 15 %; de una barra de 6 m salen 10 piezas desperdiciando el 5 %, y de cada 10 piezas se descarta 1.",
+      "easy": "Primero sumás cada ciclo y ves si 10 observaciones alcanzan; después pasás cada elemento a tiempo normal y le sumás los suplementos; el automático va sin suplementos.",
+      "steps": [
+        "1) Tiempos de ciclo: 153, 154, 156, 163, 163, 160, 167, 168, 159, 153 s → ΣT = 1.596, ΣT² = 255.002.",
+        "n = [40·√(10·255.002 − 1.596²)/1.596]² = 1,76 → hacen falta 2 observaciones y se tomaron 10: la muestra es consistente.",
+        "2) Tiempos normales (promedio de TO × V/100): A = 25,56 s, C = 25,20 s, D = 12,105 s, E = 18,20 s; B = 75 s (automático).",
+        "Suplementos: fijos 11 % (7 % necesidades + 4 % fatiga) + de pie 2 % → 13 % en A, C y E; en D se suman precisión 2 % e iluminación 2 % → 17 %.",
+        "TTA = 28,88 + 75 + 28,47 + 14,16 + 20,57 = 167,08 s. (En la resolución corregida D da 12,145 por un error de suma y el total figura como 164,07, aunque sus propios términos suman 167,07.)",
+        "3) Hacia atrás: antes de la segunda cara 500/0,82 = 609,76 g; antes de la primera 609,76/0,85 = 717,36 g; barra = 10 × 717,36/0,95 = 7.551,2 g. Útil: 9 × 500 = 4.500 g → aprovechamiento = 59,59 %.",
+        "Ojo: en el examen corregido una resolución con 59,59 % sin desarrollo tuvo 0 en este punto. Si los porcentajes se toman sobre el peso inicial de la pieza (1 − 0,15 − 0,18), da 57,28 %. Conviene escribir el supuesto y mostrar cada paso."
+      ]
+    },
+    {
+      "h": "Final 26/02/2025 · teoría de restricciones (corregido 5/5)",
+      "p": "Pesaje (operaria A, Tp 2,45 min), elaboración + fraccionamiento en dos líneas paralelas (operario B: 1,85 + 2,48 min; operario C: 1,90 + 2,65 min) y empaque (operaria D, 2,22 min). Los Tp son tiempos básicos; suplementos variables 5 %, 10 % y 8 %; turno de 8 a 16 h; TOC con sistema lleno. a) Capacidades. b) Piezas completas por turno. c) Productividad específica real de la mano de obra de elaboración: B hizo 80 piezas y C 78, eficiencia 0,72 y 20 $/h.",
+      "easy": "Las operarias llevan 11 % de fijos y los operarios 9 %; en el sector del medio las dos líneas se suman. El sector más lento manda el ritmo del turno.",
+      "steps": [
+        "a) Pesaje: 2,45 × 1,16 = 2,842 min → 21,11 X/h. Elaboración: B 5,153 min y C 5,415 min (×1,19) → 11,64 + 11,08 = 22,73 X/h. Empaque: 2,22 × 1,19 = 2,642 min → 22,71 X/h.",
+        "b) Restricción: pesaje con 21,11 X/h × 8 h = 168,9 → 168 piezas completas por turno.",
+        "c) Horas reales = horas estándar/eficiencia: B = 80 × 5,153/60/0,72 = 9,54 h; C = 9,78 h → costo = 386,4 $ → productividad = 158/386,4 = 0,409 pz/$."
+      ]
+    },
+    {
+      "h": "Final 18/02/2022 · productividad estándar de la tecnología (planteo)",
+      "p": "Línea de transformadores toroidales con corte (sierra automática con set-up, carga, operación y descarga, 5 piezas por barra), recocido por lotes de 50, bobinado, encapsulado por lotes de 15, impresión en paralelo, ensamble y control; turnos de 7 h con 45 min de almuerzo y 15 de limpieza, TOC, sin lotes a medio procesar y sistema lleno. Se pide la productividad específica estándar de la tecnología con las vidas útiles y valores amortizables de cada máquina.",
+      "easy": "Primero encontrás cuántas piezas completas salen por turno (manda el cuello de botella y los lotes enteros); después sumás el costo horario de cada máquina y dividís.",
+      "steps": [
+        "Tiempo disponible: 7 h − 45 min − 15 min = 6 h = 360 min por turno.",
+        "Capacidad de cada recurso por pieza (en los de lote: tiempo de lote / tamaño de lote; en la sierra, el set-up se descuenta una vez por turno y la operación es por barra de 5 piezas).",
+        "La producción del turno la fija la restricción, redondeando a lotes completos (no pueden quedar lotes a medio procesar).",
+        "Costo horario de cada máquina = valor amortizable / vida útil; productividad de la tecnología = producción / (Σ costo horario × horas del turno)."
+      ]
+    }
+  ]
+}

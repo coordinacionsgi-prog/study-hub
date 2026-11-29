@@ -1,0 +1,26 @@
+{
+  "thesis": "El Estudio del Trabajo mira la empresa como un sistema: entran recursos (tecnología, edificios, información, servicios, medios de cambio, recursos humanos y materiales), se transforman en unidades vinculadas entre sí y salen productos. La unidad mínima de análisis es la Unidad Elemental de Actividad (UEA).",
+  "examTip": "Contenido de una actividad = contenido básico + trabajo suplementario por mal diseño del producto + por métodos ineficientes + tiempo improductivo atribuible a la dirección y al trabajador. El estudio de métodos ataca los suplementarios; la medición, los improductivos.",
+  "concepts": [
+    "Sistema empresario industrial",
+    "Recursos del SEI",
+    "Vinculación física y lógica",
+    "Proceso continuo y discreto",
+    "UEA",
+    "Contenido de una actividad",
+    "Tiempo improductivo",
+    "Configuraciones en serie y paralelo"
+  ],
+  "sections": [
+    {
+      "h": "Sistema empresario y contenido del trabajo",
+      "p": "Tipos de empresa: industriales, comerciales, financieras y de servicios. El sistema empresario industrial integra unidades de transformación vinculadas física (proceso continuo: la materia fluye por cañerías o cintas) o lógicamente (proceso discreto: lotes o piezas). Contenido de una actividad: el trabajo básico (lo mínimo indispensable) más el contenido suplementario por defectos de diseño o especificación del producto, por métodos ineficientes de manufactura, y el tiempo improductivo por deficiencias de la dirección (mala planificación, paradas, falta de material) o del trabajador (ausencias, descuido).",
+      "easy": "Todo lo que tarda una tarea de más respecto de lo mínimo tiene una causa: diseño, método, dirección o trabajador."
+    },
+    {
+      "h": "Unidad Elemental de Actividad",
+      "p": "La UEA es la mínima unidad productiva con un operario y su puesto. Sus tiempos: tiempo de operación, de espera, de preparación. Se vinculan en serie (una alimenta a la siguiente: manda la más lenta) o en paralelo (varias hacen lo mismo: sus capacidades se suman).",
+      "easy": "En serie manda el más lento; en paralelo se suman."
+    }
+  ]
+}

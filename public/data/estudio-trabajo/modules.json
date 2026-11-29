@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sistema",
+    "title": "Sistema empresario y contenido del trabajo",
+    "unidad": "1er parcial",
+    "description": "SEI, recursos, UEA y contenido de una actividad."
+  },
+  {
+    "id": "producto",
+    "title": "Ingeniería de producto",
+    "unidad": "1er parcial",
+    "description": "Producto ampliado, calidad, Taguchi y errores de diseño."
+  },
+  {
+    "id": "metodos",
+    "title": "Ingeniería de métodos",
+    "unidad": "2do parcial",
+    "description": "Metodología, símbolos y diagramas."
+  },
+  {
+    "id": "medicion",
+    "title": "Medición del trabajo",
+    "unidad": "2do parcial",
+    "description": "Cronometraje, valoración, suplementos, tiempo tipo y muestreo."
+  },
+  {
+    "id": "productividad",
+    "title": "Productividad y teoría de restricciones",
+    "unidad": "2do parcial",
+    "description": "Capacidades, cuello de botella, productividad y aprovechamiento."
+  },
+  {
+    "id": "seguridad",
+    "title": "Seguridad, higiene y ergonomía",
+    "unidad": "2do parcial",
+    "description": "CyMAT, prevención y antropometría."
+  },
+  {
+    "id": "finales",
+    "title": "Finales 2022-2025 resueltos",
+    "unidad": "Final",
+    "description": "Estudio de tiempos, aprovechamiento y TOC con capacidades y productividad."
+  }
+]

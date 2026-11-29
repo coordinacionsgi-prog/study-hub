@@ -1,0 +1,19 @@
+{
+  "thesis": "Las condiciones y medio ambiente de trabajo (CyMAT) afectan la salud y la productividad. Seguridad e higiene previenen accidentes y enfermedades profesionales; la ergonomía adapta el puesto a las medidas del cuerpo humano.",
+  "examTip": "Para diseñar un puesto se usan medidas antropométricas (altura de codos, alcance del brazo, ancho de hombros): se toma el percentil que corresponde para que sirva a la mayoría.",
+  "concepts": [
+    "CyMAT",
+    "Accidentes y enfermedades profesionales",
+    "Política de seguridad",
+    "Prevención de incendios",
+    "Antropometría",
+    "Trabajo de pie y sentado"
+  ],
+  "sections": [
+    {
+      "h": "Seguridad, higiene y ergonomía",
+      "p": "La organización adopta una política de seguridad e higiene, identifica riesgos y capacita. Prevención de incendios: plan de emergencias, salidas, extintores y protección automática. Ergonomía: medidas del cuerpo (altura, ojos, hombros, codos, alcances, anchos) para fijar alturas de mesa (en general a la altura de los codos para trabajo de pie), alcances y espacios; evitar posturas forzadas y movimientos repetitivos.",
+      "easy": "Un puesto bien medido cansa menos y produce más."
+    }
+  ]
+}
