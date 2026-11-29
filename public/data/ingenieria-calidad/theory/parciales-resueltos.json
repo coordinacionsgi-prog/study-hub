@@ -1,0 +1,136 @@
+{
+  "thesis": "El final de Calidad toma lo mismo que los parciales: una práctica de control estadístico (UT 4: cartas de control y capacidad), una de muestreo por atributos con la IRAM 15-1 (UT 3), preguntas de teoría de cada unidad y un ejercicio de relacionar hallazgos de auditoría con requisitos de la ISO 9001:2015. Acá están los parciales con corrección resueltos y explicados.",
+  "examTip": "Antes de calcular, identificá la carta: si mide (pie de rey) es X̄-R; si cuenta unidades defectuosas es np (o p si es proporción); si cuenta defectos es c (o u si es por unidad). Con los límites de la carta despejás n y σ.",
+  "concepts": [
+    "Leer límites de una carta",
+    "D4 y A2 para despejar n",
+    "σ = R̄/d2",
+    "Cp y Cpk",
+    "Proporción no conforme con Z",
+    "Cartas np, p, c y u",
+    "Error tipo 2 (β)",
+    "Plan de muestreo IRAM 15-1",
+    "Riesgo del proveedor α y del cliente β",
+    "ISO 9001: requisitos"
+  ],
+  "sections": [
+    {
+      "h": "Cómo es el examen",
+      "p": "Práctica: UT 4 (cartas de control, estabilidad, n, σ, capacidad y proporción no conforme) y UT 3 (plan de muestreo normal, estricto y reducido, riesgos y curva CO). Teoría: una pregunta por unidad (Deming, auditorías, errores tipo 1 y 2, límites, causas comunes y asignables) y un ejercicio de ISO 9001:2015 (a qué requisito corresponde cada hallazgo). Tabla de constantes que dan: n = 4 (D4 2,282; A2 0,729; d2 2,059), n = 5 (2,114; 0,577; 2,326), n = 6 (2,004; 0,483; 2,534), n = 7 (A2 0,419; d2 2,704).",
+      "easy": "Son siempre los mismos cinco bloques: si te sale el método, te sale el examen."
+    },
+    {
+      "h": "1er parcial 07/08/2017 · Pieza A (carta X̄-R)",
+      "p": "Carta de medias con línea central 50,056 y límites 50,717 / 49,395; carta de rangos con R̄ = 1,369 y LCS = 2,742. Especificación 50,5 ± 1,5 mm. 1) ¿Es estable? 2) n. 3) Media y σ. 4) Cpk y proporción defectuosa. 5) Si estuviese centrado, ¿cumple Cpk > 1?",
+      "easy": "Con el límite de rangos despejás D4 y de ahí sale n. Con n buscás d2 y sacás σ. Después medís cuántos σ entran entre la media y cada límite de especificación.",
+      "steps": [
+        "1) Todos los puntos están dentro de límites, pero hay un patrón no aleatorio en la carta de medias (puntos 2, 3 y 4 juntos cerca del límite superior): no se considera estable hasta corregir la causa asignable.",
+        "2) LCS_R = D4·R̄ → D4 = 2,742 / 1,369 = 2,003 → n = 6.",
+        "3) X̄ = 50,056; σ = R̄/d2 = 1,369 / 2,534 = 0,540 mm.",
+        "4) Cpk sup = (52 − 50,056)/(3·0,540) = 1,20; Cpk inf = (50,056 − 49)/(3·0,540) = 0,65 → Cpk = 0,65. Proporción no conforme ≈ 2,55 % ≈ 25.473 ppm (casi todo por debajo del límite inferior).",
+        "5) Centrado: Cp = 3/(6·0,540) = 0,93 < 1 → ni centrado cumple; hay que reducir la variabilidad.",
+        "Ojo: en el parcial corregido se usó d2 = 2,354 (dígitos invertidos) y dio σ = 0,582 y Cpk = 0,60. Con la tabla del enunciado (d2 = 2,534) da lo de arriba."
+      ]
+    },
+    {
+      "h": "1er parcial 2017 · Pieza B (carta c) y Pieza C (carta u)",
+      "p": "B: carta de defectos con línea central 14,45 y LCS 25,85. Si el proceso tiene 2 defectos cada 100 unidades, ¿cuánto vale n? C: carta de defectos por unidad con línea central 0,024 y LCS 0,043; ¿n? Si comercial acuerda un AQL de 5 defectos cada 100 unidades, ¿se puede proveer?",
+      "easy": "Si cuenta DEFECTOS es carta c (o u por unidad) y la varianza es igual a la media: σ = √c̄. En la u, σ = √(ū/n).",
+      "steps": [
+        "B) Es carta c (en el corregido le tacharon «np»). Media c̄ = 14,45 y σ = √14,45 = 3,80; verificación: 14,45 + 3·3,80 ≈ 25,85.",
+        "B) Con 2 defectos cada 100 unidades: 0,02·n = 14,45 → n ≈ 723.",
+        "C) 0,043 = 0,024 + 3·√(0,024/n) → n = 598 ≈ 600. σ = √(0,024/600) = 0,00632.",
+        "C) 0,024 defectos por unidad está por debajo de 0,05: está en condiciones de proveer."
+      ]
+    },
+    {
+      "h": "1er parcial 2017 · Muestreo de 100.000 tarjetas con AQL 0,65 %",
+      "p": "Lotes mensuales de 100.000 tarjetas, AQL 0,65 %, muestreo simple. 2.1) Plan normal, estricto y reducido. 2.2) Máximo riesgo del proveedor. 2.3) ¿A partir de qué proporción el cliente acepta con menos de 1 %? 2.4) Curvas CO.",
+      "easy": "La letra sale del tamaño de lote (nivel II: 35.001 a 150.000 → N, n = 500). Con la letra y el AQL leés Ac y Re. El riesgo del proveedor es que le rechacen un lote bueno (p = AQL); el del cliente, aceptar uno malo.",
+      "steps": [
+        "Planes (corregidos como correctos): normal n = 500, Ac 7, Re 8; estricto n = 500, Ac 5, Re 6; reducido n = 200, Ac 5, Re 6.",
+        "α = 1 − P(aceptar | p = 0,65 %): normal 1,79 %; estricto 11,1 %; reducido 0,21 % (en el corregido figura 1,04 %; con la binomial en p = AQL da lo indicado).",
+        "LTPD con β = 1 %: normal 3,17 %; estricto 2,60 %; reducido 6,42 %.",
+        "Al pasar a una inspección más exigente baja el riesgo del cliente y sube el del proveedor; al pasar a una menos exigente, al revés. La CO ideal es un escalón en el AQL."
+      ]
+    },
+    {
+      "h": "1er parcial 13/08/2018 · Carta np y requisito de 850 ppm",
+      "p": "Carta de unidades defectuosas con línea central 11,72 y límites 21,87 / 1,57; la automotriz exige como máximo 850 ppm.",
+      "easy": "En la carta np: centro = n·p y 3σ = 3·√(n·p·(1 − p)). Con esas dos ecuaciones despejás p y n.",
+      "steps": [
+        "Carta np. Todos los puntos dentro de límites y sin rachas largas: estable. σ = (21,87 − 11,72)/3 = 3,383.",
+        "σ² = n·p·(1 − p) → 1 − p = 11,447 / 11,72 = 0,9767 → p = 2,33 % → n = 11,72 / p ≈ 503 ≈ 500.",
+        "Con n = 500: p = 2,34 % = 23.440 ppm. Índice de capacidad equivalente: Z = 1,99 → Cpk ≈ Z/3 = 0,66.",
+        "No cumple: 23.440 ppm contra 850. Recomendación: analizar causas (Pareto, Ishikawa), reducir la variabilidad y volver a medir antes de calificar."
+      ]
+    },
+    {
+      "h": "1er parcial 2018 · Proveedor con carta X̄-R y error tipo 2",
+      "p": "Corrida de 30 horas con n = 5: ΣR = 4 y ΣX̄ = 600. Especificación 20 ± 0,2 mm, proceso bajo control. ¿Media, σ, capacidad y ppm? Si la media se corre 5/3 σ, ¿cuál es β?",
+      "easy": "β es la probabilidad de que, aunque el proceso se corrió, el punto siga cayendo dentro de los límites de la carta de medias (que están a 3σ/√n).",
+      "steps": [
+        "X̄ = 600/30 = 20; R̄ = 4/30 = 0,1333; σ = R̄/2,326 = 0,0573 mm.",
+        "Cp = 0,4 / (6·0,0573) = 1,16 (centrado, Cpk = Cp). Z = 0,2/σ = 3,49 → 0,048 % ≈ 485 ppm.",
+        "Corrimiento de 5/3 σ medido en σ de las medias: (5/3)·√5 = 3,727. β = Φ(3 − 3,727) − Φ(−3 − 3,727) = 23,4 %."
+      ]
+    },
+    {
+      "h": "Recuperatorio 1er parcial 16/09/2019 · Dos líneas y Cpk > 1",
+      "p": "Pieza de 100,5 ± 1,5 mm en dos líneas: en una el operador de máquina controla con pasa-no pasa, en la otra el operador de calidad con pie de rey. Línea 1: carta de medias 100,462 / 99,998 / 99,534 y de rangos 2,132 / 1,105. Línea 2: unidades defectuosas 26,126 / 14,8 / 3,474.",
+      "easy": "Pie de rey = mide = variables (X̄-R). Pasa-no pasa = cuenta defectuosas = atributos (np). Eso ya te dice qué operador está en cada línea.",
+      "steps": [
+        "1.1) Línea 1 (X̄-R): operador de calidad con pie de rey. Línea 2 (np): operador de máquina con pasa-no pasa.",
+        "1.3) Línea 1: A2 = (100,462 − 99,998)/1,105 = 0,420 → n = 7. Línea 2: σ = (26,126 − 14,8)/3 = 3,775 → n = 401 ≈ 400.",
+        "1.4) Línea 1: X̄ = 99,998; σ = 1,105/2,704 = 0,4087. Línea 2: n·p = 14,8; σ = 3,775.",
+        "1.5) Línea 1: Cpk sup = 1,63, Cpk inf = 0,81 → Cpk = 0,81; no conforme ≈ 0,73 % = 7.300 ppm (con Z redondeado a −2,45 en la tabla da 7.143 ppm). Centrado: Cp = 1,22 → 242 ppm.",
+        "1.6) Línea 2: p = 14,8/400 = 3,7 % = 37.000 ppm; equivale a Z = 1,79 → Cp ≈ 0,60.",
+        "1.7) Ninguna cumple Cpk > 1: la línea 1 por estar descentrada (0,81) y la línea 2 por su proporción de defectuosas (≈ 0,6). En el corregido se dio por buena la línea 2 con (LCS − LCI)/6σ = 1, y eso se marcó mal: los límites de control no son de especificación."
+      ]
+    },
+    {
+      "h": "Teoría que se repite",
+      "p": "Preguntas de los parciales 2017, 2018 y 2019 con la respuesta corta.",
+      "easy": "Contestá con la definición y un ejemplo; con eso sumás el punto entero.",
+      "steps": [
+        "Ciclo de Deming: Planificar (objetivos y procesos), Hacer (implementar), Verificar (medir contra lo planificado), Actuar (mejorar). Vuelve a empezar: mejora continua.",
+        "Tipos de auditoría: Por quién: 1ª parte (interna), 2ª parte (cliente al proveedor), 3ª parte (certificadora). Por alcance: de producto, de proceso o de sistema. Por etapa: precertificación, certificación, mantenimiento y recertificación.",
+        "Error tipo 1 y tipo 2: Tipo 1 (α, riesgo del proveedor): rechazar algo bueno o dar por fuera de control un proceso estable. Tipo 2 (β, riesgo del cliente): aceptar algo malo o no detectar un corrimiento.",
+        "Límites de especificación vs de control: Especificación: los pone el cliente o el diseño (lo que se tolera). Control: salen de la variabilidad natural del proceso (±3σ). Comparándolos se calcula la capacidad.",
+        "Causas comunes vs asignables: Comunes: propias del proceso, siempre presentes (≈ 85 %); reducirlas exige cambiar tecnología o métodos. Asignables: puntuales e identificables (operario nuevo, herramienta rota); se eliminan con acción correctiva.",
+        "Gestión, aseguramiento y control: Control: verificar que el producto cumpla. Aseguramiento: dar confianza de que se va a cumplir. Gestión: dirigir toda la organización en lo relativo a la calidad, incluyendo a los otros dos.",
+        "No conformidad, AP y AC: NC: incumplimiento de un requisito. Acción correctiva: elimina la causa de una NC que ya pasó. Acción preventiva: elimina la causa de una NC potencial.",
+        "Curva CO: Probabilidad de aceptar el lote según su proporción defectuosa para un plan dado. La ideal es un escalón en el AQL.",
+        "Capacidad de proceso: Aptitud del proceso para cumplir la especificación: Cp = (LES − LEI)/6σ; Cpk considera el centrado. Mayor que 1 (o 1,33) es capaz."
+      ]
+    },
+    {
+      "h": "ISO 9001:2015 · Hallazgos y requisitos",
+      "p": "Ejercicio «General» de los parciales: a qué requisito corresponde cada hallazgo de auditoría.",
+      "easy": "Pensá qué gestiona la norma en cada caso: documentos, identificación, competencia, proveedores, recursos o roles.",
+      "steps": [
+        "Personal con la versión anterior del instructivo → 7.5.3 Control de la información documentada",
+        "Materia prima o producto sin identificar su estado de aprobación → 8.5.2 Identificación y trazabilidad",
+        "Lotificación de la producción → 8.5.2 Identificación y trazabilidad",
+        "No se evalúa la eficacia de la formación → 7.2 Competencia",
+        "No hay criterios para evaluar proveedores externos → 8.4.1 Control de procesos, productos y servicios suministrados externamente",
+        "No se determinó la cantidad de personas necesarias → 7.1.2 Personas",
+        "Calibración de equipos de medición → 7.1.5 Recursos de seguimiento y medición",
+        "Temperatura requerida para producir → 7.1.4 Ambiente para la operación de los procesos",
+        "Mapa de procesos del sistema → 4.4 Sistema de gestión de la calidad y sus procesos",
+        "Organigrama → 5.3 Roles, responsabilidades y autoridades"
+      ]
+    },
+    {
+      "h": "V/F del recuperatorio 2019",
+      "p": "Verdadero o falso, justificando los falsos.",
+      "easy": "Cuidado con las cartas de atributos y con certificación vs acreditación.",
+      "steps": [
+        "En una X̄-R, la carta de medias muestra la variación entre subgrupos y la de rangos la variación dentro del subgrupo: V.",
+        "La carta c representa las proporciones defectuosas: F (cuenta defectos; la de proporción es la p).",
+        "La certificación es una declaración de competencia: F (es una declaración de conformidad con una norma hecha por tercera parte; la de competencia es la acreditación).",
+        "Un proceso es estable cuando su variabilidad se debe solo a causas comunes: V."
+      ]
+    }
+  ]
+}

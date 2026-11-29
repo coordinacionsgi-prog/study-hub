@@ -34,5 +34,11 @@
     "title": "Gestión ambiental y responsabilidad por productos",
     "unidad": "Final",
     "description": "ISO 14001 y 45001, evaluación de impacto ambiental (etapas, categorización, DIA y CAA), responsabilidad civil por productos, garantías y ley 24.240."
+  },
+  {
+    "id": "parciales-resueltos",
+    "title": "Exámenes resueltos (práctica de final)",
+    "unidad": "Final",
+    "description": "Parciales 2017, 2018 y recuperatorio 2019 resueltos y explicados: cartas de control, capacidad, muestreo IRAM 15-1, teoría e ISO 9001."
   }
 ]
