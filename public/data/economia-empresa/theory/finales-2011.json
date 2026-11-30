@@ -24,7 +24,7 @@
       "steps": [
         "Notación de cuentas: (A) activo, (P) pasivo, (PN) patrimonio neto, (R+) resultado positivo, (R−) resultado negativo, (Pr) cuenta de producción.",
         "Tasas: 4 decimales en porcentaje (0,7444 %), como pide el enunciado.",
-        "Repago: años enteros + (faltante / flujo del año siguiente) × 365 días."
+        "Repago (criterio de la cátedra en sus correcciones): se acumulan los flujos ya actualizados; años enteros + (lo que falta / flujo actualizado del año siguiente)."
       ]
     },
     {
@@ -259,8 +259,8 @@
         "Amortización: SUMMUN (750.000 − 100.000)/10 = 65.000; CAPUS (840.000 − 140.000)/10 = 70.000 $/año.",
         "Utilidad = ingresos − costos operativos − 50.000 − amortización; flujo = utilidad − 35 % + amortización − variación de activo de trabajo; el año 3 suma el activo de trabajo y el valor de libros.",
         "a) VAN (25 %): SUMMUN 22.044,00 $; CAPUS 30.798,00 $ → conviene CAPUS.",
-        "b) Repago SUMMUN: a fin del año 2 faltan 280.750 $ → 2 + 280.750/882.000 = 2,3183 años ≈ 2 años y 116 días.",
-        "Repago CAPUS: faltan 326.750 $ → 2 + 326.750/1.019.000 = 2,3207 años ≈ 2 años y 117 días.",
+        "b) Repago con flujos actualizados al 25 % (criterio de la cátedra): SUMMUN 2,95 años; CAPUS 2,94 años (casi 3 años las dos).",
+        "Con flujos sin actualizar daría SUMMUN 2,32 años y CAPUS 2,32 años.",
         "Las dos se repagan recién en el año 3 porque ahí entra el recupero de las máquinas y del activo de trabajo."
       ]
     },

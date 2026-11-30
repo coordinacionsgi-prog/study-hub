@@ -1,0 +1,719 @@
+{
+  "thesis": "Nueve exámenes de Finanzas de 2008–2009 resueltos paso a paso y comparados con la corrección oficial de la cátedra: imposiciones con cambios de tasa, tasas equivalentes, rentas y préstamos, y proyectos con VAN, TIR, repago y tasa de indiferencia. Dos correcciones oficiales tienen errores y están marcadas.",
+  "examTip": "La cátedra calcula el repago con los flujos actualizados. Y mirá bien si el costo que te dan ya incluye la amortización: es la trampa más repetida.",
+  "concepts": [
+    "Tasas equivalentes",
+    "Imposición vencida y adelantada",
+    "Renta (préstamo al revés)",
+    "Sistema francés",
+    "VAN",
+    "TIR",
+    "Repago con flujos actualizados",
+    "Tasa de indiferencia",
+    "Proyectos excluyentes",
+    "Activo de trabajo"
+  ],
+  "sections": [
+    {
+      "h": "Cómo usar este módulo",
+      "p": "Nueve exámenes de Finanzas de 2008–2009 con su corrección oficial (Excel de la cátedra en la carpeta compartida). Cada problema se volvió a resolver con los números verificados en código. Siete coinciden con lo oficial; en dos la corrección tiene un error, que está marcado con el valor correcto.",
+      "easy": "Mismo formato de siempre: Problema 1 de matemática financiera, Problema 2 de proyecto. Ojo: la cátedra calcula el repago con los flujos ya actualizados (descontados), no con los flujos nominales.",
+      "steps": [
+        "Repago según la cátedra: acumulás los flujos actualizados año por año; cuando el acumulado pasa a positivo, repago = años completos + (lo que falta / flujo actualizado del año siguiente).",
+        "Tasa equivalente: (1 + i_mensual)¹² = 1 + TEA. Con capitalización trimestral: i_mensual = (1 + TNA/4)^(1/3) − 1.",
+        "Cuando el «costo total» ya incluye la amortización, la utilidad es ventas − costo total; la amortización se suma después en el flujo porque no es plata que sale."
+      ]
+    },
+    {
+      "h": "18/02/2008 · Problema 1: retiro a mitad de año y préstamo a un amigo",
+      "p": "Depósitos de 4.000 $ a fin de mes desde el 30/01/06; el 30/06 no deposita y retira 5.000. Último depósito el 30/12/06; deja todo hasta el 30/04/07. TNA 15 % de enero a mayo de 2006 y 18 % después. El 30/04/07 le presta todo a un amigo en 4 cuotas bimestrales al 24 % (la primera el 30/06/07). a) TEA del depósito de septiembre; b) cuota bimestral; c) TEM del préstamo.",
+      "easy": "Juntás lo de enero a mayo, en junio sacás 5.000, seguís sumando hasta diciembre y lo dejás crecer 4 meses. Eso se lo prestás al amigo y te devuelve 4 cuotas iguales.",
+      "steps": [
+        "Enero–mayo al 1,25 %: 4.000 · s(5; 1,25 %) = 20.506,29. Junio (ya al 1,5 %): 20.506,29 · 1,015 − 5.000 = 15.813,88.",
+        "Al 30/12/06: 15.813,88 · 1,015⁶ + 4.000 · s(6; 1,5 %) = 42.209,79 $. Al 30/04/07: × 1,015⁴ = 44.799,93 $.",
+        "a) El depósito de septiembre gana 1,5 % mensual → TEA = 1,015¹² − 1 = 19,56 %.",
+        "b) Tasa bimestral 24 %/6 = 4 % → cuota = 44.799,93 / a(4; 4 %) = 12.341,93 $.",
+        "c) TEM = 1,04^(1/2) − 1 = 1,980 %."
+      ]
+    },
+    {
+      "h": "18/02/2008 · Problema 2: producto nuevo a 5 años",
+      "p": "Equipo 500.000 $ (residual 100.000 a 10 años); 100.000 u/año durante 5 años a 2,60 $/u; costos variables MOD 0,10 + MP 0,40 + GIF 0,15 $/u; fijos 20.000 $/año más amortización. Activo de trabajo 50.000 $. Ganancias 30 %. Tasa 15 %. ¿Conviene? ¿Repago?",
+      "easy": "Todos los años iguales: margen de 1,95 $/u por 100.000 u, menos fijos y amortización. Al final recuperás la máquina a valor de libros (300.000) y el capital de trabajo.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4",
+            "Año 5"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "135.000",
+              "135.000",
+              "135.000",
+              "135.000",
+              "135.000"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "40.500",
+              "40.500",
+              "40.500",
+              "40.500",
+              "40.500"
+            ],
+            [
+              "Activo de trabajo",
+              "-50.000",
+              "0",
+              "0",
+              "0",
+              "0",
+              "50.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "300.000"
+            ],
+            [
+              "Flujo neto",
+              "-550.000",
+              "134.500",
+              "134.500",
+              "134.500",
+              "134.500",
+              "484.500"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (500.000 − 100.000)/10 = 40.000 $/año."
+        }
+      ],
+      "steps": [
+        "VAN (15 %) = 74.876,72 $ → hace la inversión (TIR ≈ 19,5 %).",
+        "Repago (con flujos actualizados, como la cátedra): 4,69 años ≈ 4 años y 8 meses."
+      ]
+    },
+    {
+      "h": "25/02/2008 · Problema 1: préstamo y depósitos bimestrales",
+      "p": "Préstamo de 150.000 $ al 28 % en 15 cuotas mensuales. a) TEA; b) monto a los 8 meses depositando al fin de cada bimestre el doble de la cuota, al 24 % con capitalización bimestral; c) TEM de b) con 3 decimales; d) TEM si depositara el triple.",
+      "easy": "La TEM depende solo de la tasa, no de cuánto deposites: el doble o el triple rinden lo mismo por mes.",
+      "steps": [
+        "a) Tasa mensual 28 %/12 = 2,3333 % → TEA = (1 + i)¹² − 1 = 31,888 %.",
+        "Cuota = 150.000 / a(15; 2,3333 %) = 11.966,93 $.",
+        "b) Deposita 23.933,86 $ por bimestre, 4 bimestres al 4 %: 23.933,86 · s(4; 4 %) = 101.634,26 $.",
+        "c) TEM = 1,04^(1/2) − 1 = 1,980 %.",
+        "d) La misma: la tasa no cambia con el monto depositado."
+      ]
+    },
+    {
+      "h": "25/02/2008 · Problema 2: ¿y si me presto al 30 %?",
+      "p": "Equipo 150.000 $ (residual 50.000 a 5 años); ventas 120.000, 110.000 y 140.000 $; costo total 65.000, 55.000 y 85.000 $; activo de trabajo 20 % de las ventas; Ganancias 30 %; rendimiento mínimo 20 %. ¿Conviene? ¿Conviene financiarlo con un préstamo al 30 %?",
+      "easy": "Si el proyecto rinde menos que lo que te cuesta el préstamo, pedir prestado para hacerlo te hace perder plata.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "55.000",
+              "55.000",
+              "55.000"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "16.500",
+              "16.500",
+              "16.500"
+            ],
+            [
+              "Activo de trabajo",
+              "-24.000",
+              "2.000",
+              "-6.000",
+              "28.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "90.000"
+            ],
+            [
+              "Flujo neto",
+              "-174.000",
+              "60.500",
+              "52.500",
+              "176.500"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "El costo total ya incluye la amortización (20.000 $/año). Valor de libros al año 3: 150.000 − 60.000 = 90.000."
+        }
+      ],
+      "steps": [
+        "a) VAN (20 %) = 15.016,20 $ → conviene.",
+        "b) TIR = 24,48 % < 30 %: no conviene tomar un préstamo al 30 % para hacerlo."
+      ]
+    },
+    {
+      "h": "03/03/2008 · Problema 1: hipoteca de 9.500 $",
+      "p": "Deposita 620 $ a fin de mes desde el 30/11/06 hasta el 30/12/07 (14 depósitos). TNA 17 % mensual, que baja al 10 % desde el 01/05/07. El faltante se lo prestan el 01/01/08 al 25 % en 6 cuotas. a) ¿Habría llegado sin el cambio de tasa? b) Cuota; c) TEA del préstamo.",
+      "easy": "Comparás lo que habría juntado con la tasa original y lo que juntó de verdad. Lo que falta, en cuotas.",
+      "steps": [
+        "a) 620 · s(14; 1,417 %) = 9.526,39 $ ≥ 9.500: sí habría llegado.",
+        "Real: 6 depósitos (nov/06 a abr/07) al 1,417 % = 3.854,27, que crecen 8 meses al 0,833 %; más 8 depósitos al 0,833 % → total 9.225,94 $.",
+        "b) Faltan 274,06 $ (menos de 500: se lo prestan). Cuota = 274,06 / a(6; 2,083 %) = 49,06 $.",
+        "c) TEA = (1 + 0,25/12)¹² − 1 = 28,073 %."
+      ]
+    },
+    {
+      "h": "03/03/2008 · Problema 2: dos materias primas (corrección oficial con error)",
+      "p": "Equipo 500.000 $ (residual 200.000 a 10 años); ventas 30.000 u/año los años 1–3 y 25.000 los años 4–5 a 40 $/u; MOD 3 $/u; MPA 5 kg/u a 3 $/kg; MPB 1 l/u a 6 $/l; CIF variables 4 $/u; CIF fijos 140.000 $/año; activo de trabajo 10 % de las ventas; Ganancias 33 %; tasa 20 %. ¿Conviene? Repago.",
+      "easy": "Costo variable: 3 + 15 + 6 + 4 = 28 $/u, o sea que ganás 12 $ por unidad. A eso le restás los fijos y la amortización para sacar la utilidad.",
+      "tables": [
+        {
+          "title": "Flujo correcto ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4",
+            "Año 5"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "190.000",
+              "190.000",
+              "190.000",
+              "130.000",
+              "130.000"
+            ],
+            [
+              "Ganancias 33 %",
+              "",
+              "62.700",
+              "62.700",
+              "62.700",
+              "42.900",
+              "42.900"
+            ],
+            [
+              "Activo de trabajo",
+              "-120.000",
+              "0",
+              "0",
+              "20.000",
+              "0",
+              "100.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "350.000"
+            ],
+            [
+              "Flujo neto",
+              "-620.000",
+              "157.300",
+              "157.300",
+              "177.300",
+              "117.100",
+              "567.100"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (500.000 − 200.000)/10 = 30.000 $/año."
+        }
+      ],
+      "steps": [
+        "Utilidad: 30.000 · 12 − 140.000 − 30.000 = 190.000 (años 1–3) y 130.000 (años 4–5).",
+        "VAN (20 %) = 7.300,22 $ → conviene, pero por poco (TIR ≈ 20,44 %). Repago (con flujos actualizados, como la cátedra): 4,97 años ≈ 4 años y 12 meses.",
+        "Error de la corrección oficial: no resta la amortización en la utilidad (pone 220.000) pero igual la suma en el flujo, y le da VAN 67.411,52 y repago 4,7 años. La conclusión no cambia (conviene), pero el número sí."
+      ]
+    },
+    {
+      "h": "28/05/2008 · Problema 1: dos montos y dos tasas",
+      "p": "24 depósitos a fin de mes: 1.500 $ los primeros 12 y 2.500 $ los otros 12. TNA 15 % los primeros 10 meses y 18 % los 14 restantes. a) Capital a los 24 meses; b) lo deja 12 meses más a TEM 1,7 % con capitalización trimestral; c) cuota mensual durante 6 meses al 2 % para juntar el interés total ganado.",
+      "easy": "Ojo que los cambios de tasa (mes 10) y de cuota (mes 12) no caen en el mismo mes: partí los depósitos en tres grupos.",
+      "steps": [
+        "Meses 1–10 (1.500 al 1,25 %): 1.500 · s(10; 1,25 %) = 15.872,50 → × 1,015¹⁴ = 19.551,04.",
+        "Meses 11–12 (1.500 al 1,5 %): 1.500 · s(2; 1,5 %) · 1,015¹² = 3.613,76.",
+        "Meses 13–24 (2.500 al 1,5 %): 2.500 · s(12; 1,5 %) = 32.603,03.",
+        "a) Total a los 24 meses: 55.767,83 $.",
+        "b) TEM 1,7 % → tasa trimestral 1,017³ − 1 = 5,187 %; 4 trimestres → 68.270,83 $.",
+        "c) Interés ganado: 68.270,83 − 48.000 depositados = 20.270,83 $ → cuota = 20.270,83 / s(6; 2 %) = 3.213,45 $."
+      ]
+    },
+    {
+      "h": "28/05/2008 · Problema 2: los fijos ya incluyen amortización",
+      "p": "Equipo 1.000.000 $ (residual 300.000 a 10 años); ventas 30.000, 30.000, 35.000, 25.000 y 25.000 u a 45 $/u; MOD 5, MP 4 kg a 5 $/kg, CIF variables 3 $/u; CIF fijos 130.000 $/año (incluyen amortizaciones); activo de trabajo 15 % de las ventas; Ganancias 30 %; tasa 25 %.",
+      "easy": "Como los 130.000 ya traen la amortización adentro, no la restes otra vez: utilidad = 17 $ · unidades − 130.000.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4",
+            "Año 5"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "380.000",
+              "380.000",
+              "465.000",
+              "295.000",
+              "295.000"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "114.000",
+              "114.000",
+              "139.500",
+              "88.500",
+              "88.500"
+            ],
+            [
+              "Activo de trabajo",
+              "-202.500",
+              "0",
+              "-33.750",
+              "67.500",
+              "0",
+              "168.750"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "650.000"
+            ],
+            [
+              "Flujo neto",
+              "-1.202.500",
+              "336.000",
+              "302.250",
+              "463.000",
+              "276.500",
+              "1.095.250"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización 70.000 $/año (dentro de los fijos); valor de libros al año 5 = 650.000."
+        }
+      ],
+      "steps": [
+        "VAN (25 %) = -31.058,08 $ < 0 → no conviene (TIR ≈ 23,95 %)."
+      ]
+    },
+    {
+      "h": "22/07/2008 · Problema 1: TEA que esconde una TEM redonda",
+      "p": "12 depósitos de 1.200 $ a fin de mes con TEA 9,3807 % (capitalización mensual). a) Monto final; b) refuerzo en el mes 7 para llegar a 18.500 $; c) dejarlo 4 meses más con capitalización bimestral y después 6 meses al 0,9 % mensual.",
+      "easy": "Primero pasás la TEA a mensual: da justo 0,75 %. El refuerzo del mes 7 crece 5 meses hasta el mes 12.",
+      "steps": [
+        "TEM = 1,093807^(1/12) − 1 = 0,7500 %.",
+        "a) 1.200 · s(12; 0,75 %) = 15.009,10 $.",
+        "b) X · 1,0075⁵ = 18.500 − 15.009,10 → X = 3.362,88 $.",
+        "c) Tasa bimestral equivalente: 1,093807^(1/6) − 1 = 1,5056 %; 2 bimestres → 15.464,47; 6 meses al 0,9 % → 16.318,57 $."
+      ]
+    },
+    {
+      "h": "22/07/2008 · Problema 2: A, B y un tercero que se puede sumar",
+      "p": "Excedente de 2.000.000 $. A cuesta 2.000.000 y B 1.500.000 (excluyentes). Flujos (ingresos − egresos): A −200.000, 1.800.000, 1.750.000; B 200.000, 1.000.000, 1.200.000. Tasa 18 %. c) Hay un C de 500.000 $ (no excluyente) con VAN 89.120 $.",
+      "easy": "Con la misma plata podés hacer A sola o B más C. Comparás el VAN de cada combinación, no de cada proyecto suelto.",
+      "tables": [
+        {
+          "title": "Flujos ($)",
+          "head": [
+            "Proyecto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "VAN 18 %"
+          ],
+          "rows": [
+            [
+              "A",
+              "-2.000.000",
+              "-200.000",
+              "1.800.000",
+              "1.750.000",
+              "188.344,48"
+            ],
+            [
+              "B",
+              "-1.500.000",
+              "200.000",
+              "1.000.000",
+              "1.200.000",
+              "118.033,00"
+            ]
+          ],
+          "strong": [],
+          "note": ""
+        }
+      ],
+      "steps": [
+        "a) Conviene A (VAN mayor).",
+        "b) TIR de A ≈ 22,22 %.",
+        "c) Con 2.000.000 podés hacer B + C: VAN = 118.033,00 + 89.120 = 207.153,00 $ > VAN de A → conviene B + C."
+      ]
+    },
+    {
+      "h": "17/02/2009 · Problema 1: renta con una indemnización",
+      "p": "Deposita 150.000 $ al 15 % nominal con capitalización semestral y retira una cuota mensual R durante 24 meses hasta agotarlo. b) ¿Y si desde el mes 10 la tasa pasa al 18 % con capitalización cuatrimestral?",
+      "easy": "Es un préstamo al revés: vos le «prestás» al fondo y te devuelve en cuotas. Si la tasa sube a mitad de camino, las cuotas siguientes se descuentan con dos tasas.",
+      "steps": [
+        "Tasa semestral 7,5 % → mensual equivalente: 1,075^(1/6) − 1 = 1,21264 %.",
+        "a) R = 150.000 / a(24; 1,21264 %) = 150.000 / 20,7151 = 7.241,09 $/mes.",
+        "b) Desde el mes 10: tasa cuatrimestral 6 % → mensual 1,06^(1/4) − 1 = 1,46738 %.",
+        "Factor de los meses 1–9: a(9; 1,21264 %) = 8,4777. Meses 10–24: a(15; 1,46738 %) traído 9 meses = 12,0013.",
+        "R = 150.000 / (8,4777 + 12,0013) = 7.324,59 $/mes."
+      ]
+    },
+    {
+      "h": "17/02/2009 · Problema 2: hotel en Las Toninas (corrección oficial con error)",
+      "p": "Terreno 600.000, instalaciones 400.000 (residual 100.000, 20 años), pileta 60.000 (residual 10.000, 10 años), camioneta 80.000 (residual 20.000, 5 años). 450 plazas; 300 turistas el año 1 y 50 más por año; 12 días de estadía a 250 $/día; costo variable 65 $/día; fijos 100.000 $/año sin amortización; activo de trabajo 5 % de las ventas; Ganancias 35 %; tasa 20 %; 4 años.",
+      "easy": "El terreno no se amortiza. Cada turista deja (250 − 65) · 12 = 2.220 $. Y al final recuperás todo lo que vale en libros: terreno, instalaciones, pileta y camioneta.",
+      "tables": [
+        {
+          "title": "Flujo correcto ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "534.000",
+              "645.000",
+              "756.000",
+              "867.000"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "186.900",
+              "225.750",
+              "264.600",
+              "303.450"
+            ],
+            [
+              "Activo de trabajo",
+              "-45.000",
+              "-7.500",
+              "-7.500",
+              "-7.500",
+              "67.500"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "1.012.000"
+            ],
+            [
+              "Flujo neto",
+              "-1.185.000",
+              "371.600",
+              "443.750",
+              "515.900",
+              "1.675.050"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización: 15.000 + 5.000 + 12.000 = 32.000 $/año. Valor de libros al año 4: 600.000 + 340.000 + 40.000 + 32.000 = 1.012.000."
+        }
+      ],
+      "steps": [
+        "Ventas: 300 · 12 · 250 = 900.000 $ el año 1, y sube 150.000 por año.",
+        "VAN (20 %) = 539.177,66 $ → conviene; TIR ≈ 36,9 %. Repago (con flujos actualizados, como la cátedra): 3,33 años ≈ 3 años y 4 meses.",
+        "Error de la corrección oficial: no suma al año 4 el valor de libros (1.012.000) ni el activo de trabajo (67.500), y por eso le da VAN 18.585,46 $ y TIR 20,8 %. La conclusión (conviene) es la misma, pero con mucho más margen."
+      ]
+    },
+    {
+      "h": "03/03/2009 · Problema 1: rodado de 80.000 $",
+      "p": "Hoy (1° de julio) empieza a depositar con TEA 22 % (capitalización mensual): 6.000 $ el 1° de julio, agosto, septiembre y octubre; 8.000 $ el 1° de noviembre a marzo. Necesita 80.000 $ el 1° de marzo. El faltante se lo financia el vendedor al 25 % con capitalización trimestral, con un documento al 1° de octubre. b) TEA del financiamiento.",
+      "easy": "Los depósitos empiezan hoy, pero el último cae justo el día de la compra: cada grupo se valúa en su último depósito y después se lleva hasta marzo.",
+      "steps": [
+        "TEM = 1,22^(1/12) − 1 = 1,6709 %.",
+        "Julio–octubre: 6.000 · s(4; i) = 24.608,25 al 1/10 → × (1 + i)⁵ = 26.734,00 al 1/3.",
+        "Noviembre–marzo: 8.000 · s(5; i) = 41.359,24 al 1/3.",
+        "Total 68.093,24 $ → faltan 11.906,76 $.",
+        "a) Tasa trimestral 6,25 %; de marzo a octubre son 7 meses = 7/3 trimestres → documento = 11.906,76 · 1,0625^(7/3) = 13.716,01 $.",
+        "b) TEA = 1,0625⁴ − 1 = 27,44 %."
+      ]
+    },
+    {
+      "h": "03/03/2009 · Problema 2: máquina agrícola",
+      "p": "Máquina 450.000 $ (residual 150.000 a 5 años); ventas 405.000, 455.000, 450.000 y 400.000 $; costo total 250.000, 270.000, 265.000 y 245.000 $; activo de trabajo 55.000 $ en años 1–2 y 45.000 en 3–4; Ganancias 35 %; tasa 25 %; 4 años.",
+      "easy": "El costo total ya trae la amortización. El capital de trabajo baja en el año 3: liberás 10.000 al final del año 2.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "155.000",
+              "185.000",
+              "185.000",
+              "155.000"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "54.250",
+              "64.750",
+              "64.750",
+              "54.250"
+            ],
+            [
+              "Activo de trabajo",
+              "-55.000",
+              "0",
+              "10.000",
+              "0",
+              "45.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "210.000"
+            ],
+            [
+              "Flujo neto",
+              "-505.000",
+              "160.750",
+              "190.250",
+              "180.250",
+              "415.750"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (450.000 − 150.000)/5 = 60.000; valor de libros al año 4 = 210.000."
+        }
+      ],
+      "steps": [
+        "VAN (25 %) = 7.939,20 $ → conviene; TIR ≈ 25,76 %.",
+        "Repago (con flujos actualizados, como la cátedra): 3,95 años ≈ 3 años y 11 meses."
+      ]
+    },
+    {
+      "h": "15/12/2009 · Problema 1: regalo para dos hijas",
+      "p": "7 depósitos de 2.000 $ a fin de mes (TNA 10 % mensual) y un refuerzo de 5.000 $ en el mes 5. Giselle recibe en el mes 12 el 95 % de lo que recibe Camila en el mes 24, y se agota todo. b) ¿Fue equitativo si Giselle deja su regalo colocado a la misma tasa?",
+      "easy": "Todo se lleva al mes 24. Lo de Giselle sale antes, así que en el mes 24 «vale» su monto más 12 meses de interés.",
+      "steps": [
+        "Tasa mensual 0,8333 %. 2.000 · s(7; i) = 14.354,90 al mes 7 → × (1 + i)¹⁷ = 16.529,90; refuerzo 5.000 · (1 + i)¹⁹ = 5.853,94.",
+        "Total al mes 24: 22.383,85 = 0,95 C · (1 + i)¹² + C.",
+        "a) Camila: C = 10.921,73 $; Giselle: 0,95 C = 10.375,65 $.",
+        "b) Lo de Giselle al mes 24: 10.375,65 · (1 + i)¹² = 11.462,11 > 10.921,73: no fue equitativo, salió favorecida Giselle."
+      ]
+    },
+    {
+      "h": "15/12/2009 · Problema 2: A o B, VAN, TIR y tasa de indiferencia",
+      "p": "A: equipo 50.000 $ y activo de trabajo 25 % del equipo; B: 80.000 $ y 20 %. Utilidades antes de impuestos: A 30.000, 45.000, 30.000 y 20.000; B −5.000, 60.000, 50.000 y 35.000. Amortización lineal 10 años (VR 0). Ganancias 30 %. Tasa 15 %. 4 años.",
+      "easy": "La tasa de indiferencia es donde los dos proyectos dan el mismo VAN. Si la tasa de corte está por encima de ella, el VAN y la TIR eligen lo mismo.",
+      "tables": [
+        {
+          "title": "Flujos ($)",
+          "head": [
+            "Proyecto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "A",
+              "-62.500",
+              "26.000",
+              "36.500",
+              "26.000",
+              "61.500"
+            ],
+            [
+              "B",
+              "-96.000",
+              "4.500",
+              "50.000",
+              "43.000",
+              "96.500"
+            ],
+            [
+              "B − A",
+              "-33.500",
+              "-21.500",
+              "13.500",
+              "17.000",
+              "35.000"
+            ]
+          ],
+          "strong": [],
+          "note": "Valor de libros al año 4: A 30.000, B 48.000. En B el año 1 hay pérdida: el impuesto da un ahorro de 1.500 (la empresa tiene otras ganancias)."
+        }
+      ],
+      "steps": [
+        "a) VAN (15 %): A 39.966,19 $; B 29.167,61 $ → A.",
+        "b) TIR: A 40,2 %; B 25,5 % → A.",
+        "c) Tasa de indiferencia = TIR de (B − A) = 6,2 %. Como la tasa de corte (15 %) es mayor, estamos en la zona donde VAN y TIR coinciden; se verifica porque las dos TIR superan la tasa de indiferencia."
+      ]
+    },
+    {
+      "h": "22/12/2009 · Problema 1: tres tasas distintas",
+      "p": "18 depósitos de 2.000 $ a fin de mes desde enero de 2008. Tasas: ene–jul/08 TEA 14,21 % (cap. mensual); ago–dic/08 TEM 1,23 %; 2009 TNA 15,2 % con capitalización trimestral. Hoy es 30/12/09. a) Monto; b) con refuerzos de 1.000 $ el 30/07/08 y el 30/03/09; c) TEA actual.",
+      "easy": "Tres tramos de depósitos, cada uno con su tasa, y todos crecen hasta hoy pasando por las tasas que siguen.",
+      "steps": [
+        "Tasas mensuales: 1,1421^(1/12) − 1 = 1,1134 %; 1,23 %; (1 + 0,152/4)^(1/3) − 1 = 1,2510 %.",
+        "Ene–jul/08: 2.000 · s(7) = 14.476,40; ago–dic/08: 2.000 · s(5; 1,23 %) = 10.249,04; ene–jun/09: 2.000 · s(6) = 12.381,60.",
+        "Llevados al 30/12/09: 17.864,72 + 11.897,97 + 13.340,49.",
+        "a) Hoy: 43.103,17 $.",
+        "b) Refuerzos llevados a hoy: 1.234,06 + 1.118,39 → 45.455,62 $.",
+        "c) TEA actual = 1,038⁴ − 1 = 16,09 %."
+      ]
+    },
+    {
+      "h": "22/12/2009 · Problema 2: tractor para 4 campañas",
+      "p": "Tractor 300.000 $ (residual 50.000 a 5 años); ventas 405.000, 455.000, 450.000 y 400.000 $; costo total 270.000, 300.000, 290.000 y 265.000 $; activo de trabajo: 12 % de las ventas el año 1, 65.000 $ los años 2–3 y 20 % del costo el año 4; Ganancias 35 %; tasa 30 %.",
+      "easy": "Cada año el capital de trabajo se calcula distinto; armá primero la fila de necesidades (48.600, 65.000, 65.000, 53.000) y después poné solo las diferencias.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "135.000",
+              "155.000",
+              "160.000",
+              "135.000"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "47.250",
+              "54.250",
+              "56.000",
+              "47.250"
+            ],
+            [
+              "Activo de trabajo",
+              "-48.600",
+              "-16.400",
+              "0",
+              "12.000",
+              "53.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "100.000"
+            ],
+            [
+              "Flujo neto",
+              "-348.600",
+              "121.350",
+              "150.750",
+              "166.000",
+              "290.750"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (300.000 − 50.000)/5 = 50.000, ya incluida en el costo total."
+        }
+      ],
+      "steps": [
+        "VAN (30 %) = 11.304,57 $ → conviene; TIR ≈ 31,66 %.",
+        "Repago (con flujos actualizados, como la cátedra): 3,89 años ≈ 3 años y 11 meses."
+      ]
+    }
+  ]
+}

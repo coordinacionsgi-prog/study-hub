@@ -46,5 +46,11 @@
     "title": "Finanzas: finales 2006–2007 con corrección",
     "unidad": "Final · Finanzas",
     "description": "Nueve exámenes de Finanzas (19/02, 26/02, 05/03, 29/05, 16/07, 30/07, 26/09 y 11/12/2007, y 04/12/2006) con imposiciones, préstamos, tasas equivalentes y VAN, comparados con la corrección oficial."
+  },
+  {
+    "id": "finanzas-2008-2009",
+    "title": "Finanzas: finales 2008–2009 con corrección",
+    "unidad": "Final · Finanzas",
+    "description": "Nueve exámenes (18/02, 25/02, 03/03, 28/05 y 22/07/2008; 17/02, 03/03, 15/12 y 22/12/2009) con tasas equivalentes, rentas, VAN, TIR, repago y tasa de indiferencia; dos errores de la corrección oficial marcados."
   }
 ]
