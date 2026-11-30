@@ -1,0 +1,119 @@
+{
+  "thesis": "Los puntos prácticos del examen 2024 (cargados por quien rindió, con todo el desarrollo): estado de resultados por costeo integral y directo con FIFO y valuación del inventario, costo estándar de una barra de latón con mermas y recortes, costeo ABC y costos conjuntos con subproductos. Son los mismos tipos de ejercicio que se repiten en el final.",
+  "examTip": "La diferencia de utilidad entre integral y directo es siempre la variación de los costos fijos que quedan «guardados» en el inventario: si el stock crece, el integral da más utilidad; si baja, da menos.",
+  "concepts": [
+    "Costeo integral",
+    "Costeo directo (variable)",
+    "FIFO",
+    "Contribución marginal",
+    "Valuación de inventarios",
+    "Costo estándar",
+    "Mermas y recortes",
+    "ABC: inductores",
+    "Costos conjuntos",
+    "Subproductos: costo inverso"
+  ],
+  "sections": [
+    {
+      "h": "Punto 1 · integral vs directo con FIFO",
+      "p": "2019: se produjeron 20.000 linternas con costo variable de $140.000 (7 $/u) y fijos de producción de $10.000; quedó un stock de 5.000. 2020: se produjeron 30.000 con costo variable de 8 $/u y fijos de $15.000; se vendieron 20.000 a 14 $/u ($280.000). Comisiones 6 %, ingresos brutos 4 %, fijos de comercialización $9.000, administración $12.000, financieros $5.000. a) Resultado 2020 por integral (FIFO); b) por directo; c) valuación del inventario final.",
+      "easy": "FIFO: lo primero que sale de las ventas es el stock viejo. En integral cada unidad lleva su parte de fijos; en directo, los fijos del año van enteros a resultados.",
+      "steps": [
+        "FIFO: de las 20.000 vendidas, 5.000 son de 2019 y 15.000 de 2020.",
+        "a) Integral: CMV = 5.000·(7 + 0,5) + 15.000·(8 + 0,5) = 165.000 → resultado bruto 115.000; menos comercialización 9.000, comisiones 16.800, IIBB 11.200, administración 12.000 y financieros 5.000 → utilidad 61.000 $.",
+        "b) Directo: CMV variable = 5.000·7 + 15.000·8 = 155.000 → contribución marginal 97.000; menos fijos (15.000 + 9.000 + 12.000 + 5.000) → utilidad 56.000 $.",
+        "Diferencia: 5.000 $ = fijos 2020 que quedan en el stock final (15.000 u × 0,5 = 7.500) menos los fijos 2019 que salieron con el stock inicial (5.000 × 0,5 = 2.500).",
+        "c) Stock final 2020 = 15.000 u (todas de 2020): integral 127.500 $ (8,5 $/u); directo 120.000 $ (8 $/u)."
+      ]
+    },
+    {
+      "h": "Punto 2 · costo estándar de barra de latón",
+      "p": "100 kg de barra (Cu 58 %, Zn 40 %, Pb 2 %; 12,5, 11,5 y 9 $/kg). Fundición: merma 9 %, recortes 14 %, 0,9 HH cada 100 kg a 120 $/HH; prensa: 3 %, 20 %, 0,5 HH a 160 $/HH; trefilación: 4 %, 35 %, 0,8 HH a 110 $/HH. Se recicla el 50 % del recorte y el resto se vende a 5,5 $/kg (en el examen 2024 la reventa fue a 7 $/kg y la base, 200 kg).",
+      "easy": "Se va hacia atrás desde los 100 kg: en cada sección lo que sale = lo que entra menos merma y menos recorte. La merma se pierde; el recorte se recupera o se vende.",
+      "steps": [
+        "Trefilación: antes del recorte 153,85 kg; entrada 160,26 kg. Prensa: 200,32 → entrada 206,52 kg. Fundición: 240,13 → entrada 263,88 kg.",
+        "Recortes totales 127,53 kg: la mitad (63,76 kg) vuelve al horno → material nuevo 200,12 kg.",
+        "Costo MP: 200,12 kg × 12,03 $/kg = 2.407,44 $; menos venta de recortes 63,76 × 5,5 = 350,71 → MP neta 2.056,74 $.",
+        "Conversión (MOD + GG), por los kg que salen de cada sección: fundición 223,04, prensa 128,21, trefilación 88,00 → 439,24 $ (el Excel del examen redondea los kilos intermedios y llega a 2.496,01 en total).",
+        "Costo estándar: 2.495,98 $ cada 100 kg (24,96 $/kg)."
+      ]
+    },
+    {
+      "h": "Punto 3 · costeo ABC",
+      "p": "Producto A: 5.000 u, MP $300.000; producto B: 20.000 u, MP $250.000; MOD $80.000 repartida en partes iguales. Cinco actividades con sus inductores.",
+      "easy": "Cada actividad se reparte según cuánto la «usa» cada producto: costo de la actividad / eventos totales = costo por evento.",
+      "tables": [
+        {
+          "title": "Distribución de GIF",
+          "head": [
+            "Actividad",
+            "Inductor",
+            "Costo $",
+            "$ por evento",
+            "A",
+            "B"
+          ],
+          "rows": [
+            [
+              "Preparación de máquinas",
+              "h-hombre",
+              "230.000",
+              "46,00",
+              "138.000",
+              "92.000"
+            ],
+            [
+              "Inspección de calidad",
+              "inspecciones",
+              "160.000",
+              "20,00",
+              "100.000",
+              "60.000"
+            ],
+            [
+              "Órdenes de producción",
+              "órdenes",
+              "81.000",
+              "135,00",
+              "27.000",
+              "54.000"
+            ],
+            [
+              "Horas máquina",
+              "h-máquina",
+              "314.000",
+              "7,85",
+              "94.200",
+              "219.800"
+            ],
+            [
+              "Recibos de material",
+              "recibos",
+              "90.000",
+              "120,00",
+              "18.000",
+              "72.000"
+            ]
+          ],
+          "strong": []
+        }
+      ],
+      "steps": [
+        "GIF: A 377.200 $ (75,44 $/u); B 497.800 $ (24,89 $/u).",
+        "Costo unitario: A = (300.000 + 40.000 + 377.200)/5.000 = 143,44 $; B = (250.000 + 40.000 + 497.800)/20.000 = 39,39 $."
+      ]
+    },
+    {
+      "h": "Punto 4 · costos conjuntos y subproductos",
+      "p": "Costo conjunto $156.000. A: 90.000 u a 2,5 $ (costo posterior 1 $/u); B: 55.000 u a 1,55 $ (0,8 $/u); C: 10.000 u a 0,95 $ (sin costo posterior). Costo total y unitario por cada método; y el de A si B y C son subproductos con utilidad del 30 %.",
+      "easy": "Cuanto más vale un producto, más carga del costo conjunto se lleva; si es subproducto, se le asigna solo lo justo para que deje la utilidad pedida.",
+      "steps": [
+        "Valor de ventas: unitarios A 2,2197, B 1,5562, C 0,4635 $.",
+        "Valor relativo (ventas − costo posterior): A 2,2598, B 1,4299, C 0,7978 $.",
+        "Unidades físicas: A 2,0065, B 1,8065, C 1,0065 $.",
+        "Costo inverso: B absorbe 70 % de sus ventas − costo posterior = 15.675 $; C 6.650 $ → A se lleva 133.675 $ → costo unitario de A 2,4853 $.",
+        "En el examen 2024 se pidió el costo unitario de productos y subproductos con una utilidad del 10 % sobre la venta neta de cada subproducto: mismo procedimiento con 90 % en lugar de 70 %."
+      ]
+    }
+  ]
+}

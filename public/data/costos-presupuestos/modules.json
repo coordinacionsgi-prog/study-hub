@@ -34,5 +34,11 @@
     "title": "Preguntas de parciales y final respondidas",
     "unidad": "Final · Repaso",
     "description": "El banco de preguntas de opción múltiple de los parciales de Costos y Presupuestos con la respuesta correcta y el porqué."
+  },
+  {
+    "id": "examen-2024",
+    "title": "Examen 2024 resuelto (práctica)",
+    "unidad": "Final",
+    "description": "Integral vs directo con FIFO, costo estándar con recortes, ABC y costos conjuntos, con todos los números."
   }
 ]
