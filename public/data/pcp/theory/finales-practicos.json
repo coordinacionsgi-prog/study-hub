@@ -1,0 +1,218 @@
+{
+  "thesis": "Además de los V/F y choice, el final de PCP toma ejercicios prácticos que se repiten de fecha en fecha: asignar operarios a operaciones según su rendimiento y programar los horarios de una línea, armar un Gantt con rendimientos, calcular rendimientos de un sector, y problemas de stock (quiebre, lote, causas). Acá están los de 2017–2019 resueltos y revisados.",
+  "examTip": "Para asignar operarios: la operación más larga va al operario de mejor rendimiento (opción óptima), pero respetando quién está habilitado para cada una (opción viable). Tiempo real = Ta/η.",
+  "concepts": [
+    "Opción óptima y viable",
+    "Tr = Ta/η",
+    "Programación de una línea",
+    "Gantt con rendimiento",
+    "Rendimiento productivo",
+    "Rendimiento total",
+    "Índice total",
+    "Quiebre de stock",
+    "Causas generadoras de stock",
+    "PERT"
+  ],
+  "sections": [
+    {
+      "h": "Asignación de operarios y horario de la línea (finales 2019)",
+      "p": "Cuatro operaciones en serie (Ta de 18, 12, 11 y 6 min) y cuatro operarios con rendimientos 0,75, 1,2, 1 y 1, cada uno habilitado solo para algunas operaciones; se fabrican 5 piezas desde las 9:00. Variantes: finales del 24/04, 23/10 y 04/12/2019 (caso 1), 26/02 y 03/12/2019 (caso 2), 01/04 y 23/10/2019 con Ta de 10 en la operación 20 y rendimientos 0,9 y 0,8 (caso 3) y un parcial con tres operaciones desde las 8:00 (caso 4).",
+      "easy": "Regla del horario: si la operación siguiente es más rápida, se la arranca más tarde para que trabaje de corrido y su última pieza empiece justo cuando sale la última de la anterior; si es más lenta, arranca apenas sale la primera pieza.",
+      "steps": [
+        "Opción óptima: ordenar operaciones de mayor a menor Ta y operarios de mayor a menor η, y emparejar. Opción viable: la mejor combinación respetando las habilitaciones.",
+        "Caso 1 (viable): op. 10 → η 1,2 (18/1,2 = 15 min); op. 15 → η 1 (12); op. 20 → η 1 (11); op. 25 → η 0,75 (6/0,75 = 8). Total por pieza 46 min.",
+        "Caso 1: la línea termina a las 10:46 (la resolución que circula pone 10:14 como inicio de la última operación por un error de tipeo; arranca a las 10:06).",
+        "Caso 2: 18 / 10 / 11 / 8 min → termina a las 11:03. Caso 3: 18 / 10 / 12 / 8 min → termina a las 11:08. Caso 4 (parcial): 18 / 12 / 10 min desde las 8:00 → termina a las 09:52.",
+        "Si la última pieza terminara después de las 12:00, hay que cortar en el almuerzo y seguir después."
+      ],
+      "tables": [
+        {
+          "title": "Horarios (5 piezas)",
+          "head": [
+            "Operación",
+            "Operario",
+            "Tiempo real",
+            "Empieza",
+            "Termina"
+          ],
+          "rows": [
+            [
+              "10",
+              "η 1,2",
+              "15 min",
+              "09:00",
+              "10:15"
+            ],
+            [
+              "15",
+              "η 1",
+              "12 min",
+              "09:27",
+              "10:27"
+            ],
+            [
+              "20",
+              "η 1",
+              "11 min",
+              "09:43",
+              "10:38"
+            ],
+            [
+              "25",
+              "η 0,75",
+              "8 min",
+              "10:06",
+              "10:46"
+            ]
+          ],
+          "strong": [
+            3
+          ]
+        },
+        {
+          "title": "Horarios (5 piezas)",
+          "head": [
+            "Operación",
+            "Operario",
+            "Tiempo real",
+            "Empieza",
+            "Termina"
+          ],
+          "rows": [
+            [
+              "10",
+              "η 1",
+              "18 min",
+              "09:00",
+              "10:30"
+            ],
+            [
+              "15",
+              "η 1,2",
+              "10 min",
+              "09:50",
+              "10:40"
+            ],
+            [
+              "20",
+              "η 1",
+              "11 min",
+              "10:00",
+              "10:55"
+            ],
+            [
+              "25",
+              "η 0,75",
+              "8 min",
+              "10:23",
+              "11:03"
+            ]
+          ],
+          "strong": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Gantt con rendimiento",
+      "p": "Siete ítems (T01, A01, A02, A03, A21, A22, A23) pasan por 3 de 4 puestos; para cada uno se dan cantidad, máquinas por puesto, rendimiento del puesto, tiempo asignado y días de espera (GTA). Jornada de 5 h. Diagrama de Gantt con y sin interferencia.",
+      "easy": "Primero los días que ocupa cada ítem en cada puesto; después se ubican en el Gantt hacia atrás desde la entrega y se corren los que se superponen en el mismo puesto.",
+      "steps": [
+        "Días en el puesto = Ta·Q / (η · máquinas) / 60 / 5, redondeado hacia arriba.",
+        "T01 P1: 12,3·120/(0,82·2) = 900 min → 3 días.",
+        "T01 P4: 26,7·120/(1,19·3) = 897 min → 3 días.",
+        "A01 P1: 4,1·240/(0,82·2) = 600 min → 2 días.",
+        "A01 P2: 1,2·240/(0,98·1) = 294 min → 1 día.",
+        "A03 P4: 5,9·360/(1,19·3) = 595 min → 2 días.",
+        "A22 P4: 17,8·120/(1,19·3) = 598 min → 2 días.",
+        "Con todas las filas se arma el Gantt: el proyecto da 29 días (resolución del final)."
+      ]
+    },
+    {
+      "h": "Rendimientos de un sector (final)",
+      "p": "Cinco ítems con tiempos de preparación (asignado y real), producción (Q·Ta asignado y tiempo real), desalistamiento (asignado y real) y paradas por causa de la empresa y del operario.",
+      "easy": "El rendimiento productivo solo mira la producción; el total agrega preparación y lo que paró el operario; el índice total además carga las paradas de la empresa.",
+      "steps": [
+        "ηp = Q·Ta / Tr.",
+        "ηt = (Q·Ta + preparación asignada) / (Tr + preparación real + parada por causa del operario). Acá se toma preparación = alistamiento + desalistamiento.",
+        "IT = (Q·Ta + preparación asignada) / (Tr + preparación real + paradas por causa del operario y de la empresa).",
+        "Global: se suman todas las filas de cada columna antes de dividir. Final 30/07/2019 (en el módulo de capacidad): η = 3.534/3.554 = 0,994; final 23/05/2019: η = 3.375,75/3.504 = 0,963."
+      ],
+      "tables": [
+        {
+          "title": "Resultado por ítem",
+          "head": [
+            "Ítem",
+            "ηp",
+            "ηt",
+            "IT"
+          ],
+          "rows": [
+            [
+              "F5",
+              "1,039",
+              "0,980",
+              "0,980"
+            ],
+            [
+              "H2",
+              "0,926",
+              "0,948",
+              "0,870"
+            ],
+            [
+              "R8",
+              "0,895",
+              "0,910",
+              "0,910"
+            ],
+            [
+              "K3",
+              "0,963",
+              "0,956",
+              "0,905"
+            ],
+            [
+              "T6",
+              "1,011",
+              "0,993",
+              "0,974"
+            ],
+            [
+              "Global",
+              "0,966",
+              "0,957",
+              "0,927"
+            ]
+          ],
+          "strong": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Stock: quiebre por consumo mayor al previsto",
+      "p": "Se planificó pedir el día 45 (consumo previsto: 90 unidades en 45 días), pero hubo que pedir el día 27 porque se llegó al punto de pedido de 30 unidades. Demora del pedido: 15 días.",
+      "easy": "Si se consume más rápido de lo previsto, el punto de pedido llega antes y el stock que queda dura menos que la demora.",
+      "steps": [
+        "Consumo previsto: 2 u/día; real: 90/27 = 3,33 u/día.",
+        "Las 30 unidades del punto de pedido duran 30/3,33 = 9 días → agotamiento el día 36.",
+        "El pedido llega el día 27 + 15 = 42 → 6 días sin stock.",
+        "Causas generadoras de stock: previstas (producción mayor a las ventas, compras mínimas impuestas, stock de protección, criticidad en la adquisición) e imprevistas (caída de ventas, consumos menores a los previstos, interrupción del proceso, rotura de máquinas). Stock = el insumo físico; existencia = el registro en el sistema.",
+        "En los de lote óptimo (punto de equilibrio): en el óptimo C_alm = C_adq, así que cada uno es la mitad del costo total; con eso se despeja Q, n = D/Q y k = C_adq/n."
+      ]
+    },
+    {
+      "h": "PERT, hombre-máquina y kanban",
+      "p": "Métodos de los otros ejercicios que aparecen en los finales.",
+      "easy": "PERT promedia el tiempo optimista, el más probable (que pesa 4) y el pesimista.",
+      "steps": [
+        "PERT: Te = (To + 4·Tn + Tp)/6 y σ² = ((Tp − To)/6)². Camino crítico con los Te; para la probabilidad de terminar en T: z = (T − ΣTe)/√Σσ² del camino crítico y se busca en la tabla normal; para un nivel de certeza se hace al revés (z de la tabla → T).",
+        "Diagrama hombre-máquina: se grafica minuto a minuto qué hace cada operario (carga, descarga, inspección, fuera del puesto) y cada máquina (operando o parada), y se marcan las interferencias: máquinas paradas esperando a un operario ocupado.",
+        "Kanban (fábrica de ventanas): el despacho retira el producto del almacén con su kanban de transporte y deja el de producción en el kanbanero; cada puesto produce solo lo que indican los kanban de producción que le llegan y repone sus insumos con kanban de transporte al almacén anterior: se produce lo que se consume, nada más."
+      ]
+    }
+  ]
+}

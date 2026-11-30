@@ -46,5 +46,11 @@
     "title": "El final: formato, V/F y choice resueltos",
     "unidad": "Final",
     "description": "Cómo es el examen (punto 1 práctico excluyente más teoría), los verdadero o falso que se repiten y las preguntas de opción múltiple con su justificación."
+  },
+  {
+    "id": "finales-practicos",
+    "title": "Finales 2017-2019: ejercicios prácticos resueltos",
+    "unidad": "Final",
+    "description": "Asignación de operarios y horarios, Gantt con rendimiento, rendimientos de sector, quiebre de stock, PERT y kanban."
   }
 ]
