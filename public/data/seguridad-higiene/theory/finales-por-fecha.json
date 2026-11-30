@@ -1,0 +1,474 @@
+{
+  "thesis": "Doce mesas de final de Seguridad, Higiene e Ingeniería Ambiental tal como las contaron los alumnos, resueltas pregunta por pregunta. Los ejercicios (siniestralidad, ruido, iluminación, carga térmica, carga de fuego) se resuelven con datos de ejemplo del mismo tipo, porque los relatos no traen los números; las cuentas están verificadas con las fórmulas de la cátedra.",
+  "examTip": "Preparate sí o sí: NCA, tratamiento de efluentes por contaminante, árbol de causas, 5 reglas de oro, residuos peligrosos y el ejercicio de iluminación (puntos mínimos, media y uniformidad).",
+  "concepts": [
+    "Árbol de causas",
+    "5 reglas de oro",
+    "Índices de siniestralidad",
+    "Iluminación: puntos y uniformidad",
+    "Ruido: índice global",
+    "TGBH",
+    "Carga de fuego",
+    "NCA",
+    "Efluentes por contaminante",
+    "Residuos peligrosos",
+    "Transformaciones de RSU"
+  ],
+  "sections": [
+    {
+      "h": "Cómo están armados estos finales",
+      "p": "Son los finales de SHIA que los alumnos fueron contando después de rendir (archivo «Finales» de la carpeta de la materia): 12 mesas. El examen tiene dos partes que se aprueban por separado: Seguridad e Higiene e Ingeniería Ambiental, casi siempre con 3 preguntas cada una, a veces con un ejercicio (siniestralidad, ruido, iluminación, carga térmica) o un caso de efluentes. Los relatos no traen los números de los ejercicios, así que acá se resuelven con datos de ejemplo del mismo tipo, con las fórmulas de la cátedra.",
+      "easy": "Mirá qué se repite: NCA, efluentes, árbol de causas, 5 reglas de oro, iluminación y residuos peligrosos caen casi siempre.",
+      "steps": [
+        "Siniestralidad: II = siniestrados/expuestos × 1.000; IF = siniestrados/HHT × 10⁶; IP = jornadas perdidas/expuestos × 1.000; DM = jornadas/siniestrados (sin accidentes in itinere).",
+        "Iluminación: índice del local k = L·A/[h·(L+A)]; puntos mínimos (x + 2)² con x = k redondeado para arriba (máximo 4); E media ≥ valor de tabla y E mín ≥ E media/2.",
+        "Ruido: tiempo permitido T = 8 h / 2^((NPS − 85)/3); índice global = Σ tiempo real/tiempo permitido; si es mayor a 1 está expuesto.",
+        "Carga térmica (interior): TGBH = 0,7·TBH + 0,3·TG; con la carga de trabajo y la aclimatación se lee en la tabla el régimen trabajo/descanso."
+      ]
+    },
+    {
+      "h": "Final 1 · Accidente con autoelevador",
+      "p": "SH: 1) Accidente con un autoelevador: lesiones de operarios y pérdida de productos; la causa fue un corte de luz que paró el equipo. Metodología de investigación, cómo la aplica y recomendaciones. 2) Riesgo eléctrico: 5 reglas de oro. 3) Radiaciones ionizantes: cuáles son y qué efectos producen. IA: 1) Qué es el NCA, categorías y parámetros. 2) Propiedades de los RSU. 3) Efluente con sólidos y SSEE según ley, DQO alta, DBO muy alta, caudal irregular y pH alto: qué tratamientos.",
+      "easy": "El corte de luz es el disparador, pero el árbol tiene que llegar a lo que lo permitió: falta de respaldo eléctrico, carga mal estibada, operarios en la zona de circulación, falta de procedimiento.",
+      "steps": [
+        "1) Árbol de causas: método de investigación que parte del hecho final (la lesión) y va hacia atrás preguntando «¿qué hizo falta para que esto pasara?» hasta llegar a los hechos permanentes; las relaciones pueden ser en cadena, conjunción o disyunción. Pasos: recolectar hechos (no opiniones) en el lugar y rápido, armar el árbol, identificar causas y proponer medidas. Sirve para atacar las causas raíz y no buscar culpables.",
+        "Aplicado: hecho final «operarios lesionados y producto perdido» ← autoelevador se detiene con carga elevada ← corte de energía (sin UPS ni freno de seguridad) y operarios dentro del radio de maniobra (sin senda peatonal) y carga mal sujeta. Recomendaciones: sistema de respaldo o equipo con frenado seguro ante corte, demarcación de sendas, capacitación y habilitación del operador, mantenimiento preventivo y procedimiento de emergencia.",
+        "2) 5 reglas de oro para trabajar sin tensión: 1) corte efectivo y visible de todas las fuentes; 2) bloqueo de los aparatos de corte (candado y tarjeta); 3) verificar ausencia de tensión y descargar estáticas; 4) puesta a tierra y en cortocircuito; 5) señalizar y vallar la zona.",
+        "3) Radiaciones ionizantes: tienen energía suficiente para arrancar electrones (rayos X, gamma, alfa, beta, neutrones). Exposición externa (fuente fuera del cuerpo: se controla con tiempo, distancia y blindaje) o interna (contaminación por inhalación, ingestión o heridas). Efectos: deterministas (con umbral: quemaduras, cataratas, esterilidad, daño en médula, piel, corazón, riñones) y estocásticos (sin umbral: cáncer, leucemia, efectos genéticos).",
+        "IA 1) NCA = Ru + ER + Ri + Di + Lo: rubro, efluentes y residuos, riesgo (aparatos a presión, inflamables, explosivos), dimensionamiento (personal, potencia, superficie) y localización. Según el puntaje la industria es de primera (bajo), segunda (medio) o tercera categoría (alto); define permisos y el seguro ambiental obligatorio.",
+        "IA 2) Propiedades de los RSU: físicas (peso específico, humedad, tamaño de partícula, capacidad de campo, permeabilidad), químicas (análisis inmediato, punto de fusión de cenizas, análisis elemental, contenido energético) y biológicas (biodegradabilidad de la fracción orgánica, olores, moscas).",
+        "IA 3) Efluente: sólidos y SSEE según ley → pretratamiento con rejas y separador de grasas; DBO muy alta y DQO alta (DBO/DQO cerca de 1, muy biodegradable) → tratamiento secundario biológico (barros activados o lagunas); caudal irregular → ecualización; pH alto → neutralización con ácido o CO₂ antes del biológico."
+      ]
+    },
+    {
+      "h": "Final 2 · Seis preguntas con ejercicio de siniestralidad",
+      "p": "SH: 1) Métodos para combatir contaminantes químicos (estrés térmico y ventilación). 2) Colores de seguridad y de cañerías. 3) Ejercicio de siniestralidad (tasas). IA: 1) Residuos peligrosos: «de la cuna a la tumba» y tratamientos. 2) Tipos de transformaciones de RSU. 3) Smog, lluvia ácida y efecto invernadero.",
+      "easy": "El ejercicio de tasas es solo aplicar las cuatro fórmulas; la trampa es no contar los accidentes in itinere.",
+      "tables": [
+        {
+          "title": "Ejercicio (datos de ejemplo): 350 trabajadores × 2.100 h/año; 9 siniestrados con días perdidos (y 2 in itinere); 162 jornadas perdidas",
+          "head": [
+            "Índice",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Incidencia (II)",
+              "9 / 350 × 1.000",
+              "25,71"
+            ],
+            [
+              "Frecuencia (IF)",
+              "9 / 735.000 × 1.000.000",
+              "12,24"
+            ],
+            [
+              "Pérdida (IP)",
+              "162 / 350 × 1.000",
+              "462,86"
+            ],
+            [
+              "Duración media (DM)",
+              "162 / 9",
+              "18 días"
+            ]
+          ],
+          "strong": [],
+          "note": "Los 2 in itinere los cubre la ART pero no entran en los índices."
+        }
+      ],
+      "steps": [
+        "1) Control de contaminantes químicos: en el foco (sustitución, cambio de proceso, aislamiento, extracción localizada, métodos húmedos), en el medio (ventilación general por dilución, limpieza, distancia, alarmas) y en el receptor (capacitación, rotación, cabinas, EPP). La ventilación también controla el estrés térmico.",
+        "2) Colores de seguridad (IRAM 10005): rojo = prohibición, parada y elementos contra incendio; amarillo = precaución; azul = obligación; verde = condición segura. Cañerías (IRAM 2507): agua fría verde, agua caliente verde con franja naranja, vapor naranja, aire comprimido azul, gas amarillo, combustibles líquidos marrón, incendio rojo, electricidad negro; materias primas y productos, gris.",
+        "IA 1) Residuos peligrosos (Ley 24.051) o especiales (Ley provincial 11.720): los que pueden dañar a seres vivos o al ambiente (corrientes Y, características H: inflamables, corrosivos, tóxicos, explosivos…). «De la cuna a la tumba»: el generador es responsable desde que lo produce hasta su disposición final, con manifiesto de transporte. Actores: generador, transportista y operador. Tratamientos: incineración, estabilización/solidificación, tratamientos fisicoquímicos (neutralización, oxidación), relleno de seguridad.",
+        "IA 2) Transformaciones de los RSU: físicas (separación de componentes, reducción de volumen por compactación, reducción de tamaño por trituración), químicas (combustión o incineración, pirólisis, gasificación) y biológicas (compostaje aerobio, digestión anaerobia con biogás). Jerarquía: reducir, reutilizar, reciclar, transformar y, por último, disposición final.",
+        "IA 3) Smog: fotoquímico (NOx + hidrocarburos + sol → ozono troposférico; ciudades con tránsito) o industrial (SO₂ + partículas + niebla). Lluvia ácida: SO₂ y NOx que con el agua forman ácidos sulfúrico y nítrico; daña suelos, lagos y edificios; puede ser lejos de la fuente. Efecto invernadero: CO₂, metano, N₂O y vapor de agua retienen el calor infrarrojo; es global."
+      ]
+    },
+    {
+      "h": "Final 3 · Soldadura en espacio confinado",
+      "p": "SH: 1) Operario cortando y soldando caños dentro de un tanque con concentración mayor a la CMP-C, poco oxígeno y atmósfera inflamable: riesgos y medidas. 2) Las 4 vías de entrada de un tóxico con ejemplos. 3) V o F: la curva C del ruido es solo para máquinas; tela y pintura son fuego clase A y se apagan con agua; la CMP es igual o mayor que la CMP-C. IA: 4) Para qué contaminante es cada proceso: ecualización, reactor anaerobio, neutralizador, sedimentador primario, rejas. 5) Horno a carbón con material particulado por chimenea: cómo medirlo y tratarlo. 6) V o F: los CFC destruyen el ozono; CO₂ y metano son gases de invernadero; un gas se trata con carbón activado.",
+      "easy": "Con la primera oración ya sabés la respuesta: así como está, el trabajo NO se puede hacer. Primero hay que ventilar, medir y emitir un permiso de trabajo.",
+      "steps": [
+        "1) Riesgos: intoxicación (supera la CMP-C, que nunca se puede superar), asfixia (falta de O₂), incendio o explosión (atmósfera inflamable + soldadura = fuente de ignición), quemaduras, radiación de la soldadura, rescate difícil. Medidas: no ingresar; permiso de trabajo en espacio confinado y en caliente; aislar y bloquear el tanque, purgar, ventilar y medir O₂ (19,5–23,5 %), explosividad (< 10 % del LII) y tóxicos de forma continua; equipo de respiración autónomo si hace falta, vigía afuera, arnés y plan de rescate, matafuego al lado.",
+        "2) Vías de entrada: respiratoria (gases, vapores, polvos: la más importante), dérmica (solventes como tolueno), digestiva (comer con manos contaminadas; plomo) y parenteral (heridas).",
+        "3) a) Verdadero en la práctica: la ponderación C (plana) se usa para analizar máquinas y protectores; para el oído se usa la A. b) Falso: la tela es clase A, pero la pintura es un líquido inflamable (clase B): agua no, espuma o polvo. c) Falso: la CMP-C es el techo y siempre es mayor o igual que la CMP ponderada de 8 h.",
+        "IA 4) Ecualización: amortigua caudal y carga variables. Reactor biológico anaerobio: materia orgánica muy concentrada (DBO alta), produce biogás. Neutralizador: pH fuera de rango. Sedimentador primario: sólidos sedimentables. Rejas: sólidos voluminosos.",
+        "IA 5) Material particulado de un horno a carbón: medición isocinética en chimenea (sonda a la misma velocidad que los gases, filtro y bomba, según el método de la autoridad) en un punto alejado de perturbaciones. Tratamiento: ciclón (partículas gruesas) y luego filtro de mangas o precipitador electrostático (finas); lavador húmedo si también hay gases solubles.",
+        "IA 6) a) Verdadero: el cloro de los CFC rompe el ozono estratosférico. b) Verdadero. c) Verdadero si es un gas orgánico o un vapor (adsorción en carbón activado); para gases ácidos solubles se usa un lavador."
+      ]
+    },
+    {
+      "h": "Final 4 · Carga térmica, estrés por frío y árbol de causas",
+      "p": "SH: a) Ejercicio de carga térmica como el del TP: con la tabla de aclimatado y no aclimatado, calcular el TGBH y cómo disminuir la carga. b) Estrés por frío: objetivos y parámetros. c) Árbol de causas. IA: a) NCA = Ru + ER + Ri + Di + Lo y categorías. b) Residuos peligrosos. c) Tratamiento de efluentes líquidos.",
+      "easy": "Calculás el TGBH, ves en la tabla qué porcentaje del tiempo puede trabajar según esté aclimatado o no, y después bajás la carga: menos esfuerzo, pantallas contra el calor radiante y ventilación.",
+      "tables": [
+        {
+          "title": "Ejercicio (datos de ejemplo): interior sin sol, TBH = 26 °C, TG = 34 °C, trabajo moderado",
+          "head": [
+            "Paso",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "TGBH (interior)",
+              "0,7 × 26 + 0,3 × 34",
+              "28,4 °C"
+            ],
+            [
+              "Aclimatado (moderado)",
+              "límites 27,5 / 28,5 / 29,5 / 31 °C para 100 / 75 / 50 / 25 % de trabajo",
+              "75 % trabajo – 25 % descanso"
+            ],
+            [
+              "No aclimatado (moderado)",
+              "límites 25 / 26,5 / 28 / 29 °C",
+              "25 % trabajo – 75 % descanso"
+            ]
+          ],
+          "strong": [],
+          "note": "Límites de la tabla de la Res. SRT 295/03 (la dan en el examen). Exterior con sol: TGBH = 0,7·TBH + 0,2·TG + 0,1·TBS."
+        }
+      ],
+      "steps": [
+        "Cómo bajar la carga: reducir el calor metabólico (ayudas mecánicas, menos esfuerzo), pantallas reflectivas o absorbentes contra el calor radiante, ventilación o enfriamiento, aclimatar al personal, hidratación, pausas en lugares frescos.",
+        "b) Estrés por frío: el objetivo es que la temperatura interna no baje de 36 °C. Parámetros: temperatura de bulbo seco, velocidad del viento (temperatura equivalente de enfriamiento) y humedad. Medidas: ropa aislante debajo de 4 °C, guantes, trabajo en parejas, pausas en lugares calientes.",
+        "c) Árbol de causas: método de investigación que parte del hecho final (la lesión) y va hacia atrás preguntando «¿qué hizo falta para que esto pasara?» hasta llegar a los hechos permanentes; las relaciones pueden ser en cadena, conjunción o disyunción. Pasos: recolectar hechos (no opiniones) en el lugar y rápido, armar el árbol, identificar causas y proponer medidas. Sirve para atacar las causas raíz y no buscar culpables.",
+        "IA a) NCA = Ru + ER + Ri + Di + Lo: rubro, efluentes y residuos, riesgo (aparatos a presión, inflamables, explosivos), dimensionamiento (personal, potencia, superficie) y localización. Según el puntaje la industria es de primera (bajo), segunda (medio) o tercera categoría (alto); define permisos y el seguro ambiental obligatorio.",
+        "IA b) Residuos peligrosos (Ley 24.051) o especiales (Ley provincial 11.720): los que pueden dañar a seres vivos o al ambiente (corrientes Y, características H: inflamables, corrosivos, tóxicos, explosivos…). «De la cuna a la tumba»: el generador es responsable desde que lo produce hasta su disposición final, con manifiesto de transporte. Actores: generador, transportista y operador. Tratamientos: incineración, estabilización/solidificación, tratamientos fisicoquímicos (neutralización, oxidación), relleno de seguridad.",
+        "IA c) Pretratamiento (rejas, desarenador, separador de grasas, ecualización, neutralización) → primario (sedimentación, coagulación-floculación, flotación: saca sólidos) → secundario (biológico: barros activados, lechos percoladores, lagunas; saca materia orgánica, DBO) → terciario (nutrientes, desinfección, sólidos disueltos)."
+      ]
+    },
+    {
+      "h": "Final 5 · Caso de riesgos, tóxicos y ejercicio de ruido",
+      "p": "1) Un operario hace determinadas actividades en una empresa: determinar los riesgos posibles y las medidas. 2) Cinco características que definen a un tóxico. 3) Ejercicio de ruido: horas de exposición permitidas por día para cada nivel, nivel sonoro continuo equivalente y medidas para bajarlo.",
+      "easy": "Cada 3 dB arriba de 85, el tiempo permitido se reduce a la mitad. Sumás tiempo real/tiempo permitido: si pasa de 1, el operario está sobreexpuesto.",
+      "tables": [
+        {
+          "title": "Ejercicio (datos de ejemplo): jornada de 8 h con 3 h a 91 dB(A), 2 h a 88 dB(A) y 3 h a 82 dB(A)",
+          "head": [
+            "Nivel",
+            "Tiempo real",
+            "Tiempo permitido",
+            "Real / permitido"
+          ],
+          "rows": [
+            [
+              "91 dB(A)",
+              "3 h",
+              "2 h",
+              "1,50"
+            ],
+            [
+              "88 dB(A)",
+              "2 h",
+              "4 h",
+              "0,50"
+            ],
+            [
+              "82 dB(A)",
+              "3 h",
+              "sin límite (< 85)",
+              "0,00"
+            ],
+            [
+              "Índice global",
+              "",
+              "",
+              "2,00"
+            ]
+          ],
+          "strong": [
+            3
+          ]
+        }
+      ],
+      "steps": [
+        "1) Método: identificar tareas → peligros (mecánicos, eléctricos, químicos, ruido, ergonómicos, incendio) → evaluar (probabilidad × consecuencia) → medidas por jerarquía: eliminar, sustituir, controles de ingeniería, administrativos (procedimientos, permisos, capacitación) y EPP.",
+        "2) Elementos que definen a un tóxico: naturaleza, vía de entrada, tiempo de exposición, susceptibilidad individual y condiciones de trabajo (se pueden gestionar la vía, el tiempo y las condiciones).",
+        "3) Tiempo permitido T = 8 / 2^((NPS − 85)/3). Índice global 2,00 > 1: está expuesto.",
+        "Nivel continuo equivalente de la jornada: 10 · log[(3 · 10^9,1 + 2 · 10^8,8 + 3 · 10^8,2)/8] = 88,4 dB(A) > 85. (Con las tablas del Decreto 351 se lee el valor inmediato superior.)",
+        "Medidas: en la fuente (cambiar o encapsular la máquina, mantenimiento, bajar velocidad), en la propagación (soportes antivibratorios, barreras, materiales absorbentes), en el receptor (cabina, rotación para bajar el tiempo a 91 dB, protectores auditivos con registro de entrega) y audiometrías periódicas."
+      ]
+    },
+    {
+      "h": "Final 6 · Insumo peligroso, enfermedad ocupacional e iluminación",
+      "p": "1) Una empresa compra un insumo con determinados riesgos: qué medidas implementaría. 2) Qué se necesita para que una enfermedad sea ocupacional. 3) Iluminación: valor que exige la ley y dos mediciones; ¿cumple? 4) V o F: definición de puesta a tierra; un fuego clase C se puede apagar con espuma y polvo; papel, aceite y madera son fuego clase A.",
+      "easy": "Con dos mediciones controlás dos cosas: que el promedio llegue al mínimo de la tabla y que la menor no sea menos que la mitad del promedio.",
+      "tables": [
+        {
+          "title": "Ejercicio (datos de ejemplo): mínimo de tabla 500 lux; mediciones 620 y 280 lux",
+          "head": [
+            "Control",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Iluminancia media",
+              "(620 + 280) / 2",
+              "450 lux → NO cumple (< 500)"
+            ],
+            [
+              "Uniformidad",
+              "E mín ≥ 450/2 = 225",
+              "280 → cumple"
+            ]
+          ],
+          "strong": []
+        }
+      ],
+      "steps": [
+        "1) Pedir la hoja de seguridad (FDS) del proveedor; evaluar si se puede sustituir por algo menos peligroso; almacenamiento según compatibilidad, ventilado y con contención de derrames; rotulado; ventilación o extracción en el uso; medición ambiental contra la CMP; EPP y capacitación; plan de emergencias; registro y exámenes médicos periódicos.",
+        "2) Para que una enfermedad sea profesional tienen que estar los 4 elementos: agente de riesgo en el trabajo, exposición (tiempo y concentración suficientes), enfermedad y relación de causalidad; además tiene que figurar en el listado de enfermedades profesionales.",
+        "3) Además de la media y la uniformidad, verificar que la cantidad de puntos medidos sea la mínima: (x + 2)².",
+        "4) Puesta a tierra: unión eléctrica de las masas metálicas con la tierra mediante un conductor de baja resistencia, para que ante una falla la corriente se vaya a tierra y actúe la protección (verdadero si lo define así). Clase C con espuma: falso (la espuma conduce; se usa CO₂ o polvo). Papel, aceite y madera clase A: falso, el aceite es B (o K si es de cocina)."
+      ]
+    },
+    {
+      "h": "Final 7 · Tasas, ruido con la ART e iluminación con 13 mediciones",
+      "p": "SH: 1) Ejercicio de tasas con cantidad de accidentes, operarios y días perdidos. 2) La ART recibe quejas de operarios con sordera y pide a la empresa la documentación de ruido: qué presentar, etapas de un estudio de ruido y desde qué nivel hay que usar protección. 3) Iluminación: 13 mediciones y las dimensiones del local; ¿alcanzan las mediciones? exigencia mínima y cumplimiento. IA: 1) NCA. 2) Transformaciones de RSU. 3) Tratamientos de efluentes: pretratamiento, primario y secundario.",
+      "easy": "En iluminación hay tres controles: cuántos puntos tenías que medir, si el promedio llega al mínimo y si la medición más baja es al menos la mitad del promedio.",
+      "tables": [
+        {
+          "title": "Tasas (datos de ejemplo): 120 trabajadores × 1.900 h; 5 siniestrados; 70 jornadas perdidas",
+          "head": [
+            "Índice",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "II",
+              "5 / 120 × 1.000",
+              "41,67"
+            ],
+            [
+              "IF",
+              "5 / 228.000 × 10⁶",
+              "21,93"
+            ],
+            [
+              "IP",
+              "70 / 120 × 1.000",
+              "583,33"
+            ],
+            [
+              "DM",
+              "70 / 5",
+              "14 días"
+            ]
+          ],
+          "strong": []
+        },
+        {
+          "title": "Iluminación (datos de ejemplo): taller de 12 × 8 m, montaje a 2,8 m, mínimo de tabla 300 lux, 13 mediciones",
+          "head": [
+            "Control",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Índice del local",
+              "96 / (2,8 × 20)",
+              "1,71"
+            ],
+            [
+              "Puntos mínimos",
+              "(2 + 2)²",
+              "16 → 13 no alcanzan"
+            ],
+            [
+              "Iluminancia media",
+              "4660 / 13",
+              "358,5 lux → cumple (≥ 300)"
+            ],
+            [
+              "Uniformidad",
+              "E mín ≥ 179,2",
+              "290 → cumple"
+            ]
+          ],
+          "strong": [
+            1
+          ]
+        }
+      ],
+      "steps": [
+        "2) Documentación: protocolo de medición de ruido (Res. SRT 85/12) firmado por profesional, mapa de ruido, plan de acción, registro de entrega de protectores y capacitación, audiometrías (preocupacional y periódicas). Etapas: reconocimiento de puestos y fuentes → medición con sonómetro o dosímetro (ponderación A, respuesta lenta) → cálculo de dosis/NSCE → comparación con 85 dB(A) → medidas → seguimiento anual. Hasta 85 dB(A) en 8 h no se exige protección; arriba sí (o menos horas); más de 135 dB(A) no se puede trabajar.",
+        "3) Conclusión: la iluminación cumple en media y uniformidad, pero la medición NO es válida porque se midieron 13 puntos y el protocolo pide al menos 16. Hay que repetirla.",
+        "IA 1) NCA = Ru + ER + Ri + Di + Lo: rubro, efluentes y residuos, riesgo (aparatos a presión, inflamables, explosivos), dimensionamiento (personal, potencia, superficie) y localización. Según el puntaje la industria es de primera (bajo), segunda (medio) o tercera categoría (alto); define permisos y el seguro ambiental obligatorio.",
+        "IA 2) Transformaciones de los RSU: físicas (separación de componentes, reducción de volumen por compactación, reducción de tamaño por trituración), químicas (combustión o incineración, pirólisis, gasificación) y biológicas (compostaje aerobio, digestión anaerobia con biogás). Jerarquía: reducir, reutilizar, reciclar, transformar y, por último, disposición final.",
+        "IA 3) Pretratamiento (rejas, desarenador, separador de grasas, ecualización, neutralización) → primario (sedimentación, coagulación-floculación, flotación: saca sólidos) → secundario (biológico: barros activados, lechos percoladores, lagunas; saca materia orgánica, DBO) → terciario (nutrientes, desinfección, sólidos disueltos)."
+      ]
+    },
+    {
+      "h": "Final 8 · Árbol de causas, 5 reglas de oro e iluminación con 6 mediciones",
+      "p": "SH: 1) Árbol de causas: qué establece, para qué sirve, beneficios. 2) 5 reglas de oro. 3) Iluminación: 6 mediciones; ¿son suficientes según la SRT? IA: 1) NCA: parámetros y fórmula. 2) Residuos especiales: actores de la gestión, cómo se identifican, 3 tratamientos. 3) Lista de efluentes con contaminantes: qué tratamiento para cada uno (DBO, DQO, SSEE).",
+      "easy": "La pregunta de «si son suficientes» es la cuenta de puntos mínimos: con el índice del local sacás cuántas mediciones hacían falta.",
+      "tables": [
+        {
+          "title": "Iluminación (datos de ejemplo): oficina de 6 × 4 m, montaje a 2,5 m, mínimo 500 lux",
+          "head": [
+            "Control",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Índice del local",
+              "24 / (2,5 × 10)",
+              "0,96"
+            ],
+            [
+              "Puntos mínimos",
+              "(1 + 2)²",
+              "9 → 6 NO alcanzan"
+            ],
+            [
+              "Iluminancia media",
+              "3.160 / 6",
+              "526,7 lux → cumple"
+            ],
+            [
+              "Uniformidad",
+              "E mín ≥ 263,3",
+              "300 → cumple"
+            ]
+          ],
+          "strong": [
+            1
+          ]
+        }
+      ],
+      "steps": [
+        "1) Árbol de causas: método de investigación que parte del hecho final (la lesión) y va hacia atrás preguntando «¿qué hizo falta para que esto pasara?» hasta llegar a los hechos permanentes; las relaciones pueden ser en cadena, conjunción o disyunción. Pasos: recolectar hechos (no opiniones) en el lugar y rápido, armar el árbol, identificar causas y proponer medidas. Sirve para atacar las causas raíz y no buscar culpables.",
+        "2) 5 reglas de oro para trabajar sin tensión: 1) corte efectivo y visible de todas las fuentes; 2) bloqueo de los aparatos de corte (candado y tarjeta); 3) verificar ausencia de tensión y descargar estáticas; 4) puesta a tierra y en cortocircuito; 5) señalizar y vallar la zona.",
+        "IA 1) NCA = Ru + ER + Ri + Di + Lo: rubro, efluentes y residuos, riesgo (aparatos a presión, inflamables, explosivos), dimensionamiento (personal, potencia, superficie) y localización. Según el puntaje la industria es de primera (bajo), segunda (medio) o tercera categoría (alto); define permisos y el seguro ambiental obligatorio.",
+        "IA 2) Residuos peligrosos (Ley 24.051) o especiales (Ley provincial 11.720): los que pueden dañar a seres vivos o al ambiente (corrientes Y, características H: inflamables, corrosivos, tóxicos, explosivos…). «De la cuna a la tumba»: el generador es responsable desde que lo produce hasta su disposición final, con manifiesto de transporte. Actores: generador, transportista y operador. Tratamientos: incineración, estabilización/solidificación, tratamientos fisicoquímicos (neutralización, oxidación), relleno de seguridad. Se identifican por las listas de la ley (corrientes Y y características H).",
+        "IA 3) DBO → secundario biológico; DQO alta con DBO baja → poco biodegradable: oxidación química o tratamiento fisicoquímico; SSEE → separador de grasas o flotación; sólidos → sedimentación; pH → neutralización."
+      ]
+    },
+    {
+      "h": "Final 9 · 01/12/2014",
+      "p": "SH: 1) Carga térmica: calcular el TGBH y la exigencia, clasificando antes el trabajo en liviano, moderado, pesado o muy pesado. 2) Una ART descubre sordera en operarios de un sector: qué hace la empresa para controlar el ruido. 3) Lista de fluidos: de qué color va cada cañería. 4) Riesgos de la radiación ionizante. IA: 1) NCA. 2) Sistemas de lagunas. 3) Tabla de concentraciones y pH contra los máximos: cómo se trata el efluente. 4) Caracterización de efluentes líquidos.",
+      "easy": "La carga de trabajo se clasifica por el gasto metabólico (posición y tipo de tarea); con eso y el TGBH entrás en la tabla.",
+      "tables": [
+        {
+          "title": "Carga térmica (datos de ejemplo): TBH 27 °C, TG 36 °C, interior, trabajo pesado, aclimatado",
+          "head": [
+            "Paso",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "TGBH",
+              "0,7 × 27 + 0,3 × 36",
+              "29,7 °C"
+            ],
+            [
+              "Límites (pesado, aclimatado)",
+              "26 / 27,5 / 28,5 / 30 °C para 100 / 75 / 50 / 25 %",
+              "25 % trabajo – 75 % descanso"
+            ]
+          ],
+          "strong": []
+        }
+      ],
+      "steps": [
+        "1) Clasificación del trabajo: ligero (sentado, tareas manuales livianas), moderado (de pie, caminar con cargas moderadas), pesado (palear, cargar) y muy pesado (máximo esfuerzo).",
+        "2) Control del ruido: medir y hacer el mapa de ruido; en la fuente (cambiar la máquina o piezas, soportes de goma, encapsular, mantenimiento), en la propagación (barreras, absorbentes, alejar) y en el operario (rotación, cabina, protectores con registro), audiometrías y capacitación.",
+        "3) Colores de seguridad (IRAM 10005): rojo = prohibición, parada y elementos contra incendio; amarillo = precaución; azul = obligación; verde = condición segura. Cañerías (IRAM 2507): agua fría verde, agua caliente verde con franja naranja, vapor naranja, aire comprimido azul, gas amarillo, combustibles líquidos marrón, incendio rojo, electricidad negro; materias primas y productos, gris.",
+        "4) Radiaciones ionizantes: tienen energía suficiente para arrancar electrones (rayos X, gamma, alfa, beta, neutrones). Exposición externa (fuente fuera del cuerpo: se controla con tiempo, distancia y blindaje) o interna (contaminación por inhalación, ingestión o heridas). Efectos: deterministas (con umbral: quemaduras, cataratas, esterilidad, daño en médula, piel, corazón, riñones) y estocásticos (sin umbral: cáncer, leucemia, efectos genéticos).",
+        "IA 1) NCA = Ru + ER + Ri + Di + Lo: rubro, efluentes y residuos, riesgo (aparatos a presión, inflamables, explosivos), dimensionamiento (personal, potencia, superficie) y localización. Según el puntaje la industria es de primera (bajo), segunda (medio) o tercera categoría (alto); define permisos y el seguro ambiental obligatorio.",
+        "IA 2) Sistemas de lagunas: anaerobias (profundas, carga orgánica alta, sin oxígeno), facultativas (zona aerobia arriba y anaerobia abajo; algas que aportan oxígeno), aerobias o de maduración (poco profundas, desinfección por sol) y aireadas (con aireadores mecánicos). Requieren mucha superficie y poco costo operativo.",
+        "IA 3) Se compara cada parámetro con el límite y se arma la secuencia: rejas → separador de grasas o flotación (SSEE) → ecualización → neutralización (pH) → sedimentador primario (sólidos) → barros activados (DBO) → sedimentador secundario.",
+        "IA 4) Caracterización de efluentes: físicos (sólidos totales, suspendidos, sedimentables, turbiedad, color, temperatura), químicos (pH, DBO, DQO, SSEE, metales, nitrógeno y fósforo) y biológicos (coliformes). Se muestrea (simple, compuesta o compensada) y se analiza en laboratorio contra los límites del permiso de vuelco."
+      ]
+    },
+    {
+      "h": "Final 10 · Ventilación, radiaciones y carga de fuego",
+      "p": "SH: 1) Ventilación: definición, tipos, objetivos y medios de control. 2) Radiaciones ionizantes: externas, internas y efectos biológicos. 3) Carga de fuego: definición, parámetros y objetivo; protecciones contra incendio y su clasificación. IA: 1) Contaminación atmosférica: definición, fuentes y todos los tratamientos para particulado y para gases. 2) RSU: transformación química. 3) Efluente con DBO y SSEE: qué tratamientos aplicar y explicarlos.",
+      "easy": "La carga de fuego pasa todo lo que puede arder a «kilos de madera» por m². Con eso la tabla te dice qué matafuegos poner.",
+      "tables": [
+        {
+          "title": "Carga de fuego (datos de ejemplo): depósito de 300 m²",
+          "head": [
+            "Material",
+            "Peso (kg)",
+            "Poder calorífico (kcal/kg)",
+            "Calor (kcal)"
+          ],
+          "rows": [
+            [
+              "Madera",
+              "6.000",
+              "4.400",
+              "26.400.000"
+            ],
+            [
+              "Cartón",
+              "3.000",
+              "4.000",
+              "12.000.000"
+            ],
+            [
+              "Polietileno",
+              "1.500",
+              "10.400",
+              "15.600.000"
+            ],
+            [
+              "Total",
+              "",
+              "",
+              "54.000.000"
+            ]
+          ],
+          "strong": [
+            3
+          ],
+          "note": "Qf = 54.000.000 / (4.400 × 300) = 40,91 kg de madera/m². Matafuegos: al menos 1 cada 200 m² → 2, sin superar 20 m de recorrido (clase A); el potencial sale de la tabla."
+        }
+      ],
+      "steps": [
+        "1) Ventilación: renueva el aire para mantener los contaminantes muy por debajo de la CMP y el oxígeno entre 19 y 22 %, y saca calor. Tipos: general o por dilución (todo el local), localizada (capta en el foco: menos caudal y no esparce el contaminante), natural (aberturas, diferencias de temperatura) y forzada (ventiladores).",
+        "2) Radiaciones ionizantes: tienen energía suficiente para arrancar electrones (rayos X, gamma, alfa, beta, neutrones). Exposición externa (fuente fuera del cuerpo: se controla con tiempo, distancia y blindaje) o interna (contaminación por inhalación, ingestión o heridas). Efectos: deterministas (con umbral: quemaduras, cataratas, esterilidad, daño en médula, piel, corazón, riñones) y estocásticos (sin umbral: cáncer, leucemia, efectos genéticos).",
+        "3) Carga de fuego: peso en madera equivalente por m² del sector: Qf = Σ (Pi · Hi) / (4.400 · A). Sirve para elegir el potencial extintor y la resistencia al fuego. Protección: pasiva (compartimentación, resistencia de estructuras, medios de escape) y activa (detección, alarma, matafuegos, hidrantes, rociadores).",
+        "IA 1) Contaminación atmosférica: presencia en el aire de sustancias en concentraciones que dañan la salud o el ambiente. Fuentes: naturales (volcanes, incendios) y antrópicas fijas (industrias) o móviles (vehículos). Tratamientos de partículas: cámara de sedimentación, ciclón, filtro de mangas, precipitador electrostático, lavador húmedo; de gases y vapores: absorción (lavadores), adsorción (carbón activado), combustión o incineración y condensación.",
+        "IA 2) Transformaciones químicas: combustión o incineración (con recuperación de energía), pirólisis (calor sin oxígeno: gases, aceites y carbón) y gasificación (oxidación parcial: gas combustible).",
+        "IA 3) SSEE → separador de grasas o flotación con aire disuelto; DBO → tratamiento biológico (barros activados: tanque aireado donde las bacterias consumen la materia orgánica, sedimentador secundario y recirculación de barros)."
+      ]
+    },
+    {
+      "h": "Final 11 · Enfermedad ocupacional, ventilación y matafuegos",
+      "p": "SH: 1) Qué tiene que cumplirse para que una enfermedad sea ocupacional. 2) Tipos de ventilación para contaminantes químicos; cómo tomar una muestra de sólidos en suspensión en el puesto. 3) Fuego: cómo está compuesto; clasificación de matafuegos. IA: 1) Efluente con sólidos en suspensión, pH elevado sobre el reglamento y DBO alta: tratamiento. 2) Dos transformaciones físicas de RSU y explicar una. 3) Multiple choice sobre tratamiento de gases y contaminación (por ejemplo, si el CO₂ genera smog).",
+      "easy": "Mesa sin cuentas: todo teoría. En el multiple choice, el CO₂ es de efecto invernadero, no de smog.",
+      "steps": [
+        "1) Para que una enfermedad sea profesional tienen que estar los 4 elementos: agente de riesgo en el trabajo, exposición (tiempo y concentración suficientes), enfermedad y relación de causalidad; además tiene que figurar en el listado de enfermedades profesionales.",
+        "2) Ventilación: renueva el aire para mantener los contaminantes muy por debajo de la CMP y el oxígeno entre 19 y 22 %, y saca calor. Tipos: general o por dilución (todo el local), localizada (capta en el foco: menos caudal y no esparce el contaminante), natural (aberturas, diferencias de temperatura) y forzada (ventiladores). Muestra de sólidos en suspensión en el puesto: bomba de muestreo personal con filtro (y ciclón si es fracción respirable) colocada en la zona respiratoria del operario, a caudal conocido durante la jornada; se pesa el filtro y se calcula mg/m³ para comparar con la CMP.",
+        "3) Fuego: tetraedro (combustible, comburente, calor y reacción en cadena). Clases: A sólidos (agua, polvo ABC), B líquidos y gases (espuma, CO₂, polvo), C equipos con tensión (CO₂, polvo, halogenados; nunca agua ni espuma), D metales (polvos especiales), K aceites de cocina (agente acetato de potasio). Matafuegos por agente: agua (A), espuma (A y B), polvo químico ABC, CO₂ (B y C), halogenados o reemplazos limpios (B y C, salas de equipos), especiales para D y acetato de potasio para K.",
+        "IA 1) Ecualización → neutralización con ácido o CO₂ (pH alto) → sedimentador primario con coagulación-floculación (sólidos) → secundario biológico (DBO) → sedimentador secundario.",
+        "IA 2) Físicas: separación de componentes (manual, magnética, por aire), compactación (reduce volumen para transporte y relleno) y trituración (reduce tamaño y homogeneiza).",
+        "IA 3) CO₂ → efecto invernadero (global), no smog; el smog fotoquímico viene de NOx + hidrocarburos + sol."
+      ]
+    },
+    {
+      "h": "Final 12 · «Cambiaron un poco los temas»",
+      "p": "SH: 1) Electricidad: las 5 reglas de oro. 2) Sistemas de ventilación para procesos con contaminantes químicos. 3) Qué es un IRC y cómo se fijan las prioridades de un plan de acción. IA: 1) Los 5 principios de la ISO 14001. 2) Qué factores determinan la capacidad de biodegradación de un suelo. 3) Panificadora que trabaja por batch con SSEE y DBO sobre el límite y DBO muy cercana a la DQO: sistema de tratamiento, opciones y explicar una.",
+      "easy": "DBO casi igual a DQO quiere decir que casi toda la materia orgánica es biodegradable: el tratamiento biológico funciona bien. Por batch: hay que ecualizar.",
+      "steps": [
+        "1) 5 reglas de oro para trabajar sin tensión: 1) corte efectivo y visible de todas las fuentes; 2) bloqueo de los aparatos de corte (candado y tarjeta); 3) verificar ausencia de tensión y descargar estáticas; 4) puesta a tierra y en cortocircuito; 5) señalizar y vallar la zona.",
+        "2) Ventilación: renueva el aire para mantener los contaminantes muy por debajo de la CMP y el oxígeno entre 19 y 22 %, y saca calor. Tipos: general o por dilución (todo el local), localizada (capta en el foco: menos caudal y no esparce el contaminante), natural (aberturas, diferencias de temperatura) y forzada (ventiladores).",
+        "3) IRC (índice de riesgo): se estima con probabilidad × consecuencia (o probabilidad × exposición × consecuencia). Las prioridades del plan de acción se fijan por el valor: primero los riesgos intolerables o altos (acción inmediata), después los moderados con plazos, y los bajos se controlan. Jerarquía de controles: eliminar, sustituir, ingeniería, administrativos y EPP.",
+        "IA 1) ISO 14001, 5 principios: 1) compromiso y política ambiental; 2) planificación (aspectos, requisitos legales, objetivos); 3) implementación y operación; 4) medición y evaluación (seguimiento, auditorías); 5) revisión por la dirección y mejora continua.",
+        "IA 2) Capacidad de biodegradación de un suelo: depende de la textura y porosidad (aireación), humedad, temperatura, pH, materia orgánica y nutrientes, oxígeno disponible y la población microbiana; también de la naturaleza del contaminante (biodegradable o recalcitrante).",
+        "IA 3) a) Rejas → separador de grasas o flotación (SSEE) → ecualización (por la producción por tandas) → tratamiento biológico (DBO/DQO cerca de 1: muy biodegradable). b) Opciones biológicas: barros activados, lechos percoladores, lagunas, reactor anaerobio (si la carga es muy alta). c) Barros activados: tanque aireado donde los microorganismos consumen la materia orgánica formando flóculos; sedimentador secundario que separa el barro, parte se recircula y el exceso se trata y dispone."
+      ]
+    }
+  ]
+}

@@ -40,5 +40,11 @@
     "title": "Finales tomados · Respondidos",
     "unidad": "Final · Repaso",
     "description": "Las preguntas reales de los finales de SHIA (parte Higiene y Seguridad y parte Ingeniería Ambiental), respondidas y explicadas en criollo."
+  },
+  {
+    "id": "finales-por-fecha",
+    "title": "Finales por fecha · resueltos",
+    "unidad": "Final · Por mesa",
+    "description": "Doce mesas de final contadas por alumnos, resueltas pregunta por pregunta, con los ejercicios de siniestralidad, ruido, iluminación, carga térmica y carga de fuego resueltos con datos de ejemplo."
   }
 ]
