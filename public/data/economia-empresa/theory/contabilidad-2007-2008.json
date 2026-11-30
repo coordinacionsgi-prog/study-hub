@@ -1,5 +1,5 @@
 {
-  "thesis": "Seis exámenes de Contabilidad de 2007–2008 (19/02/07, 16/07/07, 30/07/07, 18/02/08, 25/02/08 y 03/03/08) con todos los asientos rehechos y verificados (Debe = Haber), balances iniciales a completar, cuentas de producción y cierre. Cuatro correcciones oficiales tienen errores y están marcados.",
+  "thesis": "Los exámenes de Contabilidad de 2007–2009 con corrección oficial (19/02/07, 16/07/07, 30/07/07, 18/02/08 —repetido el 03/03/09—, 25/02/08, 03/03/08 y 17/02/09) con todos los asientos rehechos y verificados (Debe = Haber), balances iniciales a completar, cuentas de producción y cierre. Cuatro correcciones oficiales tienen errores y están marcados.",
   "examTip": "Antes de pasar al siguiente asiento sumá Debe y Haber. En los balances incompletos, el dato que falta casi siempre son intereses: cuántos meses pasaron y cuánto queda por devengar.",
   "concepts": [
     "Libro diario",
@@ -17,7 +17,7 @@
   "sections": [
     {
       "h": "Cómo usar este módulo",
-      "p": "Seis exámenes de Contabilidad de 2007–2008 con corrección oficial (Excel de la cátedra en la carpeta compartida). Cada asiento se rehízo y se verificó en código que Debe = Haber; los resultados se compararon con la corrección. Varias correcciones oficiales tienen errores, y se marcan con lo correcto.",
+      "p": "Siete exámenes de Contabilidad de 2007–2009 con corrección oficial (el del 03/03/2009 es el mismo enunciado que el del 18/02/2008) (Excel de la cátedra en la carpeta compartida). Cada asiento se rehízo y se verificó en código que Debe = Haber; los resultados se compararon con la corrección. Varias correcciones oficiales tienen errores, y se marcan con lo correcto.",
       "easy": "Cada operación es un asiento: lo que entra al Debe, lo que sale al Haber, y siempre tienen que sumar lo mismo. En industriales lo de fábrica va a cuentas «en proceso» y el costo de ventas sale al cierre con los inventarios.",
       "steps": [
         "Tipos de cuenta: (A) activo, (P) pasivo, (PN) patrimonio neto, (R+) resultado positivo, (R−) resultado negativo, (Pr) producción.",
@@ -98,7 +98,7 @@
       ]
     },
     {
-      "h": "18/02/2008 · Agosto 2007, empresa exenta de Ganancias",
+      "h": "18/02/2008 (repetido el 03/03/2009) · Agosto, empresa exenta de Ganancias",
       "p": "Compra de 40 t a 80 $/t + IVA (mitad contado, mitad pagaré a 120 días con 4 % mensual documentado); pago de sueldos de julio (15.000, retenciones 15 %, adelanto previo 1.000); factura de alquiler julio–agosto 3.000 + IVA con provisión de 1.300 hecha en julio; pago de cargas sociales (6.000 + retenciones); venta de una fresadora de 2 años (24.000, 6 años, VR 0) en 15.000 + IVA (40 % contado, resto pagaré a 2 meses con 2 % mensual); ventas 60.000 + IVA (30 % contado con 8 % de descuento), costo 30.000; sueldos 23.000 (retenciones 15 %, cargas 50 %); amortizaciones 2.500. Exenta de Ganancias.",
       "easy": "La fresadora vale en libros 16.000 y la vendés a 15.000: perdés 1.000. Y el pagaré del proveedor es a 4 meses, así que el interés documentado son 4 meses, no uno.",
       "steps": [
@@ -162,6 +162,27 @@
         "Compra: financia 88.862,40 (con IVA, neto del descuento); interés 4 % · 2 = 7.108,99 = 5.875,20 + IVA 1.233,79.",
         "Cierre: ganancias 93.175,00; pérdidas 69.676,32; antes de impuesto 23.498,68; Ganancias 30 % 7.049,60; utilidad del mes 16.449,08 $.",
         "Coincide con la corrección oficial (utilidad 16.449,08)."
+      ]
+    },
+    {
+      "h": "17/02/2009 · Enero 2008 (panificadora): descuentos, devolución e impuesto",
+      "p": "Cargas sociales 40 %, retenciones 10 %, Ganancias 35 % provisionado mes a mes. En enero: paga 40.000 a un proveedor con descuento de 2.000 + IVA; compra 5 equipos de aire a 1.500 + IVA c/u a crédito; recibe materiales de empaque pagados en diciembre (6.500 + IVA); vende 39.000 + IVA con 10 % de descuento (costo 22.000); un cliente devuelve productos de diciembre no pagados: nota de crédito 10.000 + IVA (costo 6.000); paga sueldos 18.000 y devenga las cargas; paga 18.000 de Ganancias 2007 y provisiona 1.200 de enero; amortizaciones 2.700. ¿Resultado de enero?",
+      "easy": "La devolución tiene dos caras: anulás la venta (con su IVA) y la mercadería vuelve al stock, así que el costo baja. Lo que pagaste en diciembre por adelantado ya no es plata que sale: solo cambia de anticipo a stock.",
+      "steps": [
+        "1) Pago a proveedor con descuento de 2.000 + IVA · Debe: Proveedores (P) 40.000,00 · Haber: Banco (A) 37.580,00; Descuentos Obtenidos (R+) 2.000,00; IVA Débito Fiscal (P) 420,00 (total 40.000,00).",
+        "2) Compra de 5 equipos de aire acondicionado a crédito · Debe: Bienes de Uso (A) 7.500,00; IVA Crédito Fiscal (A) 1.575,00 · Haber: Proveedores (P) 9.075,00 (total 9.075,00).",
+        "3) Llegan los materiales de empaque pagados en diciembre · Debe: Materiales de Empaque (A) 6.500,00 · Haber: Anticipo a Proveedores (A) 6.500,00 (total 6.500,00).",
+        "4) Venta con cheque al día y 10 % de descuento · Debe: Banco (A) 42.471,00; Descuentos Otorgados (R−) 3.900,00; IVA Crédito Fiscal (A) 819,00 · Haber: Ventas (R+) 39.000,00; IVA Débito Fiscal (P) 8.190,00 (total 47.190,00).",
+        "4) Costo de lo vendido · Debe: Costo de Ventas (R−) 22.000,00 · Haber: Productos Terminados (A) 22.000,00 (total 22.000,00).",
+        "5) Nota de crédito por devolución de diciembre (no cobrada) · Debe: Devoluciones sobre Ventas (R−) 10.000,00; IVA Débito Fiscal (P) 2.100,00 · Haber: Deudores por Ventas (A) 12.100,00 (total 12.100,00).",
+        "5) Reingreso de la mercadería devuelta · Debe: Productos Terminados (A) 6.000,00 · Haber: Costo de Ventas (R−) 6.000,00 (total 6.000,00).",
+        "6) Sueldos pagados y cargas sociales devengadas · Debe: Sueldos (R−) 18.000,00; Cargas Sociales (R−) 7.200,00 · Haber: Banco (A) 16.200,00; Cargas Sociales a Pagar (P) 9.000,00 (total 25.200,00).",
+        "7) Pago de Ganancias 2007 · Debe: Provisión Impuesto a las Ganancias (P) 18.000,00 · Haber: Banco (A) 18.000,00 (total 18.000,00).",
+        "7) Provisión de Ganancias de enero · Debe: Impuesto a las Ganancias (R−) 1.200,00 · Haber: Provisión Impuesto a las Ganancias (P) 1.200,00 (total 1.200,00).",
+        "8) Amortizaciones · Debe: Amortizaciones (R−) 2.700,00 · Haber: Amortizaciones Acumuladas (A−) 2.700,00 (total 2.700,00).",
+        "Sueldos: 18.000 brutos − 10 % de retenciones = 16.200 pagados; cargas 40 % = 7.200 + retenciones 1.800 = 9.000 a pagar.",
+        "Resultado: ganancias 41.000,00; pérdidas 59.000,00 → -18.000,00 $ (pérdida).",
+        "Coincide con la corrección oficial (pérdida de 18.000). La oficial resta el IVA del descuento directamente del débito fiscal (7.371) y anula el IVA de la nota de crédito como crédito fiscal: el efecto es el mismo."
       ]
     }
   ]
