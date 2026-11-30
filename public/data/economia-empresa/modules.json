@@ -34,5 +34,11 @@
     "title": "Finales resueltos · Cómo es el examen",
     "unidad": "Final · Repaso",
     "description": "Estructura del final y los dos finales de 2007 completos, con el paso a paso y las fórmulas para llevar."
+  },
+  {
+    "id": "finales-2011",
+    "title": "Finales diciembre 2011 resueltos",
+    "unidad": "Final · Finanzas y Contabilidad",
+    "description": "Los finales del 06/12 y 13/12/2011 completos: caja de ahorro y spread, refinanciación de pagarés, VAN de una importación y SUMMUN vs CAPUS, y los libros diarios con cierre (industrial con LIFO y comercial)."
   }
 ]

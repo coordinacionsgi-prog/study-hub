@@ -1,0 +1,341 @@
+{
+  "thesis": "Los cuatro exámenes de diciembre de 2011 (el 06/12 y el 13/12, parte Finanzas y parte Contabilidad), resueltos paso a paso con el criterio de las correcciones oficiales de la cátedra: año comercial, valor de libros como recupero del activo fijo, activo de trabajo invertido un año antes, IVA sobre descuentos e intereses documentados. Todos los números están verificados.",
+  "examTip": "En Finanzas dibujá siempre la recta de tiempo con cada depósito, retiro y cambio de tasa: la mitad de los errores son meses mal contados. En Contabilidad, chequeá Debe = Haber en cada asiento antes de seguir.",
+  "concepts": [
+    "Año comercial",
+    "TEM equivalente",
+    "Descuento racional simple",
+    "Spread bancario",
+    "Tasa real",
+    "Flujo de fondos",
+    "VAN y repago",
+    "Activo de trabajo",
+    "LIFO / UEPS",
+    "Cuentas de producción",
+    "Intereses documentados",
+    "IVA sobre descuentos",
+    "Distribución de utilidades"
+  ],
+  "sections": [
+    {
+      "h": "Cómo leer estos finales",
+      "p": "Cada fecha tiene dos hojas: Contabilidad (libro diario y cierre) y Finanzas (un problema de matemática financiera y uno de evaluación de proyectos). Se aprueban por separado y la nota final es el promedio. El criterio usado acá es el de las correcciones oficiales de 2007–2010 de la misma carpeta: el activo fijo se recupera al valor de libros al final del horizonte (sin impuesto), el activo de trabajo se invierte al inicio de cada año y se recupera al final, el descuento por pronto pago se registra aparte con su IVA, y los intereses documentados incluyen IVA.",
+      "easy": "Dos exámenes en uno: asientos por un lado, plata en el tiempo y proyectos por el otro. Se resuelven igual que siempre, solo hay que copiar el criterio de la cátedra.",
+      "steps": [
+        "Notación de cuentas: (A) activo, (P) pasivo, (PN) patrimonio neto, (R+) resultado positivo, (R−) resultado negativo, (Pr) cuenta de producción.",
+        "Tasas: 4 decimales en porcentaje (0,7444 %), como pide el enunciado.",
+        "Repago: años enteros + (faltante / flujo del año siguiente) × 365 días."
+      ]
+    },
+    {
+      "h": "Finanzas 06/12/2011 · Problema 1: caja de ahorro, descuento y spread",
+      "p": "Depósitos de 2.000 $/mes del 30/05/10 al 30/09/10; retiro de 10.000 $ el 30/11/10; 6 depósitos de 2.500 $ desde el 30/03/11; retiro total el 30/11/11. Tasas: 2010 TEM 0,7 %; 2011 TNA 9 % con capitalización trimestral. Ese día descuenta un documento de 34.500 $ a 45 días (racional simple, TNA 36 %, más 5 % de gastos sobre el nominal). ¿Le alcanza para un auto de 39.000 $ + IVA? ¿Cuál es el spread mensual del banco?",
+      "easy": "Juntás lo que hay en la cuenta, le sumás lo que te da el banco por el pagaré y comparás con el precio del auto con IVA. El spread es lo que el banco te cobra menos lo que te paga, por mes.",
+      "steps": [
+        "2010: 5 depósitos (30/05 a 30/09) → al 30/09/10 = 2.000 · [(1,007⁵ − 1)/0,007] = 10.140,98 $.",
+        "Dos meses más al 0,7 % → al 30/11/10 = 10.283,45 $; retira 10.000 → quedan 283,45 $.",
+        "Un mes más en 2010 → al 30/12/10 = 285,44 $.",
+        "2011: TNA 9 % trimestral → tasa trimestral 2,25 % → TEM = 1,0225^(1/3) − 1 = 0,7444 %.",
+        "Del 30/12/10 al 30/11/11 son 11 meses; los 6 depósitos de 2.500 (30/03 a 30/08/11) se acumulan al 30/08 y capitalizan 3 meses más.",
+        "Saldo al 30/11/11 = 285,44 · (1+j)¹¹ + 2.500 · s(6; j) · (1+j)³ = 15.935,46 $.",
+        "Documento: VA = 34.500 / (1 + 0,36 · 45/360) = 34.500 / 1,045 = 33.014,35 $; gastos 5 % de 34.500 = 1.725,00 $ → cobra 31.289,35 $.",
+        "Total disponible: 15.935,46 + 31.289,35 = 47.224,81 $. Auto: 39.000 · 1,21 = 47.190,00 $.",
+        "a) Sí, lo compra al contado (le sobran 34,81 $).",
+        "b) Tasa activa: TNA 36 % mensual → 3 % por mes. Tasa pasiva de noviembre 2011: 0,7444 %. Spread = 3 % − 0,7444 % = 2,2556 % mensual."
+      ]
+    },
+    {
+      "h": "Finanzas 06/12/2011 · Problema 2: máquina importada, 3 años",
+      "p": "Máquina 100.000 u$s FOB (1 u$s = 4,50 $), flete y nacionalización 20 % del FOB, puesta en marcha 10 % del equipo nacionalizado. Se amortiza en 10 años con valor residual del 25 % del valor de origen. Ventas 45.000, 60.000 y 45.000 u a 81 $/u; costo de ventas 70 $/u; activo de trabajo 15 % del costo de ventas; Ganancias 30 %; tasa de corte 35 %.",
+      "easy": "Armás la tabla de cada año: lo que entra (utilidad después de impuestos + amortización) menos lo que tenés que poner (máquina y capital de trabajo). Al final recuperás la máquina a valor de libros y el capital de trabajo. Si el VAN da negativo, no se invierte.",
+      "tables": [
+        {
+          "title": "Flujo de fondos ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3"
+          ],
+          "rows": [
+            [
+              "Ventas",
+              "",
+              "3.645.000",
+              "4.860.000",
+              "3.645.000"
+            ],
+            [
+              "Costo de ventas",
+              "",
+              "3.150.000",
+              "4.200.000",
+              "3.150.000"
+            ],
+            [
+              "Amortización",
+              "",
+              "44.550",
+              "44.550",
+              "44.550"
+            ],
+            [
+              "Utilidad antes de IG",
+              "",
+              "450.450",
+              "615.450",
+              "450.450"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "135.135",
+              "184.635",
+              "135.135"
+            ],
+            [
+              "+ Amortización",
+              "",
+              "44.550",
+              "44.550",
+              "44.550"
+            ],
+            [
+              "Inversión equipo",
+              "-594.000",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Activo de trabajo",
+              "-472.500",
+              "-157.500",
+              "157.500",
+              "472.500"
+            ],
+            [
+              "Valor de libros recuperado",
+              "",
+              "",
+              "",
+              "460.350"
+            ],
+            [
+              "Flujo neto",
+              "-1.066.500",
+              "202.365",
+              "632.865",
+              "1.292.715"
+            ]
+          ],
+          "strong": [
+            9
+          ],
+          "note": "El activo de trabajo de cada año se pone al principio de ese año (fin del anterior)."
+        }
+      ],
+      "steps": [
+        "Valor de origen: FOB 450.000 + flete y nac. 90.000 + PM 54.000 = 594.000 $.",
+        "Amortización: (594.000 − 148.500) / 10 = 44.550 $/año. Valor de libros al año 3: 594.000 − 3 · 44.550 = 460.350 $.",
+        "Activo de trabajo: 472.500 / 630.000 / 472.500 $ (15 % del costo de ventas de cada año).",
+        "Se tomó el costo de 70 $/u como costo erogable, sin la amortización (como en las correcciones oficiales).",
+        "VAN (35 %) = -1.066.500 + 202.365/1,35 + 632.865/1,35² + 1.292.715/1,35³ = -43.935,16 $.",
+        "El VAN es negativo: la empresa no hace la inversión, porque no la recupera dentro de los 3 años al 35 %."
+      ]
+    },
+    {
+      "h": "Finanzas 13/12/2011 · Problema 1: refinanciación de pagarés",
+      "p": "SOL debe 4 pagarés: 6.000 (30/03/11), 4.000 (30/05/11), 7.500 (30/07/11) y 11.000 (30/10/11). Se recalcula la deuda al 30/01/11 con TNA 15 % capitalización trimestral, se hace una quita del 18 % y se firma un único documento al 30/06/11 con TEA 24 %. SOL junta plata con 6 depósitos de 1.500 $ (TEM 0,9 %) desde el 30/12/10. Inflación del período: 12,5 %.",
+      "easy": "Traés todos los pagarés a una misma fecha (descontándolos), le sacás el 18 %, y lo llevás hacia adelante hasta junio con la nueva tasa. Después ves cuánto juntó SOL y cuánto le falta. Para la tasa real, a la tasa que ganó LUNA le sacás la inflación.",
+      "steps": [
+        "Tasa trimestral = 15 %/4 = 3,75 % → TEM = 1,0375^(1/3) − 1 = 1,2347 %.",
+        "Meses desde el 30/01/11: 2, 4, 6 y 9. Valor al 30/01/11 = 6.000/1,0375^(2/3) + 4.000/1,0375^(4/3) + 7.500/1,0375^(6/3) + 11.000/1,0375^(9/3) = 26.480,39 $.",
+        "Quita del 18 %: 26.480,39 · 0,82 = 21.713,92 $.",
+        "TEA 24 % → TEM = 1,24^(1/12) − 1 = 1,8088 %. Del 30/01 al 30/06/11 son 5 meses.",
+        "a) Documento = 21.713,92 · (1 + 1,8088 %)⁵ = 23.750,01 ≈ 23.750 $.",
+        "b) Depósitos (30/12/10 a 30/05/11, valor al 30/06/11): 1.500 · s(6; 0,9 %) · 1,009 = 9.287,79 $. Debe agregar 23.750,01 − 9.287,79 = 14.462,22 $.",
+        "c) LUNA prestó 21.000 el 30/07/10 y cobró 23.750,01 el 30/06/11 (11 meses). TEA nominal = (23.750,01/21.000)^(12/11) − 1 = 14,3676 %.",
+        "Inflación anualizada = 1,125^(12/11) − 1 = 13,7111 %. TEA real = (1 + 14,3676 %) / (1 + 13,7111 %) − 1 = 0,5774 %: LUNA apenas le ganó a la inflación."
+      ]
+    },
+    {
+      "h": "Finanzas 13/12/2011 · Problema 2: SUMMUN vs CAPUS",
+      "p": "Tres fresadoras. SUMMUN: 250.000 $ c/u (VR 33.333,33 c/u a 10 años), costos operativos 250.000 $/año en los años 1 y 2 y 255.000 después, ingresos 675.000 $/año. CAPUS: 840.000 $ las tres (VR 140.000), costos 305.000, 320.000 y 340.000 $, ingresos 785.000 los dos primeros años y 820.000 después. Gastos fijos 50.000 $/año; activo de trabajo 25 % de los costos operativos; horizonte 3 años; Ganancias 35 %; tasa 25 %.",
+      "easy": "Hacés el mismo flujo de fondos para las dos y elegís la de VAN más alto. El repago es cuándo se recupera lo invertido.",
+      "tables": [
+        {
+          "title": "SUMMUN ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "310.000",
+              "310.000",
+              "305.000"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "108.500",
+              "108.500",
+              "106.750"
+            ],
+            [
+              "Activo de trabajo",
+              "-62.500",
+              "0",
+              "-1.250",
+              "63.750"
+            ],
+            [
+              "Flujo neto",
+              "-812.500",
+              "266.500",
+              "265.250",
+              "882.000"
+            ]
+          ],
+          "strong": [
+            3
+          ],
+          "note": "Amortización 65.000 $/año; valor de libros al año 3: 555.000 $."
+        },
+        {
+          "title": "CAPUS ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "360.000",
+              "345.000",
+              "360.000"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "126.000",
+              "120.750",
+              "126.000"
+            ],
+            [
+              "Activo de trabajo",
+              "-76.250",
+              "-3.750",
+              "-5.000",
+              "85.000"
+            ],
+            [
+              "Flujo neto",
+              "-916.250",
+              "300.250",
+              "289.250",
+              "1.019.000"
+            ]
+          ],
+          "strong": [
+            3
+          ],
+          "note": "Amortización 70.000 $/año; valor de libros al año 3: 630.000 $."
+        }
+      ],
+      "steps": [
+        "Los costos operativos de SUMMUN se tomaron como totales de las tres máquinas (igual que sus ingresos).",
+        "Amortización: SUMMUN (750.000 − 100.000)/10 = 65.000; CAPUS (840.000 − 140.000)/10 = 70.000 $/año.",
+        "Utilidad = ingresos − costos operativos − 50.000 − amortización; flujo = utilidad − 35 % + amortización − variación de activo de trabajo; el año 3 suma el activo de trabajo y el valor de libros.",
+        "a) VAN (25 %): SUMMUN 22.044,00 $; CAPUS 30.798,00 $ → conviene CAPUS.",
+        "b) Repago SUMMUN: a fin del año 2 faltan 280.750 $ → 2 + 280.750/882.000 = 2,3183 años ≈ 2 años y 116 días.",
+        "Repago CAPUS: faltan 326.750 $ → 2 + 326.750/1.019.000 = 2,3207 años ≈ 2 años y 117 días.",
+        "Las dos se repagan recién en el año 3 porque ahí entra el recupero de las máquinas y del activo de trabajo."
+      ]
+    },
+    {
+      "h": "Contabilidad 06/12/2011 · Asientos de agosto (empresa industrial)",
+      "p": "Empresa que produce y vende un producto, cierre mensual, IVA 21 %, Ganancias 30 %, sin inventario permanente, MP valuada por LIFO (saldo inicial 1.200 u a 4 $/u). Compras de MP con descuento, consumo de 600 u, cobro con punitorio, plazo fijo, compra de una PC con pagaré, ventas con descuento, amortizaciones y sueldos.",
+      "easy": "Sin inventario permanente no registrás el costo en cada venta: lo calculás al cierre con los inventarios. Lo de fábrica va a cuentas «en proceso»; lo de administración va directo a resultados.",
+      "steps": [
+        "04/08 compra de MP al contado · Debe: Materias Primas (A) 540,00; IVA Crédito Fiscal (A) 113,40 · Haber: Caja (A) 588,06; Descuentos Obtenidos (R+) 54,00; IVA Débito Fiscal (P) 11,34 (total 653,40).",
+        "10/08 consumo de MP (LIFO: 120 u a 4,50 + 480 u a 4,00) · Debe: MP en Proceso (Pr) 2.460,00 · Haber: Materias Primas (A) 2.460,00 (total 2.460,00).",
+        "12/08 cobro de cuenta vencida con punitorio · Debe: Caja (A) 21.562,20 · Haber: Deudores por Ventas (A) 19.965,00; Intereses Ganados (R+) 1.320,00; IVA Débito Fiscal (P) 277,20 (total 21.562,20).",
+        "15/08 cobro del plazo fijo · Debe: Caja (A) 7.140,00 · Haber: Plazo Fijo (A) 7.000,00; Intereses a Cobrar (A) 140,00 (total 7.140,00).",
+        "15/08 devengamiento de agosto del plazo fijo · Debe: Intereses a Devengar (regularizadora) 70,00 · Haber: Intereses Ganados (R+) 70,00 (total 70,00).",
+        "25/08 compra de la PC · Debe: Equipos de Computación (A) 7.800,00; IVA Crédito Fiscal (A) 1.703,52; Intereses Diferidos (A) 312,00 · Haber: Caja (A) 1.887,60; Documentos a Pagar (P) 7.550,40; Intereses Documentados (P) 377,52 (total 9.815,52).",
+        "28/08 ventas · Debe: Caja (A) 57.475,00; Deudores por Ventas (A) 24.200,00; Descuentos Otorgados (R−) 2.500,00; IVA Crédito Fiscal (A) 525,00 · Haber: Ventas (R+) 70.000,00; IVA Débito Fiscal (P) 14.700,00 (total 84.700,00).",
+        "31/08 intereses de la PC (6 de 90 días) · Debe: Intereses Pagados (R−) 20,80 · Haber: Intereses Diferidos (A) 20,80 (total 20,80).",
+        "31/08 amortizaciones · Debe: Amortizaciones (R−) 2.000,00; Amortizaciones en Proceso (Pr) 5.000,00 · Haber: Amortizaciones Acumuladas (A−) 7.000,00 (total 7.000,00).",
+        "31/08 sueldos · Debe: Sueldos (R−) 10.000,00; Cargas Sociales (R−) 4.000,00; Sueldos en Proceso (Pr) 29.000,00; Cargas Sociales en Proceso (Pr) 11.600,00 · Haber: Sueldos a Pagar (P) 35.100,00; Cargas Sociales a Pagar (P) 19.500,00 (total 54.600,00).",
+        "Punitorio: 8 % de 19.965 = 1.597,20 $, que es 1.320 + IVA 21 % (19.965 ya traía IVA: 16.500 · 1,21).",
+        "Plazo fijo: 7.000 · 2 % = 140 $ de interés por 30 días. Con cierre mensual, julio ya devengó 15 días (70,00); en agosto quedan 70,00. Si el profe no pide el detalle de julio, se acepta registrar los 140 juntos.",
+        "PC: pagaré por el 80 % de 9.438 = 7.550,40; interés 5 % = 377,52 documentado, que es 312,00 + IVA 65,52.",
+        "Retenciones: 10 % de los sueldos brutos (3.900) se descuenta del neto y se suma a Cargas Sociales a Pagar."
+      ]
+    },
+    {
+      "h": "Contabilidad 06/12/2011 · Cierre: costo de ventas y utilidad",
+      "p": "b1) Cerrar las cuentas de producción y determinar el costo de ventas. Producción en proceso: inicial 3.800, final 8.000. Productos terminados: inicial 9.900, final 10.000. b2) Cerrar resultados y determinar la utilidad.",
+      "easy": "Juntás todo lo que se gastó en fábrica (costo de producción). Le sumás lo que había empezado y le restás lo que quedó a medias: eso se terminó. Hacés lo mismo con los terminados: eso se vendió.",
+      "steps": [
+        "Cierre de producción · Debe: Producción en Proceso (A) 48.060,00 · Haber: MP en Proceso 2.460,00; Amortizaciones en Proceso 5.000,00; Sueldos en Proceso 29.000,00; Cargas Sociales en Proceso 11.600,00 (total 48.060,00).",
+        "Producción terminada del mes: PPo + CPP − PPf = 3.800 + 48.060 − 8.000 · Debe: Productos Terminados (A) 43.860,00 · Haber: Producción en Proceso (A) 43.860,00 (total 43.860,00).",
+        "Costo de ventas: PTo + PTej − PTf = 9.900 + 43.860 − 10.000 · Debe: Costo de Ventas (R−) 43.760,00 · Haber: Productos Terminados (A) 43.760,00 (total 43.760,00).",
+        "Cierre de ganancias · Debe: Ventas 70.000,00; Descuentos Obtenidos 54,00; Intereses Ganados 1.390,00 · Haber: Ganancias y Pérdidas 71.444,00 (total 71.444,00).",
+        "Cierre de pérdidas · Debe: Ganancias y Pérdidas 62.280,80 · Haber: Costo de Ventas 43.760,00; Descuentos Otorgados 2.500,00; Intereses Pagados 20,80; Amortizaciones 2.000,00; Sueldos 10.000,00; Cargas Sociales 4.000,00 (total 62.280,80).",
+        "Provisión de Ganancias (30 % de 9.163,20) · Debe: Impuesto a las Ganancias (R−) 2.748,96 · Haber: Impuesto a las Ganancias a Pagar (P) 2.748,96 (total 2.748,96).",
+        "Resultado del mes · Debe: Ganancias y Pérdidas 9.163,20 · Haber: Impuesto a las Ganancias 2.748,96; Utilidades del Ejercicio (PN) 6.414,24 (total 9.163,20).",
+        "Costo de producción del período: MP 2.460 + amortización 5.000 + sueldos 29.000 + cargas 11.600 = 48.060 $.",
+        "Ganancias: ventas 70.000 + descuento obtenido 54,00 + intereses 1.390,00 = 71.444,00 $.",
+        "Pérdidas: 62.280,80 $ → utilidad antes de impuesto 9.163,20 $; Ganancias 2.748,96 $; utilidad del mes 6.414,24 $."
+      ]
+    },
+    {
+      "h": "Contabilidad 13/12/2011 · Asientos de marzo (comercializadora)",
+      "p": "Empresa de línea blanca, cierre mensual, IVA 21 %, Ganancias 30 %. Venta con descuento; venta de un rodado de 1 año; préstamo de 550.000 $ en 12 cuotas al 12 % anual simple con intereses documentados e IVA; compra con descuento; pago de sueldos de febrero y préstamo al personal; sueldos de marzo; asamblea que distribuye utilidades; cuota 1 del préstamo; amortizaciones de 15.000 $.",
+      "easy": "Cada operación es un asiento; marcás si cada cuenta es A, P, PN, R+ o R−. Lo que decide la asamblea no es gasto: sale de utilidades acumuladas.",
+      "steps": [
+        "1) venta de mercaderías · Debe: Caja (A) 114.950,00; Deudores por Ventas (A) 121.000,00; Descuentos Otorgados (R−) 5.000,00; IVA Crédito Fiscal (A) 1.050,00 · Haber: Ventas (R+) 200.000,00; IVA Débito Fiscal (P) 42.000,00 (total 242.000,00).",
+        "1) costo de lo vendido (40 %) · Debe: Costo de Mercaderías Vendidas (R−) 80.000,00 · Haber: Mercaderías (A) 80.000,00 (total 80.000,00).",
+        "2) venta del rodado · Debe: Caja (A) 21.175,00; Amortizaciones Acumuladas Rodados (A−) 4.000,00 · Haber: Rodados (A) 20.000,00; IVA Débito Fiscal (P) 3.675,00; Resultado Venta Bienes de Uso (R+) 1.500,00 (total 25.175,00).",
+        "3) préstamo con intereses documentados · Debe: Caja (A) 550.000,00; Intereses Diferidos (A) 35.750,00; IVA Crédito Fiscal (A) 7.507,50 · Haber: Préstamos Bancarios (P) 550.000,00; Intereses Documentados (P) 43.257,50 (total 593.257,50).",
+        "4) compra de mercaderías · Debe: Mercaderías (A) 40.000,00; IVA Crédito Fiscal (A) 8.400,00 · Haber: Caja (A) 21.780,00; Proveedores (P) 24.200,00; Descuentos Obtenidos (R+) 2.000,00; IVA Débito Fiscal (P) 420,00 (total 48.400,00).",
+        "5) pago de sueldos de febrero y préstamo al personal · Debe: Sueldos a Pagar (P) 58.000,00; Préstamos al Personal (A) 6.000,00 · Haber: Caja (A) 64.000,00 (total 64.000,00).",
+        "6) sueldos de marzo · Debe: Sueldos (R−) 77.000,00; Cargas Sociales (R−) 30.800,00 · Haber: Sueldos a Pagar (P) 67.300,00; Cargas Sociales a Pagar (P) 38.500,00; Préstamos al Personal (A) 2.000,00 (total 107.800,00).",
+        "7) distribución de utilidades · Debe: Utilidades Acumuladas (PN) 42.800,00 · Haber: Reserva Legal (PN) 2.800,00; Capital Social (PN) · dividendo en acciones 20.000,00; Honorarios a Pagar (P) 10.000,00; Dividendos a Pagar (P) 10.000,00 (total 42.800,00).",
+        "8) interés de marzo (1 % sobre 550.000) · Debe: Intereses Pagados (R−) 5.500,00 · Haber: Intereses Diferidos (A) 5.500,00 (total 5.500,00).",
+        "8) pago de la cuota 1 · Debe: Préstamos Bancarios (P) 45.833,33; Intereses Documentados (P) 6.655,00 · Haber: Caja (A) 52.488,33 (total 52.488,33).",
+        "9) amortizaciones · Debe: Amortizaciones (R−) 15.000,00 · Haber: Amortizaciones Acumuladas (A−) 15.000,00 (total 15.000,00).",
+        "Rodado: amortización de 1 año = 20.000/5 = 4.000; valor de libros 16.000; vendido en 17.500 → ganancia 1.500 $.",
+        "Préstamo: 12 cuotas de capital de 45.833,33 $; interés 1 % mensual sobre el saldo → total 1 % · 45.833,33 · (12 + 11 + … + 1) = 35.750,00 $ + IVA 7.507,50. Marzo: 1 % de 550.000 = 5.500,00 $.",
+        "Reserva legal: 5 % de las utilidades acumuladas (56.000) = 2.800,00 $, obligatoria por la Ley de Sociedades mientras no llegue al 20 % del capital. El enunciado no la pide; si tu profe no la exige, sacala.",
+        "Préstamo al personal: 6.000 en 3 cuotas → se descuentan 2.000 del sueldo de marzo."
+      ]
+    },
+    {
+      "h": "Contabilidad 13/12/2011 · Cierre del mes",
+      "p": "b) Cerrar el mes determinando las utilidades del ejercicio.",
+      "easy": "Sumás lo que ganaste y lo que perdiste. Este mes dio pérdida, así que no se provisiona impuesto a las ganancias.",
+      "steps": [
+        "Cierre de ganancias · Debe: Ventas 200.000,00; Descuentos Obtenidos 2.000,00; Resultado Venta Bienes de Uso 1.500,00 · Haber: Ganancias y Pérdidas 203.500,00 (total 203.500,00).",
+        "Cierre de pérdidas · Debe: Ganancias y Pérdidas 213.300,00 · Haber: CMV 80.000,00; Descuentos Otorgados 5.000,00; Sueldos 77.000,00; Cargas Sociales 30.800,00; Intereses Pagados 5.500,00; Amortizaciones 15.000,00 (total 213.300,00).",
+        "Resultado del mes (pérdida: no se provisiona Ganancias) · Debe: Resultado del Ejercicio (PN) 9.800,00 · Haber: Ganancias y Pérdidas 9.800,00 (total 9.800,00).",
+        "Ganancias: ventas 200.000 + descuento obtenido 2.000 + venta del rodado 1.500 = 203.500 $.",
+        "Pérdidas: CMV 80.000 + descuento 5.000 + sueldos 77.000 + cargas 30.800 + intereses 5.500 + amortizaciones 15.000 = 213.300 $.",
+        "Resultado de marzo: pérdida de 9.800 $. Los honorarios y dividendos no entran: los decidió la asamblea sobre utilidades de ejercicios anteriores."
+      ]
+    }
+  ]
+}
