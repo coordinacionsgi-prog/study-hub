@@ -1,0 +1,32 @@
+{
+  "thesis": "La resistencia de materiales relaciona los esfuerzos con las tensiones y deformaciones del material. En el rango elástico vale la ley de Hooke: la tensión es proporcional a la deformación. Se verifica que la tensión máxima no supere la admisible y que las deformaciones sean aceptables.",
+  "examTip": "Las fórmulas que más se usan: tracción σ = N/A y Δl = N·l/(E·A); flexión σ = M·y/I = M/W; flexión compuesta σ = N/A ± M·y/I; torsión τ = Mt·r/J y θ = Mt·l/(G·J); corte (Jourawski) τ = Q·S/(I·b).",
+  "concepts": [
+    "Tensión normal y tangencial",
+    "Ley de Hooke σ = E·ε",
+    "Módulo de Poisson",
+    "Tracción y compresión",
+    "Flexión simple y compuesta",
+    "Línea neutra",
+    "Jourawski",
+    "Torsión",
+    "Pandeo (método ω)"
+  ],
+  "sections": [
+    {
+      "h": "Tensiones, Hooke y tracción",
+      "p": "Tensión: fuerza interna por unidad de área (normal σ, tangencial τ). Ley de Hooke: σ = E·ε (E módulo de elasticidad; acero ≈ 21.000 kN/cm²) y τ = G·γ. Poisson: la deformación transversal es −ν veces la longitudinal. Tracción o compresión simple: σ = N/A; alargamiento Δl = N·l/(E·A). Tensión admisible = tensión de fluencia / coeficiente de seguridad.",
+      "easy": "Mientras el material es elástico, el doble de fuerza da el doble de estiramiento."
+    },
+    {
+      "h": "Flexión y línea neutra",
+      "p": "Flexión simple (N = 0): σ = M·y/I, la línea neutra pasa por el baricentro. Flexión compuesta (con N): σ = N/A ± M·y/I y la línea neutra se corre: con una carga excéntrica P a distancia e, queda a y₀ = −i²/e del baricentro (del lado opuesto a la carga). Por eso la línea neutra NO siempre es baricéntrica. Corte en flexión (Jourawski): τ = Q·S/(I·b), donde Q es el corte, S el momento estático de la parte de sección por encima del punto, I la inercia total y b el ancho en ese punto; es máxima en la línea neutra.",
+      "easy": "En flexión pura la línea neutra está en el centro; si además hay carga axial, se corre."
+    },
+    {
+      "h": "Torsión y pandeo",
+      "p": "Torsión en secciones circulares: τ = Mt·r/J, con J = π·D⁴/32 (maciza) o π·(De⁴ − Di⁴)/32 (hueca); giro θ = Mt·l/(G·J). Se verifica tensión y giro admisibles. Pandeo: una barra comprimida esbelta puede flexionarse de costado antes de fallar por compresión; con el método ω se verifica ω·N/A ≤ σadm, con ω tomado de tablas según la esbeltez λ = lp/i (lp depende de los vínculos).",
+      "easy": "Una barra flaca comprimida se dobla de costado: por eso se castiga con el coeficiente ω."
+    }
+  ]
+}

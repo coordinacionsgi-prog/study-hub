@@ -1,0 +1,26 @@
+{
+  "thesis": "La estática estudia cuerpos en equilibrio: la suma de fuerzas y la suma de momentos son nulas. Con los vínculos (apoyos, empotramientos, articulaciones) se calculan las reacciones; si hay tantas incógnitas como ecuaciones, la estructura es isostática.",
+  "examTip": "Antes de calcular, contá vínculos: en el plano hay 3 ecuaciones (más una por cada articulación interna). Si sobran incógnitas es hiperestática; si faltan, es un mecanismo y no se sostiene.",
+  "concepts": [
+    "Fuerza y momento",
+    "Momento respecto de un eje",
+    "Equilibrio ΣF = 0, ΣM = 0",
+    "Vínculos: apoyo móvil, fijo, empotramiento",
+    "Articulación interna",
+    "Isostático e hiperestático",
+    "Reticulados",
+    "Centro de gravedad"
+  ],
+  "sections": [
+    {
+      "h": "Fuerzas, momentos y vínculos",
+      "p": "Momento de una fuerza respecto de un punto: M = r × F. Respecto de un eje es nulo cuando la fuerza es paralela al eje o lo corta (es coplanar con él). Vínculos en el plano: apoyo móvil (1 reacción, normal a la superficie), apoyo fijo o articulación (2) y empotramiento (2 fuerzas + 1 momento). Una articulación interna agrega la condición M = 0 en ese punto. Isostática: incógnitas = ecuaciones y vínculos bien dispuestos (no todos concurrentes ni paralelos). Reticulados: barras articuladas cargadas en los nudos; se resuelven por nudos o por Ritter (cortando y tomando momentos).",
+      "easy": "Un vínculo que se pone «de más» hace la estructura hiperestática; uno mal puesto la vuelve un mecanismo."
+    },
+    {
+      "h": "Centro de gravedad y momentos de inercia",
+      "p": "Momento estático: S = Σ A·d. Respecto de un eje que pasa por el baricentro es siempre nulo. Momento de inercia: I = Σ A·y²; Steiner: I = IG + A·d². Ejes principales de inercia: los que dan el producto de inercia Ixy = 0 y momentos máximo y mínimo; todo eje de simetría es principal. Radio de giro i = √(I/A). Módulo resistente W = I/ymáx.",
+      "easy": "La inercia mide qué tan lejos del eje está el material: lejos, la pieza resiste más la flexión."
+    }
+  ]
+}

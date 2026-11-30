@@ -1,0 +1,71 @@
+{
+  "thesis": "El final tiene dos partes: práctica (diagramas de características de una estructura, verificación o dimensionado de perfiles con planchuelas y tensores, flexión compuesta, torsión) y teoría conceptual (línea neutra, momento estático, diagramas, vinculación, Hooke, Jourawski, ejes principales).",
+  "examTip": "En dimensionado, ubicá en un dibujo cómo va el perfil (eje fuerte en el plano de flexión) y dónde van las planchuelas; lo piden explícitamente.",
+  "concepts": [
+    "Diagramas",
+    "Dimensionado con IPN y planchuelas",
+    "Tensor con tensión y deformación",
+    "Flexión compuesta",
+    "Torsión con dos tramos",
+    "Teoría conceptual"
+  ],
+  "sections": [
+    {
+      "h": "Final dic 2015 (1ª fecha) · compresión excéntrica",
+      "p": "Columna de perfil doble T (alas de 160 × 12 mm, alma de 8 mm, altura 200 mm) con P = 60 kN de compresión aplicada en el borde del ala, sobre el eje de simetría. a) Tensiones máximas y diagramas parciales. b) Eje neutro y diagrama total.",
+      "easy": "La carga corrida hace dos cosas: comprime toda la sección (parte uniforme) y la flexiona (parte lineal). Se suman.",
+      "steps": [
+        "A = 2·160·12 + 176·8 = 5.248 mm²; Iz = (160·200³ − 152·176³)/12 = 37.610.837 mm⁴.",
+        "Parte uniforme: −P/A = -11,43 MPa. Flexión con M = P·e = 60 kN × 100 mm: ±M·100/I = ±15,95 MPa.",
+        "Borde del lado de la carga: -27,39 MPa (compresión máxima); borde opuesto: +4,52 MPa (tracción).",
+        "Eje neutro: y₀ = −i²/e = −(I/A)/e = -71,7 mm, o sea 71,7 mm del baricentro hacia el lado opuesto a la carga."
+      ]
+    },
+    {
+      "h": "Final dic 2015 (1ª fecha) · torsión con dos tramos",
+      "p": "Barra empotrada en A: tramo AB macizo de Ø 5 cm y 100 cm, tramo BC hueco (De 5, Di 3 cm) de 120 cm; G = 8·10³ kN/cm², θadm = 5°, τadm = 8 kN/cm². Máximo momento torsor aplicado en C.",
+      "easy": "El torsor es el mismo en los dos tramos: manda el que primero llega a su límite, por tensión o por giro.",
+      "steps": [
+        "J maciza = π·5⁴/32 = 61,36 cm⁴; J hueca = π·(5⁴ − 3⁴)/32 = 53,41 cm⁴.",
+        "Por tensión: maciza Mt ≤ 8·J/2,5 = 196,3 kN·cm; hueca Mt ≤ 170,9 kN·cm.",
+        "Por giro total: Mt·(100/(G·J₁) + 120/(G·J₂)) ≤ 5° = 0,0873 rad → Mt ≤ 180,1 kN·cm.",
+        "Mt máximo = 170,9 kN·cm (lo limita la tensión en el tramo hueco)."
+      ]
+    },
+    {
+      "h": "Final dic 2015 (2ª fecha) · pórtico con tensor",
+      "p": "Viga A-B-C de 5 m (voladizo AB de 1 m) con 20 kN/m, unida rígidamente en B a la columna BD de 2 m articulada en D; en C cuelga del tensor CE de 2 m y actúa una fuerza horizontal de 15 kN. Diagramas, dimensionado con IPN 200 (y planchuelas de 9 × 1,27 cm si hace falta) con σadm = 16 kN/cm², y tensor circular con σadm = 16 kN/cm² y corrimiento de C ≤ 2 mm (E = 21.000 kN/cm²). IPN 200: A = 33,4 cm², I = 2.140 cm⁴, W = 214 cm³.",
+      "easy": "Tres incógnitas (dos en D y el tensor) y tres ecuaciones: es isostático. Con momentos respecto de D sale el tensor de una.",
+      "steps": [
+        "ΣMD = 0: T·4 − 100·1,5 − 15·2 = 0 → T = 45 kN; Dy = 55 kN; Dx = 15 kN (hacia la izquierda).",
+        "Momentos: voladizo MB = -10 kN·m; tramo BC: M(s) = 45·s − 10·s² desde C → MB = +20 kN·m y máximo 50,63 kN·m a 2,25 m de C; columna: M = 15·h → 30 kN·m arriba (equilibra 10 + 20 en el nudo). Normales: BC tracción 15 kN; columna compresión 55 kN.",
+        "BC con IPN solo: σ = 15/33,4 + 5.062,5/214 = 24,1 kN/cm² > 16 → se agregan planchuelas en las dos alas: I = 4.729 cm⁴, W = 419,6 cm³ → σ = 12,33 kN/cm² ✓.",
+        "AB: σ = 1.000/214 = 4,67 kN/cm² ✓ (IPN solo). Columna: σ = 55/33,4 + 3.000/214 = 15,67 kN/cm² ✓ (IPN solo, eje fuerte en el plano del pórtico).",
+        "Tensor: por tensión A ≥ 45/16 = 2,81 cm²; por corrimiento A ≥ 45·200/(21.000·0,2) = 2,14 cm² → manda la tensión: d ≥ 1,89 cm → se adopta Ø 2 cm (Δl = 1,36 mm ✓)."
+      ]
+    },
+    {
+      "h": "Final dic 2015 (3ª fecha) · preguntas conceptuales",
+      "p": "Se aprobaba con tres respuestas correctas.",
+      "easy": "Pensá siempre qué esfuerzos hay y qué vínculos hay antes de responder.",
+      "steps": [
+        "1) «En flexión la LN siempre es baricéntrica»: falso. Lo es en flexión simple o pura; en flexión compuesta (con esfuerzo normal) se desplaza.",
+        "2) «Para toda línea por el baricentro el momento estático puede ser positivo, negativo o nulo»: falso. Respecto de cualquier eje baricéntrico el momento estático es siempre nulo.",
+        "3) Pórtico con columna articulada en la base, travesaño con carga uniforme y apoyo móvil en el extremo: sin cargas horizontales la reacción horizontal en la base es nula, así que la columna no tiene momento y el travesaño trabaja como viga simplemente apoyada (parábola). Corresponde el diagrama 3.",
+        "4) Columna con carga excéntrica: el diagrama parcial debe ser compresión uniforme (−P/A) más uno lineal por flexión (±M·y/I) con el lado de la carga comprimido.",
+        "5) Vinculación: es correcta la que tiene igual número de incógnitas que de ecuaciones y vínculos no concurrentes ni todos paralelos; con una articulación interna hay que sumar una ecuación."
+      ]
+    },
+    {
+      "h": "Final 02/03/2015 · viga con tensor, articulación y empotramiento (planteo)",
+      "p": "Viga C-B-D-E: en C (extremo libre) P = 80 kN horizontal y M = 40 kN·m; carga de 20 kN/m entre C y D; en B cuelga de la barra AB (Ø 2,5 cm, 2 m); D es una articulación y E un empotramiento. Tramo CD: IPN 200 con dos planchuelas de 9 × 1 cm; tramo DE: IPN 200; σadm = 15 kN/cm². Teoría: ejes principales de inercia, momento nulo respecto de un eje, ley de Hooke, Jourawski.",
+      "easy": "La articulación en D parte el problema en dos: primero el tramo CD con su tensor, después el voladizo DE con lo que le transmite D.",
+      "steps": [
+        "Tramo C-D: con ΣMD = 0 (articulación) sale la fuerza en el tensor AB; con ΣF sale la reacción que D le pasa al tramo DE.",
+        "Tramo D-E: voladizo empotrado en E cargado con la reacción de D; momento máximo en E.",
+        "Verificar: barra AB a tracción (σ = N/A); CD y DE a flexión compuesta (σ = N/A ± M/W) en las secciones de momento máximo; trazar el diagrama de tensiones ubicando línea neutra y de fuerza.",
+        "Teoría: ejes principales → producto de inercia nulo e inercias extremas; momento de una fuerza respecto de un eje nulo → la fuerza es paralela o corta al eje; Hooke σ = E·ε; Jourawski τ = Q·S/(I·b), máxima en la línea neutra."
+      ]
+    }
+  ]
+}

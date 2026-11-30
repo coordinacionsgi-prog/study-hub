@@ -1,0 +1,21 @@
+{
+  "thesis": "En cada sección de una pieza actúan los esfuerzos característicos: normal N, corte Q y momento flector M (y torsor Mt en el espacio). Los diagramas muestran cómo varían a lo largo de la estructura y dónde están las secciones más comprometidas.",
+  "examTip": "Relaciones clave: dQ/dx = −q y dM/dx = Q. Donde el corte es cero, el momento es máximo; con carga uniforme el momento es una parábola y el corte una recta.",
+  "concepts": [
+    "Esfuerzo normal N",
+    "Corte Q",
+    "Momento flector M",
+    "Momento torsor",
+    "Convención de signos",
+    "dM/dx = Q",
+    "Secciones críticas",
+    "Pórticos"
+  ],
+  "sections": [
+    {
+      "h": "Diagramas de características",
+      "p": "Se corta la pieza y se plantea el equilibrio de uno de los lados. En vigas: con carga puntual el corte salta y el momento cambia de pendiente; con carga distribuida uniforme, corte lineal y momento parabólico; un momento aplicado produce un salto en el diagrama de momento. En pórticos, en un nudo rígido los momentos de las barras que llegan se equilibran (la suma de los momentos en el nudo es cero).",
+      "easy": "El diagrama de momento te dice dónde la viga «sufre» más; ahí se dimensiona."
+    }
+  ]
+}

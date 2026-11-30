@@ -1,0 +1,87 @@
+{
+  "intro": "Primero la estática: equilibrio, vínculos y reacciones. Después los esfuerzos internos (N, Q, M) y sus diagramas. Por último la resistencia: con esos esfuerzos se calculan tensiones y deformaciones y se verifica o dimensiona la pieza.",
+  "nodes": [
+    {
+      "id": "n1",
+      "x": 40,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Equilibrio y vínculos",
+      "subtitle": "Reacciones",
+      "color": "#5b8def"
+    },
+    {
+      "id": "n2",
+      "x": 290,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Esfuerzos",
+      "subtitle": "N, Q, M",
+      "color": "#3fbf7f"
+    },
+    {
+      "id": "n3",
+      "x": 540,
+      "y": 40,
+      "w": 200,
+      "h": 90,
+      "title": "Geometría",
+      "subtitle": "I, W, S",
+      "color": "#f0a63a"
+    },
+    {
+      "id": "n4",
+      "x": 290,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Tensiones",
+      "subtitle": "σ, τ",
+      "color": "#e0605e"
+    },
+    {
+      "id": "n5",
+      "x": 540,
+      "y": 220,
+      "w": 200,
+      "h": 90,
+      "title": "Dimensionado",
+      "subtitle": "σ ≤ σadm",
+      "color": "#b06ad9"
+    }
+  ],
+  "edges": [
+    [
+      "n1",
+      "n2"
+    ],
+    [
+      "n2",
+      "n4"
+    ],
+    [
+      "n3",
+      "n4"
+    ],
+    [
+      "n4",
+      "n5"
+    ]
+  ],
+  "comparisons": [
+    [
+      "Flexión simple vs compuesta",
+      "Sin esfuerzo normal la línea neutra es baricéntrica; con N se desplaza."
+    ],
+    [
+      "Isostática vs hiperestática",
+      "Igual cantidad de incógnitas que de ecuaciones, o más incógnitas."
+    ],
+    [
+      "Tensión vs deformación admisible",
+      "Se verifican las dos: manda la más exigente."
+    ]
+  ]
+}

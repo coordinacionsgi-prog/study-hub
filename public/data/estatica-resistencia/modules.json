@@ -1,0 +1,26 @@
+[
+  {
+    "id": "estatica",
+    "title": "Estática y geometría de masas",
+    "unidad": "1er parcial",
+    "description": "Fuerzas, momentos, vínculos, isostaticidad, reticulados, baricentro e inercia."
+  },
+  {
+    "id": "esfuerzos",
+    "title": "Esfuerzos característicos",
+    "unidad": "1er parcial",
+    "description": "N, Q y M, relaciones diferenciales y pórticos."
+  },
+  {
+    "id": "resistencia",
+    "title": "Resistencia de materiales",
+    "unidad": "2do parcial",
+    "description": "Hooke, tracción, flexión simple y compuesta, Jourawski, torsión y pandeo."
+  },
+  {
+    "id": "finales",
+    "title": "Finales 2015 resueltos",
+    "unidad": "Final",
+    "description": "Compresión excéntrica, torsión, pórtico con tensor y preguntas conceptuales."
+  }
+]

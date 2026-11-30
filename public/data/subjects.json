@@ -88,5 +88,10 @@
     "id": "estudio-trabajo",
     "title": "Estudio del Trabajo",
     "description": "Final: sistema empresario, ingeniería de producto y de métodos, medición del trabajo (suplementos, TTA), productividad y TOC, seguridad y ergonomía, con finales 2025 resueltos."
+  },
+  {
+    "id": "estatica-resistencia",
+    "title": "Estática y Resistencia de Materiales",
+    "description": "Final: equilibrio y vínculos, esfuerzos característicos, inercia, flexión simple y compuesta, torsión y pandeo, con finales 2015 resueltos."
   }
 ]
