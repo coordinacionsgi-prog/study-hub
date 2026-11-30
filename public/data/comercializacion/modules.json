@@ -34,5 +34,11 @@
     "title": "Final · Preguntas y ejercicios resueltos",
     "unidad": "Final · Repaso",
     "description": "Las preguntas típicas de final por bolilla, respondidas, y ejercicios de BCG, precios y punto de equilibrio."
+  },
+  {
+    "id": "simulacros-final",
+    "title": "Simulacros de final resueltos",
+    "unidad": "Final · Práctica",
+    "description": "Tres finales de práctica con teoría respondida y casos con cuentas: matriz BCG, precio en el canal y punto de equilibrio, tamaño de mercado y Ansoff."
   }
 ]

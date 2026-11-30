@@ -1,0 +1,215 @@
+{
+  "thesis": "Tres simulacros de final de Comercialización (en Drive no hay finales tomados): preguntas para desarrollar de todas las bolillas y tres casos prácticos con cuentas verificadas: cartera en la matriz BCG, precios a lo largo del canal con punto de equilibrio, y tamaño de mercado con la matriz de Ansoff.",
+  "examTip": "Siempre preguntate sobre qué base está un porcentaje (costo o precio) y contra quién se calcula la participación relativa (el mayor competidor).",
+  "concepts": [
+    "Matriz BCG",
+    "Participación relativa",
+    "Mark-up y margen",
+    "Precio en el canal",
+    "Punto de equilibrio",
+    "Tamaño de mercado",
+    "Matriz de Ansoff",
+    "Ciclo de vida",
+    "Push y pull"
+  ],
+  "sections": [
+    {
+      "h": "Cómo usar los simulacros",
+      "p": "En las carpetas de Drive de Comercialización (la de la cátedra con las clases de Santander y la carpeta compartida «Industrial») no hay finales tomados. Estos tres simulacros siguen el formato del final: preguntas para desarrollar sobre las bolillas y un caso práctico con cuentas (matriz BCG, precios a lo largo del canal, punto de equilibrio, tamaño de mercado). Las cuentas están verificadas.",
+      "easy": "Respondé la teoría con definición + ejemplo argentino concreto, y en el caso mostrá cada cuenta: el criterio vale tanto como el resultado.",
+      "steps": [
+        "Participación relativa (BCG) = participación propia / participación del mayor competidor (si sos líder, contra el segundo). Corte típico: 1 en participación y 10 % en crecimiento.",
+        "Mark-up sobre costo: P = C · (1 + m). Margen sobre precio: P = C / (1 − m).",
+        "Punto de equilibrio = costos fijos / (precio − costo variable unitario); con utilidad objetivo se suma al numerador."
+      ]
+    },
+    {
+      "h": "Simulacro 1 · Teoría",
+      "p": "1) Defina comercialización y explique las condiciones para que haya intercambio. 2) Explique las 5 fuerzas de Porter con un ejemplo de una industria argentina. 3) Diferencie misión y visión y escriba un objetivo SMART.",
+      "easy": "Concepto de marketing, análisis de la industria y estrategia: las tres primeras bolillas.",
+      "steps": [
+        "1) Comercializar es el proceso de crear, comunicar y entregar valor a los clientes para satisfacer necesidades de forma rentable (Kotler). Condiciones del intercambio: al menos dos partes, cada una con algo de valor para la otra, capacidad de comunicarse y entregar, libertad para aceptar o rechazar y que cada una crea conveniente tratar con la otra.",
+        "2) Rivalidad entre competidores, amenaza de nuevos entrantes (barreras: escala, capital, marca), amenaza de sustitutos, poder de negociación de proveedores y de clientes. Ejemplo yerba mate: rivalidad alta entre muchas marcas, entrantes con barrera baja en producción pero alta en distribución, sustitutos (café, té), proveedores con poder medio (productores de hoja) y clientes con mucho poder (grandes supermercados).",
+        "3) Misión: para qué existe la empresa hoy (qué hace, para quién, cómo). Visión: a dónde quiere llegar en el largo plazo. Objetivo SMART: «Aumentar la participación en el mercado de snacks del 12 % al 15 % en el AMBA antes de diciembre de 2027» (específico, medible, alcanzable, relevante y con plazo)."
+      ]
+    },
+    {
+      "h": "Simulacro 1 · Caso: cartera de una alimenticia en la matriz BCG",
+      "p": "Una alimenticia tiene cuatro líneas. Con las ventas del mercado de los dos últimos años (millones de $), las ventas propias del último año y la participación del mayor competidor, ubicarlas en la matriz BCG (corte: 10 % de crecimiento y participación relativa 1) y proponer la estrategia de cartera.",
+      "easy": "Primero el crecimiento del mercado (año actual contra anterior), después tu participación y la relativa contra el más grande. Con eso cae en un cuadrante.",
+      "tables": [
+        {
+          "title": "Datos y clasificación",
+          "head": [
+            "Línea",
+            "Mercado (año ant. → act.)",
+            "Ventas propias",
+            "Mayor competidor",
+            "Crecimiento",
+            "Particip. propia",
+            "Particip. relativa",
+            "Cuadrante"
+          ],
+          "rows": [
+            [
+              "Galletitas dulces",
+              "100 → 120",
+              "30",
+              "25 %",
+              "20,0 %",
+              "25,0 %",
+              "1,00",
+              "Estrella"
+            ],
+            [
+              "Snacks salados",
+              "30 → 45",
+              "4.5",
+              "30 %",
+              "50,0 %",
+              "10,0 %",
+              "0,33",
+              "Interrogante"
+            ],
+            [
+              "Barras de cereal",
+              "30 → 31",
+              "3",
+              "35 %",
+              "3,3 %",
+              "9,7 %",
+              "0,28",
+              "Perro"
+            ],
+            [
+              "Pan lactal",
+              "78 → 80",
+              "36",
+              "20 %",
+              "2,6 %",
+              "45,0 %",
+              "2,25",
+              "Vaca lechera"
+            ]
+          ],
+          "strong": []
+        }
+      ],
+      "steps": [
+        "Galletitas: el mercado crece 20 % y tiene 25 % contra 25 % del rival: participación relativa 1 → estrella: invertir para sostener el liderazgo.",
+        "Snacks: mercado que crece 50 % pero con participación relativa 0,33 → interrogante: decidir si invertir fuerte para pelear el liderazgo o salir.",
+        "Barras de cereal: mercado estancado (3,3 %) y participación relativa 0,28 → perro: mantener solo si da ganancia, si no desinvertir.",
+        "Pan lactal: mercado maduro (2,6 %) y líder con participación relativa 2,25 → vaca lechera: cosechar, invertir lo justo y usar la caja para financiar snacks y galletitas."
+      ]
+    },
+    {
+      "h": "Simulacro 2 · Teoría",
+      "p": "1) Bases de segmentación del mercado de consumo y requisitos de un segmento útil. 2) Niveles del producto con un ejemplo. 3) Estrategias de precio para un producto nuevo: descreme y penetración, y cuándo conviene cada una.",
+      "easy": "Segmentación, producto y precio: la parte del medio de la materia.",
+      "steps": [
+        "1) Bases: geográficas (región, ciudad, clima), demográficas (edad, sexo, ingreso, ciclo de vida familiar), psicográficas (estilo de vida, personalidad, clase social) y conductuales (beneficio buscado, ocasión, frecuencia de uso, lealtad). Requisitos: medible, accesible, sustancial (suficientemente grande y rentable), diferenciable y accionable.",
+        "2) Beneficio central (lo que realmente se compra: «moverme»), producto real (marca, diseño, calidad, empaque: el auto) y producto aumentado (garantía, service, financiación, entrega).",
+        "3) Descreme: precio alto al lanzar para los que más lo valoran y después baja; conviene si hay innovación protegida, demanda poco sensible al precio e imagen de calidad. Penetración: precio bajo para ganar participación rápido; conviene si la demanda es sensible al precio, hay economías de escala y se quiere frenar a los competidores."
+      ]
+    },
+    {
+      "h": "Simulacro 2 · Caso: precio a lo largo del canal y punto de equilibrio",
+      "p": "Un fabricante de cafeteras tiene un costo unitario de $2.000 y le carga un mark-up del 25 % sobre el costo. El mayorista trabaja con un margen del 20 % sobre su precio de venta y el minorista con un 30 % sobre su precio de venta. Los costos fijos del fabricante son $4.500.000 por año. a) Precio en cada eslabón; b) punto de equilibrio del fabricante; c) unidades para ganar $1.500.000.",
+      "easy": "El fabricante suma un porcentaje sobre su costo; el mayorista y el minorista calculan el margen sobre lo que cobran, así que dividen por (1 − margen).",
+      "tables": [
+        {
+          "title": "Resolución",
+          "head": [
+            "Paso",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Precio del fabricante",
+              "2.000 × 1,25",
+              "$2.500,00"
+            ],
+            [
+              "Precio del mayorista",
+              "2.500 / (1 − 0,20)",
+              "$3.125,00"
+            ],
+            [
+              "Precio al consumidor",
+              "3.125 / (1 − 0,30)",
+              "$4.464,29"
+            ],
+            [
+              "Punto de equilibrio",
+              "4.500.000 / (2.500 − 2.000)",
+              "9.000 u"
+            ],
+            [
+              "Unidades para ganar 1.500.000",
+              "(4.500.000 + 1.500.000) / 500",
+              "12.000 u"
+            ]
+          ],
+          "strong": [
+            3
+          ]
+        }
+      ],
+      "steps": [
+        "El consumidor paga 2,23 veces el costo de fábrica: es lo que «cuesta» el canal.",
+        "Si el minorista cargara el 30 % sobre el costo (mark-up) en vez de sobre el precio, el precio final sería 3.125 × 1,3 = $4.062,50: siempre preguntá sobre qué base está el porcentaje.",
+        "Se toma como costo variable unitario los $2.000, suponiendo que el costo unitario no incluye fijos."
+      ]
+    },
+    {
+      "h": "Simulacro 3 · Teoría",
+      "p": "1) Etapas del ciclo de vida del producto y cómo cambia el marketing mix en cada una. 2) Canales de distribución: niveles e intensidad. 3) Mezcla promocional, modelo AIDA y estrategias push y pull.",
+      "easy": "Ciclo de vida, plaza y promoción: la última parte del mix.",
+      "steps": [
+        "1) Introducción (ventas bajas, pérdidas: producto básico, descreme o penetración, distribución selectiva, publicidad informativa) → crecimiento (ventas suben, aparecen competidores: extensiones, distribución intensiva, publicidad persuasiva) → madurez (ventas se estancan: diversificar, precio competitivo, recordación y promociones) → declinación (retirar productos débiles, bajar precio, distribución selectiva, menos promoción).",
+        "2) Niveles: directo (nivel 0: fabricante → consumidor), nivel 1 (con minorista), nivel 2 (mayorista y minorista), nivel 3 (con agente o distribuidor). Intensidad: intensiva (la mayor cantidad de puntos: golosinas), selectiva (algunos puntos elegidos: electrodomésticos) y exclusiva (un solo punto por zona: autos de alta gama).",
+        "3) Mezcla: publicidad, promoción de ventas, relaciones públicas, venta personal y marketing directo/digital. AIDA: atención, interés, deseo y acción. Push: se empuja el producto a través del canal (incentivos a mayoristas y minoristas). Pull: se comunica al consumidor para que lo pida y «tire» del canal."
+      ]
+    },
+    {
+      "h": "Simulacro 3 · Caso: tamaño del mercado y crecimiento (Ansoff)",
+      "p": "Una pyme de detergentes ecológicos analiza el AMBA: 1.200.000 hogares del segmento objetivo, el 35 % compra detergente ecológico, en promedio 4 veces por año, a $3.500 por unidad. a) Tamaño del mercado en unidades y en pesos. b) Ventas si logra el 8 % de participación. c) Clasificar en la matriz de Ansoff: vender el mismo detergente a lavaderos industriales; lanzar un suavizante ecológico para sus clientes actuales; exportar a Uruguay; lanzar una línea de cosmética natural.",
+      "easy": "El mercado es cuántos compran × cuántas veces × a qué precio. Para Ansoff solo hay que ver si el producto es nuevo o actual y si el mercado es nuevo o actual.",
+      "tables": [
+        {
+          "title": "Resolución",
+          "head": [
+            "Paso",
+            "Cuenta",
+            "Resultado"
+          ],
+          "rows": [
+            [
+              "Unidades por año",
+              "1.200.000 × 0,35 × 4",
+              "1.680.000 u"
+            ],
+            [
+              "Mercado en $",
+              "1.680.000 × 3.500",
+              "$5.880.000.000"
+            ],
+            [
+              "Ventas con 8 %",
+              "5.880.000.000 × 0,08",
+              "$470.400.000"
+            ]
+          ],
+          "strong": []
+        }
+      ],
+      "steps": [
+        "Lavaderos industriales: producto actual en mercado nuevo → desarrollo de mercado.",
+        "Suavizante para los mismos clientes: producto nuevo en mercado actual → desarrollo de producto.",
+        "Exportar a Uruguay: producto actual, mercado nuevo → desarrollo de mercado.",
+        "Cosmética natural: producto nuevo en mercado nuevo → diversificación (la de más riesgo). Vender más del mismo detergente a los mismos hogares sería penetración de mercado."
+      ]
+    }
+  ]
+}
