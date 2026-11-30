@@ -34,5 +34,11 @@
     "title": "Cómo es el final + preguntas teóricas",
     "unidad": "Final · Repaso",
     "description": "Formato del final (3 ejercicios con mínimo por ejercicio + 2 de teoría), teoría de decisiones y las preguntas teóricas que toman, respondidas."
+  },
+  {
+    "id": "parciales-resueltos",
+    "title": "Parciales 2021 resueltos (práctica de final)",
+    "unidad": "Final",
+    "description": "M/M/2, Markov, CPM con aceleración, programación lineal, transporte, asignación e inventarios, resueltos."
   }
 ]

@@ -1,0 +1,101 @@
+{
+  "thesis": "Los parciales de IO (que es lo que se toma de práctica en el final) son en Excel: un ejercicio teórico y tres prácticos. El 1er parcial cubre Markov, líneas de espera, simulación y programación de proyectos; el 2do, programación lineal (gráfico, simplex, dual y paramétrico), transporte y asignación, e inventarios.",
+  "examTip": "Se aprueba con 1 punto por ejercicio y 12 de 20 en total: no dejes ninguno en blanco. Y la interpretación del enunciado es parte del examen: escribí los supuestos que tomes.",
+  "concepts": [
+    "Markov: potencias de P",
+    "Estado absorbente",
+    "M/M/s",
+    "Factor de utilización",
+    "Costo de una cola",
+    "CPM y aceleración",
+    "PERT y varianza",
+    "Simplex y casos especiales",
+    "Costo de oportunidad",
+    "Transporte",
+    "Método húngaro",
+    "Lote óptimo con restricción"
+  ],
+  "sections": [
+    {
+      "h": "Líneas de espera · M/M/2 (1er parcial 2021)",
+      "p": "Dos canales, llegadas de Poisson y servicio exponencial: λ = 14 u/h, µ = 10 u/h por canal. a) P₀; b) unidades en la fila; c) espera en la fila; d) tiempo en el sistema; e) probabilidad de esperar.",
+      "easy": "Primero mirá que no se sature: ρ = λ/(s·µ) tiene que ser menor que 1. Después aplicás las fórmulas de M/M/s en orden: P₀, Lq, Wq, Ws.",
+      "steps": [
+        "ρ = 14/(2·10) = 0,70 < 1 → no se satura. λ/µ = 1,4.",
+        "a) P₀ = 1/[1 + 1,4 + (1,4²/2!)·1/(1 − 0,7)] = 0,1765.",
+        "b) Lq = (λ/µ)^s·ρ·P₀ / [s!·(1 − ρ)²] = 1,345 unidades.",
+        "c) Wq = Lq/λ = 5,76 min. d) Ws = Wq + 1/µ = 11,76 min.",
+        "e) Pw = (λ/µ)^s/s! · P₀/(1 − ρ) = 0,5765.",
+        "Licitación (otro tema): 6 min por pieza (µ = 10/h) y 9 llegadas por hora → con 1 máquina ρ = 0,9 < 1: alcanza una como mínimo, aunque la cola es larga; para ver si conviene una segunda se compara el costo diario de espera con el de la máquina extra."
+      ]
+    },
+    {
+      "h": "Markov · mercado de celulares y juego de fichas",
+      "p": "Matriz anual A/S/H: A (0,56; 0,31; 0,13), S (0,12; 0,70; 0,18), H (0,20; 0,27; 0,53); ventas de partida A = 4.350, S = 1.700, H = 3.930. Distribución dentro de 5 años y probabilidad de que alguien con Huawei lo repita 4 años y después pase a Apple. Juego: arranca con 2 fichas, cara +1, ceca −1; con 0 pierde y con 4 gana.",
+      "easy": "La distribución futura es el vector de hoy multiplicado por P tantas veces como pasos haya. Un camino concreto es el producto de sus probabilidades.",
+      "steps": [
+        "Vector inicial: (0,4359; 0,1703; 0,3938). Después de 5 pasos: A 25,5 %, S 48,8 %, H 25,7 %.",
+        "Huawei cuatro años seguidos y después Apple: 0,53⁴ × 0,20 = 0,0158 (1,58 %).",
+        "Juego: estados 0 a 4; el 0 y el 4 son absorbentes (en la matriz tienen un 1 en la diagonal). Desde 2 con moneda equilibrada la probabilidad de ganar es 2/4 = 0,5."
+      ]
+    },
+    {
+      "h": "Programación de proyectos · CPM con aceleración (1er parcial 2021)",
+      "p": "Tareas (duración normal / acelerada, costo por UT normal / acelerado): A 3/3; B 5/4 (5/9); C 8/8; D(A) 8/6; E(B) 5/5; F(B) 5/3 (6/13); G(C) 9/3 (5/20); H(F) 4/2 (3/8); I(D) 1/1; J(E, F) 2/2; K(H) 7/7. Camino crítico y acelerar 5 UT.",
+      "easy": "Siempre se acelera primero lo más barato que esté en el camino crítico; cuando otro camino pasa a ser crítico, hay que acelerar los dos a la vez.",
+      "steps": [
+        "Caminos: A-D-I = 12; B-E-J = 12; B-F-J = 12; B-F-H-K = 21; C-G = 17 → crítico B-F-H-K, duración 21 UT. Costo normal (Σ TN × Cu) = 322.",
+        "Costo por UT de acelerar = (TA·CuA − TN·Cu)/(TN − TA): H 2,0; G 2,5; F 4,5; B 11.",
+        "1) H −2 UT (costo 4) → 19. 2) F −2 UT (9) → 17; ahora C-G también es crítico con 17.",
+        "3) Para bajar a 16 hay que acortar los dos caminos: B −1 (11) y G −1 (2,5) → 16 UT.",
+        "Costo adicional 26,5 → costo total 348,5 con duración 16 UT (con este criterio de costo; escribí el que uses)."
+      ]
+    },
+    {
+      "h": "Programación lineal · gráfico sin solución y simplex paramétrico (2do parcial 2021)",
+      "p": "1) Máx Z = 6x₁ + 8x₂ con 4,5x₁ + 7x₂ ≤ 36.000 (proceso 1), 4x₁ + 8,2x₂ ≥ 49.000 (proceso 2) y demanda de A = 4.000. 2) Tabla óptima con X1 = 32, X2 = 16, X3 (holgura) = 144, Z = 17.600 y precios sombra 12,5 (X4) y 20 (X5): ¿conviene X6 (280 $/u; 6 h de X3, 7 de X4 y 8 de X5)?",
+      "easy": "Si una restricción de «mínimo» no se puede cumplir ni usando todo el recurso de la otra, el problema no tiene solución: en el simplex queda una artificial en la base.",
+      "steps": [
+        "1) Aun usando todo el proceso 1 en el producto que más aporta al proceso 2, se llega a 42.171 min < 49.000: no hay región factible. Es un problema incompatible (sin solución); en el simplex queda una variable artificial en la base.",
+        "2) Costo de oportunidad de X6 = 7·12,5 + 8·20 = 247,5 $ < 280 $ → conviene producirlo (zj − cj = −32,5).",
+        "Columna de X6 en la tabla: X3 -7,725; X1 0,075; X2 0,725. Cociente mínimo: X2 sale (16/0,725 = 22,07).",
+        "Nueva solución continua: X6 = 22,07, X1 = 30,34, X3 = 314,5, Z = 18.317,2 $. En enteros: X6 = 22 y X1 = 30 → Z = 18.160 $."
+      ]
+    },
+    {
+      "h": "Transporte y asignación (2do parcial 2021)",
+      "p": "Transporte: servidores de 68, 73 y 94 KiB/s; aplicaciones W 74, X 6, Y 38 y Z 96 (falta oferta: se agrega una demanda ficticia de 21). Costos: S1 (9, 9, 5, 2), S2 (9, 7, 6, 8), S3 (9, 7, 4, 2). Asignación: 4 operarios y 4 operaciones con tiempos A (15, 12, 9, 16), B (11, 15, 23, 11), C (9, 10, 12, 17), D (13, 17, 16, 12); fabricar 5 piezas en línea.",
+      "easy": "En transporte primero se balancea oferta y demanda con un ficticio. En asignación, el método húngaro resta mínimos por fila y columna hasta cubrir los ceros con n líneas.",
+      "steps": [
+        "Transporte óptimo: costo 1.052 $ (coincide con lo que llega la resolución del parcial en la segunda iteración: arranca en 1.090 por costo mínimo y mejora a 1.052). Asignación: S1 → Z 47, ficticio 21; S2 → W 67, X 6; S3 → W 7, Y 38, Z 49.",
+        "Húngaro: A → Op 3, B → Op 1, C → Op 2, D → Op 4; tiempo total por pieza 42 min.",
+        "Línea en serie con 5 piezas: la primera tarda 42 min y las otras 4 salen al ritmo de la operación más lenta (12 min) → 90 min hasta terminar la 5ta pieza."
+      ]
+    },
+    {
+      "h": "Inventarios · lote con restricción de almacén y tanque",
+      "p": "QQR12: seguro 66 $/u·mes, alquiler 70 $/m³·mes con 1,2 m³ por unidad, interés 5 % mensual sobre 640 $, pedido 666 $ + inspección 345 $, demanda 2.280 u/año, stock de seguridad de 14 días, lead time 8 días, almacén de 200 m³, mes de 20 días. Tanque: producción continua de 0,3 m³/h todo el año, descarga a 50 $, costo 1.800 $/m³ con 10 % anual, llenado entre 10 % y 80 %.",
+      "easy": "El lote óptimo equilibra el costo de pedir con el de tener; si no entra en el almacén, se usa el más grande que entre.",
+      "steps": [
+        "C₁ = 66 + 70·1,2 + 0,05·640 = 182 $/u·mes; k = 1.011 $; D = 190 u/mes (9,5 u/día) → Q* = √(2kD/C₁) = 45,9 u.",
+        "Stock de seguridad = 14 × 9,5 = 133 u. Almacén de 200 m³ → máximo 33,7 u además del SS → Q = 33 u. Costo mensual: compra 121.600, adquisición 5.821, almacenamiento 27.209 → total 154.630 $.",
+        "Con 220 m³ entra el óptimo (45,9 u): adquisición 4.181, almacenamiento 28.387 → total 154.168 $. Punto de pedido: 8 × 9,5 + 133 = 209 u.",
+        "Tanque: D = 0,3 × 8.760 = 2.628 m³/año, C₁ = 180 $/m³·año → Q* = √(2·50·2.628/180) = 38,2 m³; como solo se usa del 10 % al 80 % (70 % de la capacidad), el tanque debe tener 54,6 m³."
+      ]
+    },
+    {
+      "h": "Teoría que se tomó",
+      "p": "Respuestas cortas a las preguntas de los parciales 2021.",
+      "easy": "Definí y da un ejemplo: con eso sacás el punto.",
+      "steps": [
+        "Estado absorbente: una vez que se entra no se sale (p_ii = 1 en la matriz). Transitorio: hay probabilidad de no volver nunca. Ej.: en un juego, quedarse sin fichas.",
+        "«Todos los procesos estocásticos son cadenas de Markov»: falso; en Markov el próximo estado depende solo del actual y las probabilidades de transición no cambian con el tiempo.",
+        "Factor de utilización ρ = λ/(s·µ): fracción del tiempo que el servidor está ocupado; debe ser < 1 o la cola crece sin límite. Costo de una cola = costo de servicio (crece con la capacidad) + costo de espera (baja con la capacidad); la tasa óptima de servicio está en el mínimo de la suma.",
+        "PERT con varios caminos críticos: se usa la varianza del camino de mayor varianza (el más incierto), porque es el que más riesgo tiene de atrasar el proyecto.",
+        "Simulación: definir el sistema → definir el modelo → recopilar la información → validar y ejecutar corridas → implementar la solución.",
+        "Casos especiales del simplex: solución alternativa (una no básica con zj − cj = 0), degenerada (empate en el cociente θ), no acotada (todos los cocientes sin valor positivo) e incompatible (artificial en la base).",
+        "Transporte: oferta igual a demanda (si no, ficticio), un solo producto y costo unitario por ruta. Asignación: método húngaro, matriz cuadrada, cada tarea a un solo agente."
+      ]
+    }
+  ]
+}
