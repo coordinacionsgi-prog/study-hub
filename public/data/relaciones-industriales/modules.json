@@ -28,5 +28,11 @@
     "title": "Final · Preguntas respondidas",
     "unidad": "Final · Repaso",
     "description": "Las preguntas que más se toman en el final de Relaciones Industriales, respondidas y explicadas en criollo."
+  },
+  {
+    "id": "simulacros-final",
+    "title": "Simulacros de final resueltos",
+    "unidad": "Final · Práctica",
+    "description": "Tres finales de práctica con teoría respondida y liquidaciones verificadas: despido sin causa, horas extra y plus vacacional, renuncia con SAC."
   }
 ]
