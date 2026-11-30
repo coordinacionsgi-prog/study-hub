@@ -58,5 +58,11 @@
     "title": "Finanzas: finales 2010 con corrección",
     "unidad": "Final · Finanzas",
     "description": "Cinco exámenes de 2010 con sistema alemán, descuento comercial y racional, cadena dólar–oro–plazo fijo, lucro cesante y VAN vs TIR, verificados contra la corrección oficial."
+  },
+  {
+    "id": "contabilidad-2007-2008",
+    "title": "Contabilidad: finales 2007–2008 con corrección",
+    "unidad": "Final · Contabilidad",
+    "description": "Seis exámenes con libro diario completo, balance incompleto, cuentas de producción y cierre, verificados y comparados con la corrección oficial (con sus errores marcados)."
   }
 ]

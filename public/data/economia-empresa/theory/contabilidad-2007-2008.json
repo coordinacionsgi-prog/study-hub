@@ -1,0 +1,168 @@
+{
+  "thesis": "Seis exámenes de Contabilidad de 2007–2008 (19/02/07, 16/07/07, 30/07/07, 18/02/08, 25/02/08 y 03/03/08) con todos los asientos rehechos y verificados (Debe = Haber), balances iniciales a completar, cuentas de producción y cierre. Cuatro correcciones oficiales tienen errores y están marcados.",
+  "examTip": "Antes de pasar al siguiente asiento sumá Debe y Haber. En los balances incompletos, el dato que falta casi siempre son intereses: cuántos meses pasaron y cuánto queda por devengar.",
+  "concepts": [
+    "Libro diario",
+    "Tipos de cuenta",
+    "IVA CF y DF",
+    "Descuentos con IVA",
+    "Intereses documentados y diferidos",
+    "Provisiones y ajustes",
+    "Venta de bienes de uso",
+    "Cuentas de producción",
+    "Costo de ventas por inventarios",
+    "LIFO y FIFO",
+    "Balance incompleto"
+  ],
+  "sections": [
+    {
+      "h": "Cómo usar este módulo",
+      "p": "Seis exámenes de Contabilidad de 2007–2008 con corrección oficial (Excel de la cátedra en la carpeta compartida). Cada asiento se rehízo y se verificó en código que Debe = Haber; los resultados se compararon con la corrección. Varias correcciones oficiales tienen errores, y se marcan con lo correcto.",
+      "easy": "Cada operación es un asiento: lo que entra al Debe, lo que sale al Haber, y siempre tienen que sumar lo mismo. En industriales lo de fábrica va a cuentas «en proceso» y el costo de ventas sale al cierre con los inventarios.",
+      "steps": [
+        "Tipos de cuenta: (A) activo, (P) pasivo, (PN) patrimonio neto, (R+) resultado positivo, (R−) resultado negativo, (Pr) producción.",
+        "Criterio de la cátedra para descuentos: la venta va completa y el descuento aparte con su IVA (IVA CF si lo das, IVA DF si te lo dan).",
+        "Intereses documentados: el pagaré incluye interés + IVA; el interés va a Intereses Diferidos (A) y se devenga mes a mes.",
+        "Industrial sin inventario permanente: producción del mes = PP inicial + cargos − PP final; costo de ventas = PT inicial + producción − PT final."
+      ]
+    },
+    {
+      "h": "19/02/2007 · Diciembre 2006 (comercial) y cierre del ejercicio",
+      "p": "Ventas 35.000 + IVA (10 % al contado con 20 % de descuento) con costo 11.500; cobro de facturas vencidas por 14.000 + IVA con nota de débito por punitorios de 1.089 (IVA incluido); factura de publicidad por 8.400 + IVA del año, provisionada de enero a noviembre a 760 $/mes; sueldos 19.800 (cargas 50 %, retenciones 10 %); anticipo a proveedor 8.000 + IVA; alquiler anual de 18.000 + IVA pagado en enero; venta de un torno de 6 años (costo 7.000, 10 años, residual 1.000) en 3.900 + IVA; amortizaciones 960.",
+      "easy": "Lo nuevo acá: la provisión de publicidad se pasó de largo (8.360 contra 7.700 que correspondían a enero–noviembre) y esa diferencia vuelve como ganancia. El alquiler pagado por adelantado se va gastando de a 1.500 por mes.",
+      "steps": [
+        "1) Ventas · Debe: Caja (A) 3.388,00; Deudores por Ventas (A) 38.115,00; Descuentos Otorgados (R−) 700,00; IVA Crédito Fiscal (A) 147,00 · Haber: Ventas (R+) 35.000,00; IVA Débito Fiscal (P) 7.350,00 (total 42.350,00).",
+        "1) Costo de lo vendido · Debe: Costo de Ventas (R−) 11.500,00 · Haber: Mercaderías (A) 11.500,00 (total 11.500,00).",
+        "2) Cobro de facturas vencidas con punitorio · Debe: Caja (A) 18.029,00 · Haber: Deudores por Ventas (A) 16.940,00; Intereses Punitorios (R+) 900,00; IVA Débito Fiscal (P) 189,00 (total 18.029,00).",
+        "3) Factura de publicidad · Debe: Provisión Publicidad (P) 8.360,00; Publicidad (R−) 700,00; IVA Crédito Fiscal (A) 1.764,00 · Haber: Proveedores (P) 10.164,00; Ajuste de Ejercicios Anteriores (R+) 660,00 (total 10.824,00).",
+        "4) Sueldos de diciembre · Debe: Sueldos (R−) 19.800,00; Cargas Sociales (R−) 9.900,00 · Haber: Remuneraciones a Pagar (P) 17.820,00; Cargas Sociales a Pagar (P) 11.880,00 (total 29.700,00).",
+        "5) Anticipo a proveedor · Debe: Anticipo a Proveedores (A) 8.000,00; IVA Crédito Fiscal (A) 1.680,00 · Haber: Caja (A) 9.680,00 (total 9.680,00).",
+        "6) Alquiler de diciembre · Debe: Alquileres (R−) 1.500,00 · Haber: Alquileres Pagados por Adelantado (A) 1.500,00 (total 1.500,00).",
+        "7) Venta del torno · Debe: Caja (A) 4.719,00; Amortizaciones Acumuladas (A−) 3.600,00 · Haber: Bienes de Uso (A) 7.000,00; IVA Débito Fiscal (P) 819,00; Resultado Venta Bienes de Uso (R+) 500,00 (total 8.319,00).",
+        "8) Amortizaciones · Debe: Amortizaciones (R−) 960,00 · Haber: Amortizaciones Acumuladas (A−) 960,00 (total 960,00).",
+        "Publicidad: 8.400/12 = 700 por mes. De enero a noviembre correspondían 7.700, se provisionaron 8.360,00 → sobran 660,00. En el año, publicidad total = 8.360 + 700 − 660 = 8.400.",
+        "Torno: amortización (7.000 − 1.000)/10 = 600 por año · 6 = 3.600,00; valor de libros 3.400,00; venta 3.900 → ganancia 500,00.",
+        "Cierre: ganancias 37.060,00; pérdidas 45.060,00 → resultado -8.000,00 $ (pérdida). Asiento final: Resultado del Ejercicio (PN) a Ganancias y Pérdidas 8.000,00.",
+        "Coincide con la corrección oficial. Diferencias de forma: la oficial descuenta el IVA del descuento directamente del débito fiscal (7.203) y rotula los punitorios como (E) cuando son un ingreso."
+      ]
+    },
+    {
+      "h": "16/07/2007 · Balance incompleto y julio 2006 (emprendimiento turístico)",
+      "p": "Balance al 30/06/06 con dos datos faltantes por un plazo fijo de 9.000 $ del 11/06 a 50 días al 4 % mensual documentado, y las utilidades por diferencia. En julio: termotanque de 25.000 + IVA (mitad contado, mitad en 6 meses al 5 % mensual documentado, 10 años); pago de sueldos de junio; comestibles 11.800 + IVA con 8 % de descuento; adelantos (6.000) y préstamo al personal (5.000 en 5 cuotas); seña de una fiesta de agosto 17.000 + IVA; facturación 59.000 + IVA (mitad con tarjeta, recargo 10 %); sueldos 16.000 (cargas 45 %, retenciones 10 %); renovación del plazo fijo; amortizaciones 6.500 + las del termotanque; servicios 8.600 + IVA.",
+      "easy": "La seña de la fiesta de agosto no es venta de julio: es una deuda con el cliente (le debés el servicio). Y lo que le adelantaste al personal se descuenta del sueldo.",
+      "steps": [
+        "Balance: interés del plazo fijo 9.000 · 4 % · 50/30 = 600,00 (A). Del 11/06 al 30/06 se devengaron 19 días = 228,00 → quedan a devengar 372,00 (P).",
+        "Activo 181.600,00; pasivo 63.372,00; utilidades por diferencia = 30.228,00.",
+        "01/07 Termotanque · Debe: Bienes de Uso (A) 25.000,00; IVA Crédito Fiscal (A) 6.037,50; Intereses Diferidos (A) 3.750,00 · Haber: Caja (A) 15.125,00; Documentos a Pagar (P) 15.125,00; Intereses Documentados (P) 4.537,50 (total 34.787,50).",
+        "03/07 Pago de sueldos y cargas de junio · Debe: Remuneraciones a Pagar (P) 16.000,00; Cargas Sociales a Pagar (P) 8.000,00 · Haber: Caja (A) 24.000,00 (total 24.000,00).",
+        "05/07 Comestibles con descuento · Debe: Comestibles (R−) 11.800,00; IVA Crédito Fiscal (A) 2.478,00 · Haber: Caja (A) 13.135,76; Descuentos Obtenidos (R+) 944,00; IVA Débito Fiscal (P) 198,24 (total 14.278,00).",
+        "25/07 Adelantos y préstamo al personal · Debe: Adelantos al Personal (A) 6.000,00; Préstamos al Personal (A) 5.000,00 · Haber: Caja (A) 11.000,00 (total 11.000,00).",
+        "29/07 Seña del Colegio de Ingenieros (fiesta de agosto) · Debe: Caja (A) 20.570,00 · Haber: Anticipos de Clientes (P) 17.000,00; IVA Débito Fiscal (P) 3.570,00 (total 20.570,00).",
+        "30/07 Facturación del mes · Debe: Caja (A) 35.695,00; Tarjetas a Cobrar (A) 39.264,50 · Haber: Ventas (R+) 59.000,00; Recargo Tarjeta (R+) 2.950,00; IVA Débito Fiscal (P) 13.009,50 (total 74.959,50).",
+        "31/07 Sueldos de julio · Debe: Sueldos (R−) 16.000,00; Cargas Sociales (R−) 7.200,00 · Haber: Remuneraciones a Pagar (P) 7.400,00; Cargas Sociales a Pagar (P) 8.800,00; Adelantos al Personal (A) 6.000,00; Préstamos al Personal (A) 1.000,00 (total 23.200,00).",
+        "31/07 Vence el plazo fijo (11/06 + 50 días) · Debe: Caja (A) 9.600,00 · Haber: Plazo Fijo (A) 9.000,00; Intereses Documentados P. Fijo (A) 600,00 (total 9.600,00).",
+        "31/07 Intereses de julio del plazo fijo · Debe: Intereses a Devengar P. Fijo (P) 372,00 · Haber: Intereses Ganados (R+) 372,00 (total 372,00).",
+        "31/07 Renovación (no se documenta) · Debe: Plazo Fijo (A) 9.600,00 · Haber: Caja (A) 9.600,00 (total 9.600,00).",
+        "31/07 Interés de julio del termotanque · Debe: Intereses Pagados (R−) 625,00 · Haber: Intereses Diferidos (A) 625,00 (total 625,00).",
+        "31/07 Amortizaciones (6.500 + termotanque) · Debe: Amortizaciones (R−) 6.708,33 · Haber: Amortizaciones Acumuladas (A−) 6.708,33 (total 6.708,33).",
+        "31/07 Servicios · Debe: Servicios (R−) 8.600,00; IVA Crédito Fiscal (A) 1.806,00 · Haber: Caja (A) 10.406,00 (total 10.406,00).",
+        "Termotanque: financia 15.125,00; interés 5 % · 6 = 30 % → 4.537,50 documentado = 3.750,00 + IVA 787,50. Amortización 25.000/120 = 208,33 por mes desde el alta.",
+        "Resultado de julio (no se pide, sirve para controlar): ganancias 63.266,00 − pérdidas 50.933,33 = 12.332,67 $ antes de impuestos.",
+        "Error de la corrección oficial: registra dos veces el pago de las cargas sociales de junio (8.000 junto con los sueldos y otra vez solo)."
+      ]
+    },
+    {
+      "h": "30/07/2007 · Industrial con LIFO: marzo 2007 y costo de ventas",
+      "p": "Quepa SA, cierre mensual. Balance al 28/02/07 con los intereses de un préstamo de 60.000 $ (01/01/06, 2 años, 10 % simple anual documentado) por completar. En marzo: compra de 6.000 u de MP a 7 $ + IVA; pago de sueldos de febrero; cobro de 75.000 $ (35.000 a plazo fijo a 30 días al 8 % documentado); venta de 5.500 u a 20 $ + IVA; sueldos (MOI 12.000, administración 7.000; cargas 20 %, retenciones 15 %); gastos de fábrica 5.200 + IVA; gastos de adm. y comerc. 15.000 + IVA; amortizaciones (10 años, 60 % fábrica); consumo de 7.500 u de MP; PP final 2.825 u a 8 $; PT final a 11,2 $/u.",
+      "easy": "Todo lo de fábrica va a cuentas en proceso; al cierre las juntás en Producción en Proceso, sacás lo terminado con los inventarios de PP y después lo vendido con los de PT.",
+      "steps": [
+        "Balance: interés total 60.000 · 10 % · 2 = 12.000 documentado. Del 01/01/06 al 28/02/07 pasaron 14 meses · 500 = 7.000,00 → Intereses Diferidos (A) = 5.000,00. Total del activo = total del pasivo = 244.000,00.",
+        "07/03 Compra de MP · Debe: Materias Primas (A) 42.000,00; IVA Crédito Fiscal (A) 8.820,00 · Haber: Proveedores (P) 50.820,00 (total 50.820,00).",
+        "08/03 Pago de sueldos y cargas de febrero · Debe: Remuneraciones a Pagar (P) 18.000,00; Cargas Sociales a Pagar (P) 5.000,00 · Haber: Caja (A) 23.000,00 (total 23.000,00).",
+        "16/03 Cobro de deudores y plazo fijo · Debe: Caja (A) 40.000,00; Plazo Fijo (A) 35.000,00 · Haber: Deudores por Ventas (A) 75.000,00 (total 75.000,00).",
+        "16/03 Interés documentado del plazo fijo (8 %) · Debe: Intereses a Cobrar P. Fijo (A) 2.800,00 · Haber: Intereses a Devengar P. Fijo (P) 2.800,00 (total 2.800,00).",
+        "25/03 Venta de 5.500 u a 20 $ · Debe: Caja (A) 133.100,00 · Haber: Ventas (R+) 110.000,00; IVA Débito Fiscal (P) 23.100,00 (total 133.100,00).",
+        "31/03 Sueldos · Debe: MO en Proceso (Pr) 12.000,00; Cargas Sociales en Proceso (Pr) 2.400,00; Sueldos Administración (R−) 7.000,00; Cargas Sociales Administración (R−) 1.400,00 · Haber: Remuneraciones a Pagar (P) 16.150,00; Cargas Sociales a Pagar (P) 6.650,00 (total 22.800,00).",
+        "31/03 Gastos de fábrica · Debe: Gastos de Fábrica en Proceso (Pr) 5.200,00; IVA Crédito Fiscal (A) 1.092,00 · Haber: Caja (A) 6.292,00 (total 6.292,00).",
+        "31/03 Gastos de administración y comercialización · Debe: Gastos de Adm. y Comerc. (R−) 15.000,00; IVA Crédito Fiscal (A) 3.150,00 · Haber: Caja (A) 18.150,00 (total 18.150,00).",
+        "31/03 Amortizaciones (160.000/120 por mes, 60 % fábrica) · Debe: Amortizaciones en Proceso (Pr) 800,00; Amortizaciones (R−) 533,33 · Haber: Amortizaciones Acumuladas (A−) 1.333,33 (total 1.333,33).",
+        "31/03 Consumo de MP (LIFO: 6.000 u a 7 + 1.500 u a 6) · Debe: MP en Proceso (Pr) 51.000,00 · Haber: Materias Primas (A) 51.000,00 (total 51.000,00).",
+        "31/03 Interés del plazo fijo (15 de 30 días) · Debe: Intereses a Devengar P. Fijo (P) 1.400,00 · Haber: Intereses Ganados (R+) 1.400,00 (total 1.400,00).",
+        "31/03 Interés del préstamo de marzo (60.000 · 10 %/12) · Debe: Intereses Pagados (R−) 500,00 · Haber: Intereses Diferidos (A) 500,00 (total 500,00).",
+        "Cierre de producción · Debe: Producción en Proceso (A) 71.400,00 · Haber: MP en Proceso 51.000,00; MO en Proceso 12.000,00; Cargas Sociales en Proceso 2.400,00; Gastos de Fábrica en Proceso 5.200,00; Amortizaciones en Proceso 800,00 (total 71.400,00).",
+        "Producción terminada: PPi + cargos − PPf = 7.200 + 71.400 − 22.600 · Debe: Productos Terminados (A) 56.000,00 · Haber: Producción en Proceso (A) 56.000,00 (total 56.000,00).",
+        "Costo de ventas: PTi + producción − PTf = 17.080 + 56.000 − 32.480 · Debe: Costo de Ventas (R−) 40.600,00 · Haber: Productos Terminados (A) 40.600,00 (total 40.600,00).",
+        "Unidades de PT al cierre: 1.400 + 7.000 − 5.500 = 2900 u · 11,2 = 32.480,00. Saldo de MP: 500 u a 6 $ = 3.000.",
+        "Costo de ventas: 40.600,00 $.",
+        "Error de la corrección oficial: no devenga los 500 $ de interés del préstamo de marzo (sí devenga los de los meses anteriores para armar el balance). El título del balance dice «30-06-2006» pero es al 28/02/07."
+      ]
+    },
+    {
+      "h": "18/02/2008 · Agosto 2007, empresa exenta de Ganancias",
+      "p": "Compra de 40 t a 80 $/t + IVA (mitad contado, mitad pagaré a 120 días con 4 % mensual documentado); pago de sueldos de julio (15.000, retenciones 15 %, adelanto previo 1.000); factura de alquiler julio–agosto 3.000 + IVA con provisión de 1.300 hecha en julio; pago de cargas sociales (6.000 + retenciones); venta de una fresadora de 2 años (24.000, 6 años, VR 0) en 15.000 + IVA (40 % contado, resto pagaré a 2 meses con 2 % mensual); ventas 60.000 + IVA (30 % contado con 8 % de descuento), costo 30.000; sueldos 23.000 (retenciones 15 %, cargas 50 %); amortizaciones 2.500. Exenta de Ganancias.",
+      "easy": "La fresadora vale en libros 16.000 y la vendés a 15.000: perdés 1.000. Y el pagaré del proveedor es a 4 meses, así que el interés documentado son 4 meses, no uno.",
+      "steps": [
+        "1) Compra de 40 t a 80 $ + IVA (mitad contado, mitad pagaré a 120 días al 4 % mensual) · Debe: Materias Primas (A) 3.200,00; IVA Crédito Fiscal (A) 725,76; Intereses Diferidos (A) 256,00 · Haber: Caja (A) 1.936,00; Documentos a Pagar (P) 1.936,00; Intereses Documentados (P) 309,76 (total 4.181,76).",
+        "1) Interés de agosto · Debe: Intereses Pagados (R−) 64,00 · Haber: Intereses Diferidos (A) 64,00 (total 64,00).",
+        "2) Pago de sueldos de julio (15.000 − 15 % − adelanto 1.000) · Debe: Remuneraciones a Pagar (P) 11.750,00 · Haber: Caja (A) 11.750,00 (total 11.750,00).",
+        "3) Factura de alquiler julio–agosto · Debe: Provisión Alquileres (P) 1.300,00; Alquileres (R−) 1.500,00; Ajuste de Ejercicios Anteriores (PN) 200,00; IVA Crédito Fiscal (A) 630,00 · Haber: Proveedores (P) 3.630,00 (total 3.630,00).",
+        "4) Pago de cargas sociales de julio + retenciones · Debe: Cargas Sociales a Pagar (P) 8.250,00 · Haber: Caja (A) 8.250,00 (total 8.250,00).",
+        "5) Venta de la fresadora · Debe: Caja (A) 7.260,00; Documentos a Cobrar (A) 11.325,60; Amortizaciones Acumuladas (A−) 8.000,00; Resultado Venta Bienes de Uso (R−) 1.000,00 · Haber: Bienes de Uso (A) 24.000,00; IVA Débito Fiscal (P) 3.225,60; Intereses a Devengar (P) 360,00 (total 27.585,60).",
+        "5) Interés ganado de agosto · Debe: Intereses a Devengar (P) 180,00 · Haber: Intereses Ganados (R+) 180,00 (total 180,00).",
+        "6) Ventas (30 % contado con 8 % de descuento) · Debe: Caja (A) 20.037,60; Deudores por Ventas (A) 50.820,00; Descuentos Otorgados (R−) 1.440,00; IVA Crédito Fiscal (A) 302,40 · Haber: Ventas (R+) 60.000,00; IVA Débito Fiscal (P) 12.600,00 (total 72.600,00).",
+        "6) Costo de ventas · Debe: Costo de Ventas (R−) 30.000,00 · Haber: Productos Terminados (A) 30.000,00 (total 30.000,00).",
+        "7) Sueldos de agosto · Debe: Sueldos (R−) 23.000,00; Cargas Sociales (R−) 11.500,00 · Haber: Remuneraciones a Pagar (P) 19.550,00; Cargas Sociales a Pagar (P) 14.950,00 (total 34.500,00).",
+        "8) Amortizaciones · Debe: Amortizaciones (R−) 2.500,00 · Haber: Amortizaciones Acumuladas (A−) 2.500,00 (total 2.500,00).",
+        "Pagaré de compra: interés 4 % · 4 meses sobre 1.600 (la mitad sin IVA) = 256,00 + IVA 53,76; se devenga 64,00 por mes.",
+        "Fresadora: amortización 24.000/6 · 2 = 8.000,00; valor de libros 16.000,00; precio 15.000 → pérdida 1.000,00. Pagaré: 60 % de 15.000 = 9.000,00 + 2 % · 2 meses = 360,00 de interés (+ IVA).",
+        "Cierre: ganancias 60.180,00; pérdidas 71.004,00 → resultado -10.824,00 $ (pérdida). Exenta: no hay provisión de impuesto.",
+        "Errores de la corrección oficial: documenta un solo mes de interés del pagaré (77,44), muestra una «utilidad por venta» de 640 cuando es una pérdida de 1.000, y el asiento final pasa 10.464 como ganancia cuando sus propios totales dan pérdida."
+      ]
+    },
+    {
+      "h": "25/02/2008 · Julio 2007: cuentas de producción y costo de ventas",
+      "p": "Industrial sin inventario permanente, cierre mensual. Seguro anual de 3.600 + IVA (mitad contado); compra de MP 700 + IVA con 10 % de descuento; pago de MP comprada en julio (1.000 + IVA); alquiler del taller 800 + IVA; venta al contado 35.000 + IVA; retiro de MP por 1.300; factura de fuerza motriz del bimestre anterior 1.000 + IVA con provisión de 900; sueldos MOD 10.000 y administración 5.000 (cargas 40 %, retenciones 10 %); amortizaciones fábrica 500 y administración 300; fuerza motriz estimada 550. Inventarios: PP 3.000 → 3.300; PT 4.000 → 3.200.",
+      "easy": "Todo lo que es de la planta (seguro, alquiler del taller, MOD, fuerza motriz, amortización de fábrica) va a «en proceso». Al cierre lo sumás: eso es lo que se cargó a la producción del mes.",
+      "steps": [
+        "01/07 Seguro anual de incendio (mitad contado, mitad a 30 días) · Debe: Seguros a Devengar (A) 3.600,00; IVA Crédito Fiscal (A) 756,00 · Haber: Caja (A) 2.178,00; Proveedores (P) 2.178,00 (total 4.356,00).",
+        "31/07 Seguro de julio (planta) · Debe: Seguros en Proceso (Pr) 300,00 · Haber: Seguros a Devengar (A) 300,00 (total 300,00).",
+        "05/07 Compra de MP con 10 % de descuento · Debe: Materias Primas (A) 700,00; IVA Crédito Fiscal (A) 147,00 · Haber: Caja (A) 762,30; Descuentos Obtenidos (R+) 70,00; IVA Débito Fiscal (P) 14,70 (total 847,00).",
+        "08/07 Pago a proveedor de MP · Debe: Proveedores (P) 1.210,00 · Haber: Caja (A) 1.210,00 (total 1.210,00).",
+        "10/07 Alquiler del taller de mantenimiento · Debe: Alquileres en Proceso (Pr) 800,00; IVA Crédito Fiscal (A) 168,00 · Haber: Caja (A) 968,00 (total 968,00).",
+        "12/07 Venta al contado · Debe: Caja (A) 42.350,00 · Haber: Ventas (R+) 35.000,00; IVA Débito Fiscal (P) 7.350,00 (total 42.350,00).",
+        "15/07 Retiro de MP para producción · Debe: MP en Proceso (Pr) 1.300,00 · Haber: Materias Primas (A) 1.300,00 (total 1.300,00).",
+        "20/07 Factura de fuerza motriz del bimestre anterior · Debe: Provisión Fuerza Motriz (P) 900,00; Ajuste de Ejercicios Anteriores (R−) 100,00; IVA Crédito Fiscal (A) 210,00 · Haber: Caja (A) 1.210,00 (total 1.210,00).",
+        "30/07 Sueldos (se pagan el 2/8) · Debe: MOD en Proceso (Pr) 10.000,00; Cargas Sociales en Proceso (Pr) 4.000,00; Sueldos Administración (R−) 5.000,00; Cargas Sociales Administración (R−) 2.000,00 · Haber: Remuneraciones a Pagar (P) 13.500,00; Cargas Sociales a Pagar (P) 7.500,00 (total 21.000,00).",
+        "30/07 Amortizaciones · Debe: Amortizaciones en Proceso (Pr) 500,00; Amortizaciones (R−) 300,00 · Haber: Amortizaciones Acumuladas (A−) 800,00 (total 800,00).",
+        "30/07 Fuerza motriz estimada del mes · Debe: Fuerza Motriz en Proceso (Pr) 550,00 · Haber: Provisión Fuerza Motriz (P) 550,00 (total 550,00).",
+        "Cierre de producción · Debe: Producción en Proceso (A) 17.450,00 · Haber: MP en Proceso 1.300,00; Seguros en Proceso 300,00; Alquileres en Proceso 800,00; MOD en Proceso 10.000,00; Cargas Sociales en Proceso 4.000,00; Amortizaciones en Proceso 500,00; Fuerza Motriz en Proceso 550,00 (total 17.450,00).",
+        "Producción del mes: 3.000 + 17.450 − 3.300 · Debe: Productos Terminados (A) 17.150,00 · Haber: Producción en Proceso (A) 17.150,00 (total 17.150,00).",
+        "Costo de ventas: 4.000 + 17.150 − 3.200 · Debe: Costo de Ventas (R−) 17.950,00 · Haber: Productos Terminados (A) 17.950,00 (total 17.950,00).",
+        "Cargos a producción: 1.300 + 300 + 800 + 10.000 + 4.000 + 500 + 550 = 17.450,00; producción del mes 17.150,00; costo de ventas 17.950,00 $.",
+        "Ojo con los datos: con MP inicial 2.000 y final 1.400, las compras de 1.700 darían un consumo de 2.300, pero el enunciado dice que se retiraron 1.300; la cátedra usa 1.300.",
+        "Error de la corrección oficial: acredita Caja por los sueldos de administración, cuando se pagan el 2/8 (va Remuneraciones a Pagar)."
+      ]
+    },
+    {
+      "h": "03/03/2008 · Balance incompleto y julio 2007 (comercial, FIFO)",
+      "p": "La Granja SA (alimento balanceado). Balance al 30/06/07 con los intereses de un préstamo de 18.000 $ del 31/01/07 a 1 año al 2 % mensual documentado. En julio: plazo fijo de 500 a 2 meses al 3 % (no documentado); compra de 800 cajas a 102 $ + IVA con 10 % de descuento, financiada a 60 días al 4 % mensual (documentado); venta de 500 cajas a 170 $ + IVA (mitad contado con 12 % de descuento, resto a 120 días); seña de 5.000 + IVA por un pedido; sueldos 7.000 (cargas 40 %, retenciones 10 %); amortizaciones 1.500; intereses del mes; Ganancias 30 %.",
+      "easy": "El préstamo de enero tiene 12 meses de interés documentado; a junio ya se devengaron 5 meses de 360. Lo que queda es el activo «Intereses Diferidos».",
+      "steps": [
+        "Balance: interés total 18.000 · 2 % · 12 = 4.320,00 (pasivo documentado); del 31/01 al 30/06 pasaron 5 meses · 360 = 1.800 devengados → Intereses Diferidos (A) = 2.520,00. Activo = Pasivo = 128.820,00.",
+        "01/07 Plazo fijo a 2 meses (no se documenta) · Debe: Plazo Fijo (A) 500,00 · Haber: Caja (A) 500,00 (total 500,00).",
+        "10/07 Compra de 800 cajas a 102 $ con 10 % de descuento, a 60 días al 4 % mensual · Debe: Mercaderías (A) 81.600,00; Intereses Diferidos (A) 5.875,20; IVA Crédito Fiscal (A) 18.369,79 · Haber: Proveedores (P) 88.862,40; Intereses Documentados (P) 7.108,99; IVA Débito Fiscal (P) 1.713,60; Descuentos Obtenidos (R+) 8.160,00 (total 105.844,99).",
+        "13/07 Venta de 500 cajas a 170 $ (mitad contado con 12 %) · Debe: Caja (A) 45.254,00; Deudores por Ventas (A) 51.425,00; Descuentos Otorgados (R−) 5.100,00; IVA Crédito Fiscal (A) 1.071,00 · Haber: Ventas (R+) 85.000,00; IVA Débito Fiscal (P) 17.850,00 (total 102.850,00).",
+        "13/07 Costo (FIFO: 70 a 100 + 430 a 102) · Debe: Costo de Ventas (R−) 50.860,00 · Haber: Mercaderías (A) 50.860,00 (total 50.860,00).",
+        "28/07 Seña de un cliente · Debe: Caja (A) 6.050,00 · Haber: Anticipos de Clientes (P) 5.000,00; IVA Débito Fiscal (P) 1.050,00 (total 6.050,00).",
+        "31/07 Sueldos · Debe: Sueldos (R−) 7.000,00; Cargas Sociales (R−) 2.800,00 · Haber: Remuneraciones a Pagar (P) 6.300,00; Cargas Sociales a Pagar (P) 3.500,00 (total 9.800,00).",
+        "31/07 Amortizaciones · Debe: Amortizaciones (R−) 1.500,00 · Haber: Amortizaciones Acumuladas (A−) 1.500,00 (total 1.500,00).",
+        "31/07 Interés del préstamo (18.000 · 2 %) · Debe: Intereses Pagados (R−) 360,00 · Haber: Intereses Diferidos (A) 360,00 (total 360,00).",
+        "31/07 Interés del plazo fijo (500 · 3 %) · Debe: Plazo Fijo (A) 15,00 · Haber: Intereses Ganados (R+) 15,00 (total 15,00).",
+        "31/07 Interés de la compra (21 de 60 días) · Debe: Intereses Pagados (R−) 2.056,32 · Haber: Intereses Diferidos (A) 2.056,32 (total 2.056,32).",
+        "Compra: financia 88.862,40 (con IVA, neto del descuento); interés 4 % · 2 = 7.108,99 = 5.875,20 + IVA 1.233,79.",
+        "Cierre: ganancias 93.175,00; pérdidas 69.676,32; antes de impuesto 23.498,68; Ganancias 30 % 7.049,60; utilidad del mes 16.449,08 $.",
+        "Coincide con la corrección oficial (utilidad 16.449,08)."
+      ]
+    }
+  ]
+}
