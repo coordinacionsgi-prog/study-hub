@@ -1,0 +1,29 @@
+{
+  "thesis": "En alterna senoidal cada elemento se representa con su impedancia compleja: R (en fase), XL = ωL (la tensión adelanta 90°) y XC = 1/(ωC) (atrasa 90°). Con fasores, la ley de Ohm y Kirchhoff se aplican igual que en continua.",
+  "examTip": "Impedancias en serie se suman; en paralelo se suman las admitancias (1/Z). Del ángulo entre tensión y corriente sale si el circuito es inductivo (corriente atrasada) o capacitivo (adelantada).",
+  "concepts": [
+    "Fasor y valor eficaz",
+    "Impedancia Z = R + jX",
+    "XL = ωL, XC = 1/ωC",
+    "Serie y paralelo",
+    "Admitancia",
+    "Diagrama fasorial",
+    "Capacitor ante senoidal"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 101 de la guía",
+      "p": "u = 31·cos(314t − 10°) V e i = 10·cos(314t − 55°) A en un R-L-C serie con L = 0,1 H: R y C.",
+      "easy": "Dividiendo tensión por corriente sale la impedancia total; su parte real es R y la imaginaria es XL − XC.",
+      "steps": [
+        "Z = 31/10 ∠(−10° + 55°) = 3,1∠45° Ω → R = 3,1·cos 45° = 2,19 Ω; X = 2,19 Ω.",
+        "XL = 314·0,1 = 31,4 Ω → XC = 31,4 − 2,19 = 29,2 Ω → C = 1/(ω·XC) = 109 µF (guía: 109 µF)."
+      ]
+    },
+    {
+      "h": "Capacitor y paralelo",
+      "p": "Un capacitor con tensión senoidal toma una corriente adelantada 90° de valor I = V·ω·C: no consume potencia activa, carga y descarga energía cada medio ciclo. Impedancia equivalente de un paralelo: 1/Z = Σ 1/Zᵢ (se demuestra porque la tensión es la misma y las corrientes se suman: I = V·Σ(1/Zᵢ)).",
+      "easy": "El capacitor deja pasar más corriente cuanto más alta es la frecuencia."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "thesis": "El motor asincrónico (de inducción) gira un poco más lento que el campo del estator: ese deslizamiento s es lo que induce corriente en el rotor y produce cupla. ns = 60·f/p, n = ns·(1 − s). De la potencia que cruza el entrehierro, una fracción s se pierde en el cobre del rotor.",
+  "examTip": "Balance: Pabs − pFe − pCu1 = P entrehierro; pCu2 = s·Pe; Pmec = (1 − s)·Pe; Pútil = Pmec − pmec. Cupla = Pútil/ω.",
+  "concepts": [
+    "Velocidad sincrónica ns = 60f/p",
+    "Deslizamiento s",
+    "Frecuencia del rotor s·f",
+    "Balance de potencias",
+    "Cupla",
+    "Corriente de arranque",
+    "Arranque estrella-triángulo",
+    "Máquina sincrónica",
+    "Máquina de continua"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicios 801, 802 y 805 de la guía",
+      "p": "801: 6 polos, s = 5 %. 802: 15 kW, 3 × 380 V, 1.420 rpm, η 0,87, cos φ 0,89. 805: 4 polos, el rotor consume 10 kW a 3 Hz.",
+      "easy": "La velocidad sincrónica sale de la frecuencia y los polos; el motor siempre va un poquito más lento.",
+      "steps": [
+        "801: ns = 1.000 rpm → n = 950 rpm; el campo del rotor gira a 1.000 rpm respecto del estator.",
+        "802: ns = 1.500 rpm (2 pares de polos); s = 5,33 %; T = 15.000/(1.420·2π/60) = 100,9 N·m; I = P/(√3·U·η·cos φ) = 29,4 A.",
+        "805: s = 3/50 = 0,06 → n = 1410 rpm; pCu2 = s·P = 600 W."
+      ]
+    },
+    {
+      "h": "Ejercicio 803 de la guía · balance de potencias",
+      "p": "45 kW, 6 polos, η 91 %, 95 A; pFe 1.200 W, pCu1 1.300 W, pCu2 950 W.",
+      "easy": "Se va restando etapa por etapa, de la red al eje.",
+      "steps": [
+        "Pabs = 45.000/0,91 = 49.451 W; pérdidas totales 4.451 W.",
+        "P entrehierro = 49.451 − 1.200 − 1.300 = 46.951 W → s = 950/46.951 = 2,02 % → n = 980 rpm.",
+        "pmec = Pe − pCu2 − Pútil = 1.001 W.",
+        "cos φ = Pabs/(√3·U·I) = 0,79 con U = 380 V. El enunciado dice 3 × 220 V, pero con 220 V daría cos φ = 1,37 > 1: la respuesta de la guía (0,79) corresponde a 380 V."
+      ]
+    }
+  ]
+}

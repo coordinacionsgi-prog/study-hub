@@ -1,0 +1,50 @@
+[
+  {
+    "id": "monofasicos",
+    "title": "Circuitos monofásicos",
+    "unidad": "Cap. 1",
+    "description": "Fasores, impedancia, serie y paralelo."
+  },
+  {
+    "id": "potencia",
+    "title": "Potencia y compensación",
+    "unidad": "Cap. 2",
+    "description": "P, Q, S, factor de potencia y capacitores."
+  },
+  {
+    "id": "trifasicos",
+    "title": "Sistemas trifásicos",
+    "unidad": "Cap. 3-4",
+    "description": "Estrella, triángulo, desequilibrio y vatímetros."
+  },
+  {
+    "id": "magneticos",
+    "title": "Circuitos magnéticos y pérdidas",
+    "unidad": "Cap. 5-6",
+    "description": "Fuerza magnetomotriz, entrehierro, histéresis y parásitas."
+  },
+  {
+    "id": "transformador",
+    "title": "Transformador",
+    "unidad": "Cap. 7",
+    "description": "Relación, ensayos, circuito equivalente, rendimiento y regulación."
+  },
+  {
+    "id": "motores",
+    "title": "Motores y máquinas",
+    "unidad": "Cap. 8",
+    "description": "Asincrónico: deslizamiento, balance de potencias y cupla."
+  },
+  {
+    "id": "lineas",
+    "title": "Líneas y selección de conductores",
+    "unidad": "Cap. 9",
+    "description": "Corriente admisible, caída de tensión y arranque."
+  },
+  {
+    "id": "parciales",
+    "title": "Parciales resueltos (práctica de final)",
+    "unidad": "Final",
+    "description": "1er parcial 2018 y preguntas teóricas."
+  }
+]

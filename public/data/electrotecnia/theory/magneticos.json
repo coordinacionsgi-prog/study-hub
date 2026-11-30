@@ -1,0 +1,26 @@
+{
+  "thesis": "Un circuito magnético se resuelve como uno eléctrico: la fuerza magnetomotriz N·I «empuja» un flujo Φ a través de la reluctancia del núcleo y del entrehierro. Un entrehierro chico necesita mucha más corriente porque el aire tiene una permeabilidad miles de veces menor que el hierro. En el núcleo hay pérdidas por histéresis y por corrientes parásitas.",
+  "examTip": "N·I = Σ H·l: en el hierro H sale de la curva B-H del material; en el aire H = B/µ₀. Pérdidas: histéresis ∝ f·B² (aprox.) y parásitas ∝ (f·B)²; a tensión constante B ∝ U/f.",
+  "concepts": [
+    "Fuerza magnetomotriz N·I",
+    "Ley de Ampère: Σ H·l",
+    "Curva B-H",
+    "Reluctancia",
+    "Entrehierro",
+    "Dispersión",
+    "Pérdidas por histéresis",
+    "Pérdidas por corrientes parásitas",
+    "Chapa laminada"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 603 de la guía · pérdidas al cambiar la frecuencia",
+      "p": "Transformador de 2.300 V y 60 Hz (histéresis 196 W, parásitas 82 W) conectado a 50 Hz: a) con 2.300 V; b) con 2.200 V.",
+      "easy": "A misma tensión y menos frecuencia, el flujo sube: la histéresis crece; las parásitas dependen de U² y quedan igual.",
+      "steps": [
+        "B ∝ U/f → a 50 Hz y 2.300 V, B sube ×1,2. Histéresis: 196·(50/60)·1,2² = 235,2 W; parásitas ∝ U²: 82 W.",
+        "Con 2.200 V: B ×1,2·(2.200/2.300) → histéresis 215,2 W; parásitas 82·(2.200/2.300)² = 75,0 W."
+      ]
+    }
+  ]
+}

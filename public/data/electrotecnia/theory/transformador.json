@@ -1,0 +1,38 @@
+{
+  "thesis": "El transformador cambia tensión y corriente manteniendo la potencia (menos pérdidas): U₁/U₂ = N₁/N₂ = a e I₁/I₂ = 1/a. El ensayo en vacío da las pérdidas en el hierro y la rama de magnetización; el de cortocircuito, las pérdidas en el cobre y la impedancia serie.",
+  "examTip": "Para pasar una impedancia de baja a alta tensión se multiplica por a². Rendimiento: η = P/(P + pFe + pCu), con pCu = pCuN·(S/SN)².",
+  "concepts": [
+    "Relación de transformación",
+    "Corrientes nominales",
+    "Impedancia referida (a²)",
+    "Ensayo en vacío",
+    "Ensayo en cortocircuito",
+    "Circuito equivalente",
+    "Pérdidas en hierro y cobre",
+    "Rendimiento",
+    "Regulación"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 701 de la guía",
+      "p": "150 kVA, 13.200/220 V; se conecta 0,5 Ω en el secundario.",
+      "easy": "Corriente nominal = S/U de cada lado; la resistencia «vista» desde alta se multiplica por a².",
+      "steps": [
+        "I₁N = 150.000/13.200 = 11,36 A; I₂N = 681,8 A.",
+        "Con 0,5 Ω: I₂ = 220/0,5 = 440 A; P = 96.800 W. Referida al primario: 0,5·60² = 1.800 Ω."
+      ]
+    },
+    {
+      "h": "Ejercicios 702 a 704 · ensayos, rendimiento y regulación",
+      "p": "100 kVA, 13.200/220 V. Vacío (desde BT): 220 V, 32 A, 490 W. Cortocircuito (desde AT): 810 V, 7,2 A, 1.400 W.",
+      "easy": "Vacío = pérdidas en el hierro y rama paralelo; cortocircuito = pérdidas en el cobre y rama serie.",
+      "steps": [
+        "Rama paralelo referida a AT: Rp = 13.200²/490 = 355.592 Ω; Xm = 24.810 Ω.",
+        "Rama serie: Rcc = 1.400/7,2² = 27,0 Ω → R₁ = R₂' = 13,5 Ω; Zcc = 810/7,2 = 112,5 Ω → X₁ = X₂' = 54,6 Ω.",
+        "pFe = 490 W; pCuN = 27·(7,58 A)² = 1.550 W.",
+        "η con 60 kW y cos φ 0,85: S = 70,6 kVA → pCu = 772 W → η = 97,94 %. La guía da 98,63 %; con los datos del enunciado, la cuenta da el valor anterior.",
+        "704: con carga nominal y cos φ 0,75 inductivo, U₁ = |U₂' + I·(Rcc + jXcc)| = 13.909 V (guía: 13.908 V)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "thesis": "En alterna hay potencia activa P (la que se consume, en W), reactiva Q (la que va y viene entre la red y los campos de bobinas y capacitores, en VAr) y aparente S = V·I (en VA), con S² = P² + Q². El factor de potencia cos φ = P/S indica qué parte de la corriente hace trabajo útil.",
+  "examTip": "Para proteger y elegir cables importa la CORRIENTE del conjunto (o la potencia aparente), no la activa: el conductor calienta con la corriente total, sea útil o no.",
+  "concepts": [
+    "P = V·I·cos φ",
+    "Q = V·I·sen φ",
+    "S = V·I",
+    "Potencia compleja S = V·I*",
+    "Factor de potencia",
+    "Compensación con capacitores",
+    "QC = V²·ω·C"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 201 de la guía",
+      "p": "R = 40 Ω en paralelo con L = 95,8 mH a 120 V, 50 Hz: P, Q y S.",
+      "easy": "Cada rama por separado: la R se lleva la activa, la L la reactiva.",
+      "steps": [
+        "IR = 120/40 = 3 A; XL = 30,1 Ω → IL = 3,99 A atrasada 90°; I = 5∠−53,13° A.",
+        "P = 360 W; Q = 478 VAr; S = 599 VA (guía: 360 W, 480 VAr, 600 VA)."
+      ]
+    },
+    {
+      "h": "Compensación del factor de potencia",
+      "p": "Las cargas inductivas (motores, transformadores, tubos fluorescentes con balasto) toman reactiva atrasada. Un capacitor en paralelo con la carga aporta reactiva adelantada (QC = V²·ω·C) y la compensa: baja la corriente total de la línea con la misma potencia activa. Beneficios: menos caída de tensión y menos pérdidas en los cables (∝ I²), conductores y protecciones más chicos, más capacidad disponible en el transformador y evitar recargos de la distribuidora por bajo cos φ. Se conecta en paralelo (no en serie, que cambiaría la tensión de la carga).",
+      "easy": "El capacitor le «presta» a la máquina la reactiva que necesita, así la red solo manda la útil.",
+      "steps": [
+        "Parcial 2018: máquina de 220 V, 20 A y 3.200 W → S = 4.400 VA, Q = 3.020 VAr, cos φ = 0,727. Sin compensar el fusible ve 20 A.",
+        "Con 200 µF: QC = 220²·314,16·200·10⁻⁶ = 3.041 VAr → Q neta ≈ -21 VAr → I = 14,55 A (prácticamente solo la activa)."
+      ]
+    }
+  ]
+}

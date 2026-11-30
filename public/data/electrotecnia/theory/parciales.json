@@ -1,0 +1,32 @@
+{
+  "thesis": "En el material no hay finales de Electrotecnia. Los parciales (Hipólito, 2016–2020) combinan preguntas teóricas (qué potencia usar para elegir protecciones, para qué sirve la potencia compleja, compensación con capacitores, comportamiento del capacitor) con ejercicios de circuitos monofásicos, compensación y selección de conductores. Estos y los ejercicios de la guía son la mejor práctica para el final.",
+  "examTip": "Teórico fijo: los conductores y las protecciones se eligen por la corriente del conjunto (o su potencia aparente), porque es la que circula y calienta, no solo la útil.",
+  "concepts": [
+    "Teoría de parciales",
+    "R-L serie",
+    "Compensación",
+    "Selección de conductores"
+  ],
+  "sections": [
+    {
+      "h": "1er parcial 2018 · ejercicios",
+      "p": "1) R = 25 Ω en serie con XL = 20 Ω recorridos por 7 A: VR, VL, V y P. 2) Máquina de 220 V, 50 Hz, 20 A y 3.200 W: corriente en el fusible sin compensar y con un capacitor de 200 µF.",
+      "easy": "En serie la corriente es la misma: cada tensión es I por su impedancia, y se suman como vectores.",
+      "steps": [
+        "1) VR = 7·25 = 175 V (en fase); VL = 7·20 = 140 V (90° adelante); V = √(175² + 140²) = 224,1 V, adelantada 38,7° respecto de la corriente; P = 7²·25 = 1.225 W.",
+        "2) Sin compensar: 20 A. Con el capacitor: ≈ 14,5 A (ver la sección de compensación)."
+      ]
+    },
+    {
+      "h": "Preguntas teóricas de los parciales",
+      "p": "Respuestas cortas.",
+      "easy": "Si entendés el triángulo de potencias, respondés casi todo.",
+      "steps": [
+        "Para seleccionar protecciones y conductores de un tablero con cargas R-L: la corriente del conjunto (o la potencia aparente del conjunto), porque es la que realmente circula.",
+        "Utilidad de la potencia compleja S = V·I* = P + jQ: en una sola cuenta da la activa, la reactiva y el signo (inductiva o capacitiva), y las potencias de varias cargas se suman directamente.",
+        "Q en un inductor: energía que se almacena en el campo magnético y se devuelve a la red cada medio ciclo (positiva, atrasada). En un capacitor, lo mismo con el campo eléctrico (negativa, adelantada).",
+        "Capacitores sobre las cargas: para compensar la reactiva de cargas inductivas (motores, fluorescentes); se conectan en paralelo; bajan la corriente de línea, las pérdidas y la caída de tensión."
+      ]
+    }
+  ]
+}

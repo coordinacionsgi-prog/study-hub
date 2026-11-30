@@ -1,0 +1,25 @@
+{
+  "thesis": "Un sistema trifásico tiene tres tensiones iguales desfasadas 120°. En estrella la tensión de línea es √3 veces la de fase; en triángulo, la corriente de línea es √3 veces la de fase. Con cargas desequilibradas sin neutro, el centro de la estrella se corre (tensión de desplazamiento del neutro).",
+  "examTip": "Potencia trifásica equilibrada: P = √3·UL·IL·cos φ. Con dos vatímetros (Aron), la suma de lecturas da la potencia activa total aunque la carga esté desequilibrada.",
+  "concepts": [
+    "Secuencia directa",
+    "UL = √3·UF",
+    "Estrella y triángulo",
+    "Carga equilibrada y desequilibrada",
+    "Desplazamiento del neutro (Millman)",
+    "Método de los dos vatímetros",
+    "P = √3·U·I·cos φ"
+  ],
+  "sections": [
+    {
+      "h": "Ejercicio 402 de la guía · estrella desequilibrada",
+      "p": "3 × 380 V, 50 Hz, secuencia directa; ZR = 22∠0°, ZS = 38∠90°, ZT = 38∠−90° Ω en estrella sin neutro; vatímetros WRT y WST.",
+      "easy": "Con Millman se ubica el centro de la estrella; acá las dos reactancias iguales y opuestas se compensan y el centro queda prácticamente en el neutro.",
+      "steps": [
+        "UOO' = Σ(U·Y)/ΣY ≈ 0,61 V ≈ 0 → cada carga ve la tensión de fase 380/√3 ≈ 219 V.",
+        "IR = 10,00∠90° A; IS = 5,77∠240° A; IT = 5,77∠300° A.",
+        "WRT = Re(URT·IR*) = 3.291 W; WST = -1.091 W → P = 2.200 W ≈ potencia de la R (UF²/22); Q = 0. La guía da −1.100 W porque redondea la fase a 220 V."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "thesis": "Una línea corta se dimensiona por corriente admisible (que no se caliente), por caída de tensión (que llegue bien la tensión, en general ≤ 5 %) y, en motores, verificando la caída en el arranque. Para elegir conductores y protecciones manda la corriente del conjunto.",
+  "examTip": "Caída trifásica: ΔU ≈ √3·I·L·(r·cos φ + x·sen φ); en monofásica, 2·I·L·(r·cos φ + x·sen φ). Se elige la menor sección que cumpla corriente admisible y caída.",
+  "concepts": [
+    "Corriente admisible",
+    "Caída de tensión",
+    "Sección mínima",
+    "Aluminio y cobre",
+    "Arranque de motores",
+    "Protecciones"
+  ],
+  "sections": [
+    {
+      "h": "Criterio de selección",
+      "p": "1) Calcular la corriente de cada carga (I = P/(U·cos φ) en monofásica; P/(√3·U·cos φ·η) en motores trifásicos) y la del conjunto sumando fasorialmente (activas y reactivas por separado). 2) Elegir la sección cuya corriente admisible la supere. 3) Verificar la caída de tensión con la resistencia del tramo; si no cumple, subir de sección. 4) En motores, verificar la caída con la corriente de arranque (5 a 7 veces la nominal, con cos φ ≈ 0,3 a 0,4) contra el límite admitido para el arranque.",
+      "easy": "Un cable se elige por dos cosas: que no se caliente y que no se «coma» la tensión."
+    }
+  ]
+}

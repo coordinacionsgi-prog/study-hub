@@ -93,5 +93,10 @@
     "id": "estatica-resistencia",
     "title": "Estática y Resistencia de Materiales",
     "description": "Final: equilibrio y vínculos, esfuerzos característicos, inercia, flexión simple y compuesta, torsión y pandeo, con finales 2015 resueltos."
+  },
+  {
+    "id": "electrotecnia",
+    "title": "Electrotecnia y Máquinas Eléctricas",
+    "description": "Final: monofásicos, potencia y compensación, trifásicos, circuitos magnéticos, transformador, motores y líneas, con la guía de ejercicios verificada y parciales resueltos."
   }
 ]
