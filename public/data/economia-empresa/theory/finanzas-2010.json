@@ -1,0 +1,414 @@
+{
+  "thesis": "Los cinco exámenes de Finanzas de 2010 (10/02, 16/02, 23/02, 02/03 y 20/07) resueltos paso a paso y verificados contra la corrección oficial: depósitos con logaritmos, descuento comercial y racional, sistema alemán, una cadena dólar–oro–plazo fijo, y proyectos con lucro cesante y alternativas excluyentes.",
+  "examTip": "En 2010 el sistema alemán aparece dos veces: la cuota baja porque el interés se calcula sobre el saldo. Y fijate siempre si el costo que te dan ya incluye la amortización.",
+  "concepts": [
+    "Imposición con logaritmos",
+    "Descuento comercial",
+    "Descuento racional",
+    "Sistema alemán",
+    "Tasa promedio de una cadena",
+    "Lucro cesante",
+    "VAN vs TIR",
+    "Repago actualizado"
+  ],
+  "sections": [
+    {
+      "h": "Cómo usar este módulo",
+      "p": "Los cinco exámenes de Finanzas de 2010 que hay en la carpeta compartida (10/02, 16/02, 23/02, 02/03 y 20/07), con su corrección oficial. Los 10 problemas se resolvieron de nuevo y coinciden con la corrección; donde el enunciado deja algo abierto, se aclara qué criterio usó la cátedra.",
+      "easy": "En 2010 aparecen cosas nuevas: sistema alemán (cuota = amortización fija + interés sobre el saldo), descuento comercial y racional, lucro cesante y una cadena de inversiones (dólares, plazo fijo, oro).",
+      "steps": [
+        "Sistema alemán: amortización de capital A = P/n igual en todas; interés de la cuota k = saldo antes de la cuota · i; cuota k = A + interés (va bajando).",
+        "Descuento comercial: VA = N · (1 − d · t). Descuento racional: VA = N / (1 + i · t).",
+        "Lucro cesante: si el proyecto te hace perder un ingreso que ya tenías, ese ingreso se resta en el flujo (y baja el impuesto)."
+      ]
+    },
+    {
+      "h": "10/02/2010 · Problema 1: cuántos depósitos hacen falta",
+      "p": "Quiere juntar 100.000 $ con depósitos trimestrales de 12.500 $ a fin de trimestre, TNA 13 % con capitalización trimestral. a) Cuántos depósitos completos y qué adicional junto con el último; b) qué adicional si lo deposita un mes después.",
+      "easy": "Despejás n con logaritmos: no da entero, así que hacés 7 depósitos y completás con un extra.",
+      "steps": [
+        "Tasa trimestral 13 %/4 = 3,25 %.",
+        "12.500 · s(n; 3,25 %) = 100.000 → s = 8 → 1,0325ⁿ = 1 + 8 · 0,0325 = 1,26 → n = log 1,26 / log 1,0325 = 7,2261.",
+        "a) 7 depósitos completos: 12.500 · s(7; 3,25 %) = 96.508,67 $ → adicional = 3.491,33 $.",
+        "b) Tasa mensual equivalente: 1,0325^(1/3) − 1 = 1,0718 %. Lo acumulado crece un mes: 97.543,06 $ → adicional = 2.456,94 $."
+      ]
+    },
+    {
+      "h": "10/02/2010 · Problema 2: ¿10, 8 o 6 pisos?",
+      "p": "Edificio para alquilar. Costo de construcción y flujo neto anual: 10 pisos 36 M$ y 4,5 M$; 8 pisos 25 M$ y 3,6 M$; 6 pisos 17 M$ y 2,5 M$. Vida útil 50 años sin valor residual; costo del capital 8 %; recuperar en 4 años. b) ¿Puede la TIR dar distinto que el VAN?",
+      "easy": "Gana el que más VAN da (8 pisos). El de 6 pisos tiene mejor TIR porque es más chico, pero genera menos plata en total: por eso VAN y TIR pueden no coincidir.",
+      "tables": [
+        {
+          "title": "Flujos (en $)",
+          "head": [
+            "Alternativa",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4",
+            "VAN 8 %",
+            "TIR"
+          ],
+          "rows": [
+            [
+              "10 pisos",
+              "-36.000.000",
+              "4.500.000",
+              "4.500.000",
+              "4.500.000",
+              "37.620.000",
+              "3.248.760",
+              "10,80 %"
+            ],
+            [
+              "8 pisos",
+              "-25.000.000",
+              "3.600.000",
+              "3.600.000",
+              "3.600.000",
+              "26.600.000",
+              "3.829.343",
+              "12,74 %"
+            ],
+            [
+              "6 pisos",
+              "-17.000.000",
+              "2.500.000",
+              "2.500.000",
+              "2.500.000",
+              "18.140.000",
+              "2.776.184",
+              "13,06 %"
+            ]
+          ],
+          "strong": [
+            1
+          ],
+          "note": "El año 4 suma el valor de libros: costo − 4 · costo/50."
+        }
+      ],
+      "steps": [
+        "La corrección oficial toma los flujos netos como ya libres de impuesto (no vuelve a aplicar el 30 %).",
+        "a) VAN máximo: 8 pisos (3.829.343 $).",
+        "b) La TIR elige 6 pisos (13,06 %) porque es la inversión más chica. Pasa cuando la tasa de corte cae en la zona de discrepancia, por debajo de la tasa de indiferencia entre las alternativas. Para elegir entre excluyentes manda el VAN."
+      ]
+    },
+    {
+      "h": "16/02/2010 · Problema 1: descuento racional y colocación",
+      "p": "Pagaré de 15.800 $; lo descuenta 62 días antes del vencimiento con descuento racional al 35 % anual (año comercial) y le cobran 205 $ de gastos. b) Lo que recibe lo coloca 7 meses al 16 % anual con capitalización trimestral; c) TEA de esa colocación.",
+      "easy": "Descuento racional: dividís por (1 + i · t). Después llevás el neto 7 meses, que son 7/3 trimestres.",
+      "steps": [
+        "VA = 15.800 / (1 + 0,35 · 62/360) = 14.901,76 $; menos 205 → recibe 14.696,76 $.",
+        "b) Tasa trimestral 4 %: 14.696,76 · 1,04^(7/3) = 16.105,19 $.",
+        "c) TEA = 1,04⁴ − 1 = 16,986 %."
+      ]
+    },
+    {
+      "h": "16/02/2010 · Problema 2: activo de trabajo sobre la inversión",
+      "p": "Equipo 650.000 $ (residual 60.000 a 10 años); activo de trabajo 35 % del equipo en los años 1–2 y 30 % en los 3–4. Ventas 25.000, 35.000, 42.000 y 40.000 u a 40 $/u; costo variable 28 $/u; fijos 32.000 + 85.000 + 29.500 $/año; Ganancias 30 %; tasa 18 %; 4 años. TIR aproximada.",
+      "easy": "Ganás 12 $ por unidad; restás fijos (146.500) y amortización (59.000). El capital de trabajo baja en el año 3: liberás 32.500.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "94.500",
+              "214.500",
+              "298.500",
+              "274.500"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "28.350",
+              "64.350",
+              "89.550",
+              "82.350"
+            ],
+            [
+              "Activo de trabajo",
+              "-227.500",
+              "0",
+              "32.500",
+              "0",
+              "195.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "414.000"
+            ],
+            [
+              "Flujo neto",
+              "-877.500",
+              "125.150",
+              "241.650",
+              "267.950",
+              "860.150"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (650.000 − 60.000)/10 = 59.000 $/año."
+        }
+      ],
+      "steps": [
+        "VAN (18 %) = 8.847,03 $ → acepta, por poco: TIR ≈ 18,39 %.",
+        "Repago con flujos actualizados: 3,98 años ≈ 3 años y 12 meses."
+      ]
+    },
+    {
+      "h": "23/02/2010 · Problema 1: depósitos, descuento comercial y sistema alemán",
+      "p": "Hoy es 01/02/10. a) Retira lo juntado con 10 depósitos de 1.200 $ el primer día de cada mes desde el 01/04/09 (TNA 16 % mensual hasta el 30/09/09 y TEA 14 % después). b) Descuenta un documento de 11.400 $ que vence el 01/09/10, descuento comercial al 35 % anual más 500 $ de gastos. c) Compra materiales por 26.636,04 $ y el proveedor le financia el faltante por sistema alemán, 3 cuotas bimestrales al 30 %. Valor de la 2ª cuota.",
+      "easy": "Juntás las dos fuentes de plata, ves cuánto falta y armás el préstamo alemán: devolvés un tercio del capital cada vez más el interés de lo que todavía debés.",
+      "steps": [
+        "Tasas mensuales: 16 %/12 = 1,3333 %; 1,14^(1/12) − 1 = 1,0979 %.",
+        "Abril–septiembre (6 depósitos): 1.200 · s(6; 1,3333 %) = 7.444,31 al 01/09; un mes más a la tasa vieja y 4 a la nueva → 7.880,34 al 01/02/10.",
+        "Octubre–enero (4 depósitos): 1.200 · s(4; 1,0979 %) = 4.879,63 al 01/01/10 → × (1 + i) = 4.933,20.",
+        "a) Total: 12.813,54 $.",
+        "b) Del 01/02 al 01/09/10 son 210 días: VA = 11.400 · (1 − 0,35 · 210/360) = 9.072,50; menos 500 → 8.572,50 $.",
+        "c) Préstamo: 26.636,04 − 12.813,54 − 8.572,50 = 5.250,00 $.",
+        "Sistema alemán: amortización 1.750,00 por cuota; tasa bimestral 5 %. Cuota 2 = 1.750,00 + 5 % · 3.500,00 = 1.925,00 $."
+      ]
+    },
+    {
+      "h": "23/02/2010 · Problema 2: máquina de 50.000 $",
+      "p": "Ingresos 60.000, 62.000 y 55.000 $; costo de ventas 45.000, 46.000 y 42.000 $ (incluye 12.000 $/año de amortización); activo de trabajo 10 % de las ventas; Ganancias 30 %; rendimiento mínimo 20 %. ¿Conviene? ¿Repago?",
+      "easy": "El valor de libros al final es 50.000 − 3 · 12.000 = 14.000. Como la amortización ya está en el costo, la volvés a sumar en el flujo.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "15.000",
+              "16.000",
+              "13.000"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "4.500",
+              "4.800",
+              "3.900"
+            ],
+            [
+              "Activo de trabajo",
+              "-6.000",
+              "-200",
+              "700",
+              "5.500"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "14.000"
+            ],
+            [
+              "Flujo neto",
+              "-56.000",
+              "22.300",
+              "23.900",
+              "40.600"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": ""
+        }
+      ],
+      "steps": [
+        "VAN (20 %) = 2.675,93 $ → conviene (TIR ≈ 22,73 %).",
+        "Repago con flujos actualizados: 2,89 años ≈ 2 años y 11 meses."
+      ]
+    },
+    {
+      "h": "02/03/2010 · Problema 1: dólares, plazo fijo y oro",
+      "p": "Excedente de 20.000.000 $. 01/01/09: compra dólares a 3,75 y los deja en caja de ahorro en dólares hasta el 01/07 al 5 % anual con capitalización bimestral. 01/07: vende a 3,82 y coloca a 30 días al 10 % anual. 01/08: compra oro a 1.120 $/onza; la custodia cobra 0,5 % del volumen por mes. 01/11: vende el oro neto a 1.210 $/onza y hace un plazo fijo a 120 días al 12 % simple. 01/03/10: cobra. a) Monto final; b) TEM promedio.",
+      "easy": "Es una cadena: lo que sale de cada paso es lo que entra en el siguiente. Al final comparás lo que tenés con los 20 millones del principio en 14 meses.",
+      "steps": [
+        "Dólares: 20.000.000 / 3,75 = 5.333.333 u$s → 3 bimestres al 5 %/6 = 0,8333 % → 5.467.781 u$s → a 3,82 = 20.886.923 $.",
+        "Un mes al 10 %/12: 21.060.981 $ → oro a 1.120: 18.804,45 onzas.",
+        "Custodia 3 meses · 0,5 % = 1,5 % del volumen → 18.522,38 onzas → a 1.210 = 22.412.080 $.",
+        "Plazo fijo 120 días simple: 22.412.080 · (1 + 0,12 · 120/360) = 23.308.563 $.",
+        "a) Monto al 01/03/10: 23.308.563 $.",
+        "b) TEM promedio = (23.308.563 / 20.000.000)^(1/14) − 1 = 1,099 % (TEA equivalente 14,02 %)."
+      ]
+    },
+    {
+      "h": "02/03/2010 · Problema 2: equipamiento de 1.100.000 $",
+      "p": "Equipo 1.100.000 $ (residual 200.000 a 10 años); ventas 30.000, 35.000, 35.000 y 25.000 u a 48 $/u; MOD 4, MP 5 kg a 5 $/kg, CIF variables 2,50 $/u; CIF fijos 160.000 $/año (incluyen amortizaciones); activo de trabajo 15 % de las ventas; Ganancias 35 %; tasa 20 %; 4 años. (El enunciado dice «1.1000.000»: es 1.100.000.)",
+      "easy": "Costo variable 31,50 $/u → margen 16,50. Restás los 160.000 de fijos, que ya traen la amortización adentro.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG",
+              "",
+              "335.000",
+              "417.500",
+              "417.500",
+              "252.500"
+            ],
+            [
+              "Ganancias 35 %",
+              "",
+              "117.250",
+              "146.125",
+              "146.125",
+              "88.375"
+            ],
+            [
+              "Activo de trabajo",
+              "-216.000",
+              "-36.000",
+              "0",
+              "72.000",
+              "180.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "740.000"
+            ],
+            [
+              "Flujo neto",
+              "-1.316.000",
+              "271.750",
+              "361.375",
+              "433.375",
+              "1.174.125"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (1.100.000 − 200.000)/10 = 90.000 $/año."
+        }
+      ],
+      "steps": [
+        "VAN (20 %) = -21.565,68 $ < 0 → no hace la inversión (TIR ≈ 19,32 %)."
+      ]
+    },
+    {
+      "h": "20/07/2010 · Problema 1: depósitos adelantados y préstamo alemán",
+      "p": "12 depósitos de 1.500 $ a principio de mes. Meses 1–7: 16 % anual con capitalización trimestral; desde el mes 8: TEA 15 %. Al fin del mes 14 retira todo para materiales de 28.607,39 $; el faltante se lo financia el proveedor por sistema alemán en 3 cuotas trimestrales al 36 %. 2ª cuota.",
+      "easy": "Adelantados: cada depósito gana un mes más. Después llevás todo al mes 14 y armás el alemán con lo que falta.",
+      "steps": [
+        "Tasas mensuales: 1,04^(1/3) − 1 = 1,316 %; 1,15^(1/12) − 1 = 1,171 %.",
+        "Meses 1–7: 1.500 · s(7) · (1 + i₁) = 11.067,48 al fin del mes 7 → 7 meses al 1,171 % → 12.007,59.",
+        "Meses 8–12: 1.500 · s(5) · (1 + i₂) = 7.767,74 al fin del mes 12 → 2 meses más → 7.950,80.",
+        "Total: 19.958,39 $ → préstamo 8.649,00 $.",
+        "Alemán: amortización 2.883,00; tasa trimestral 9 %. Cuota 2 = 2.883,00 + 9 % · 5.766,00 = 3.401,94 $."
+      ]
+    },
+    {
+      "h": "20/07/2010 · Problema 2: lucro cesante",
+      "p": "Máquinas nuevas por 500.000 $ (residual 50.000 a 10 años) y equipos propios ya amortizados que hoy se alquilan a terceros por 3.000 $/mes (se dejarían de alquilar). Ventas 4.500, 4.600, 5.000 y 4.500 kg a 100 $/kg; costo 58 $/kg (incluye amortizaciones); activo de trabajo 10 % de las ventas; Ganancias 30 %; tasa 20 %. ¿Conviene? Repago y TIR.",
+      "easy": "Si usás tus equipos para el proyecto, dejás de cobrar el alquiler: esos 36.000 $/año son un costo del proyecto aunque no salga plata.",
+      "tables": [
+        {
+          "title": "Flujo ($)",
+          "head": [
+            "Concepto",
+            "Año 0",
+            "Año 1",
+            "Año 2",
+            "Año 3",
+            "Año 4"
+          ],
+          "rows": [
+            [
+              "Utilidad antes de IG (con −36.000 de alquiler perdido)",
+              "",
+              "153.000",
+              "157.200",
+              "174.000",
+              "153.000"
+            ],
+            [
+              "Ganancias 30 %",
+              "",
+              "45.900",
+              "47.160",
+              "52.200",
+              "45.900"
+            ],
+            [
+              "Activo de trabajo",
+              "-45.000",
+              "-1.000",
+              "-4.000",
+              "5.000",
+              "45.000"
+            ],
+            [
+              "Valor de libros",
+              "",
+              "",
+              "",
+              "",
+              "320.000"
+            ],
+            [
+              "Flujo neto",
+              "-545.000",
+              "151.100",
+              "151.040",
+              "171.800",
+              "517.100"
+            ]
+          ],
+          "strong": [
+            4
+          ],
+          "note": "Amortización (500.000 − 50.000)/10 = 45.000 $/año, ya dentro del costo de 58 $/kg."
+        }
+      ],
+      "steps": [
+        "Utilidad = 42 $/kg · kg − 36.000.",
+        "VAN (20 %) = 34.599,92 $ → conviene; TIR ≈ 22,7 %.",
+        "Repago con flujos actualizados: 3,86 años ≈ 3 años y 10 meses.",
+        "En la corrección oficial dice «VAN (16 %)», pero el cálculo está hecho al 20 %."
+      ]
+    }
+  ]
+}
